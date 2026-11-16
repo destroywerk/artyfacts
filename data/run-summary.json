@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-09T11:48:03.334809+00:00",
-  "windowStart": "2026-11-09",
-  "windowEnd": "2026-12-09",
+  "generatedAt": "2026-11-16T11:34:21.667116+00:00",
+  "windowStart": "2026-11-16",
+  "windowEnd": "2026-12-16",
   "windowKind": "calendar-month-inclusive",
   "windowInclusiveDays": 31,
   "userAgent": "LondonExhibitionsBot/1.0 (private non-commercial exhibition index; contact: Tim Green)",
   "totalVenues": 100,
-  "successfulScrapes": 39,
-  "linkOnlyBlockedFailedOrUnverified": 61,
-  "exhibitionsFound": 85,
-  "activeLondonVenues": 33,
-  "rejectedCandidates": 1050,
-  "rejectedNonLondonRecords": 196,
+  "successfulScrapes": 37,
+  "linkOnlyBlockedFailedOrUnverified": 63,
+  "exhibitionsFound": 78,
+  "activeLondonVenues": 30,
+  "rejectedCandidates": 1060,
+  "rejectedNonLondonRecords": 197,
   "rejectedLocationUnverifiedRecords": 41,
   "priorityInstitutionCount": 53,
   "priorityVenueRecordCount": 54,
-  "priorityInstitutionsWithVerifiedShows": 17,
-  "priorityExhibitionsFound": 41,
+  "priorityInstitutionsWithVerifiedShows": 15,
+  "priorityExhibitionsFound": 38,
   "addressVerifiedVenues": 53,
   "addressUnresolvedVenues": 47,
-  "titleOverridesApplied": 14,
+  "titleOverridesApplied": 11,
   "independentPolicyFreeExhibitions": 2,
-  "exhibitionsWithImages": 85,
+  "exhibitionsWithImages": 78,
   "exhibitionsMissingImages": 0,
   "privateViewCount": 4,
   "openTodayPriceCountsBeforePolicy": {
-    "free": 22,
-    "paid": 16,
-    "unknown": 25
+    "free": 20,
+    "paid": 15,
+    "unknown": 24
   },
   "openTodayPriceCounts": {
-    "free": 30,
-    "paid": 16,
-    "unknown": 17
+    "free": 28,
+    "paid": 15,
+    "unknown": 16
   },
   "priorityGaps": [
     {
@@ -46,6 +46,17 @@
         "unresolved"
       ],
       "locationVerified": false
+    },
+    {
+      "rank": 2,
+      "name": "Pilar Corrias",
+      "venueIds": [
+        "pilar-corrias"
+      ],
+      "statuses": [
+        "no-current-shows"
+      ],
+      "locationVerified": true
     },
     {
       "rank": 3,
@@ -147,6 +158,17 @@
       "locationVerified": true
     },
     {
+      "rank": 14,
+      "name": "Hannah Barry Gallery",
+      "venueIds": [
+        "hannah-barry-gallery"
+      ],
+      "statuses": [
+        "no-current-shows"
+      ],
+      "locationVerified": true
+    },
+    {
       "rank": 15,
       "name": "Sprüth Magers London",
       "venueIds": [
@@ -197,7 +219,7 @@
         "serpentine-south"
       ],
       "statuses": [
-        "no-current-shows"
+        "unresolved"
       ],
       "locationVerified": true
     },
@@ -441,10 +463,10 @@
     "closed": 2,
     "failed": 3,
     "instagram-only": 1,
-    "no-current-shows": 6,
-    "success": 33,
+    "no-current-shows": 7,
+    "success": 30,
     "temporarily-closed-unverified": 1,
-    "unresolved": 39
+    "unresolved": 41
   },
   "accuracyClaim": null,
   "accuracyNote": "No accuracy percentage is claimed; spot-check measurement has not been run."

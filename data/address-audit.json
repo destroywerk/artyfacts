@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-09T11:48:03.355387+00:00",
-  "windowStart": "2026-11-09",
-  "windowEnd": "2026-12-09",
+  "generatedAt": "2026-11-16T11:34:21.689670+00:00",
+  "windowStart": "2026-11-16",
+  "windowEnd": "2026-12-16",
   "windowKind": "calendar-month-inclusive",
   "totalVenues": 100,
   "verified": 53,
@@ -891,7 +891,7 @@
         "lat": 51.496941,
         "lng": -0.172199
       },
-      "sourceUrl": "https://www.vam.ac.uk/exhibitions/inside-aardman-wallace-gromit-and-friends",
+      "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-music-is-black-a-british-story",
       "evidence": "Official venue address Cromwell Road, SW7 2RL; postcode resolves to Kensington and Chelsea, London",
       "previousAddress": "Cromwell Road",
       "previousPostcode": "SW7 2RL"
