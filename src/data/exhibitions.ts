@@ -14,7 +14,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#334737"
   },
   {
@@ -29,7 +29,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/american-photographs",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#385448"
   },
   {
@@ -44,7 +44,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/dimensions-contemporary-chinese-studio-crafts",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -59,7 +59,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/fine-rooms-open",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#277f8e"
   },
   {
@@ -74,7 +74,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://designmuseum.org/exhibitions/platform-simone-brewster",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -89,7 +89,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/the-coming-of-age",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -104,7 +104,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/urushi-now-contemporary-japanese-lacquer",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#9e2026"
   },
   {
@@ -119,7 +119,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#8c704d"
   },
   {
@@ -134,7 +134,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/tenderness-and-rage",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#277f8e"
   },
   {
@@ -149,7 +149,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/lost-music-venues",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#805440"
   },
   {
@@ -164,7 +164,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#476d9b"
   },
   {
@@ -179,7 +179,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#433e79"
   },
   {
@@ -194,7 +194,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/audrey-amiss-the-surviving-exhibitions",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#476d9b"
   },
   {
@@ -209,7 +209,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/rudy-loewe-intimacies-of-care-spaces-of-grief-and-possibility",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -224,7 +224,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#805440"
   },
   {
@@ -239,22 +239,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
-    "accent": "#9e2026"
-  },
-  {
-    "id": "south-london-gallery-monika-sosnowska-weight-of-matter-2026-09-10",
-    "venueId": "south-london-gallery",
-    "title": "Monika Sosnowska: Weight of Matter",
-    "startDate": "2026-09-10",
-    "endDate": "2026-11-22",
-    "shortDescription": "Monika Sosnowska is a Polish artist whose sculptural practice explores architecture and urban transformation.",
-    "imageUrl": "https://www.southlondongallery.org/wp-content/uploads/2026/07/Installation-view-Monika-Sosnowska-at-the-South-London-Gallery-6-1024x683.jpeg",
-    "cachedThumbnail": null,
-    "sourceUrl": "https://www.southlondongallery.org/exhibitions/monika-sosnowska-weight-of-matter/",
-    "priceStatus": "paid",
-    "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#9e2026"
   },
   {
@@ -269,7 +254,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend",
     "priceStatus": "free",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#334737"
   },
   {
@@ -284,7 +269,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/sacred-treasures-from-kyiv",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#9e2026"
   },
   {
@@ -299,7 +284,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/henri-cartier-bresson-self-published-photobook-award-shortlist",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#9e2026"
   },
   {
@@ -314,7 +299,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#277f8e"
   },
   {
@@ -329,23 +314,8 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/nicole-eisenman-courtyard-sculpture",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#8c704d"
-  },
-  {
-    "id": "sadie-coles-hq-nicole-eisenman-2026-09-23",
-    "venueId": "sadie-coles-hq",
-    "title": "Nicole Eisenman",
-    "startDate": "2026-09-23",
-    "endDate": "2026-11-21",
-    "shortDescription": "Shape-based paintings like Orgy and Togetherers, with their fleshy colours and Duchampian-descending-nude geometries, may seem to possess a more interior…",
-    "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Nicole-Eisenman/Exhibitions/2026-Savile-Row/Installation-views/images/Installation_view__Nicole_Eisenman__Sadie_Coles_HQ__Savile_Row__23_September_-_21_November_2026_1.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.4992&fp-y=0.4225&dm=1790349420&s=e183b10ab70dd88c9a599a523aadfe05",
-    "cachedThumbnail": null,
-    "sourceUrl": "https://www.sadiecoles.com/exhibitions/nicole-eisenman-2",
-    "priceStatus": "unknown",
-    "confidenceScore": 0.78,
-    "lastVerified": "2026-10-12",
-    "accent": "#805440"
   },
   {
     "id": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",
@@ -359,7 +329,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#8c704d"
   },
   {
@@ -374,7 +344,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-emmanuel-awuni",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -389,56 +359,8 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-barbara-rae-ra",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#7a7863"
-  },
-  {
-    "id": "matts-gallery-annie-whiles-doorway-guardians-2026-09-30",
-    "venueId": "matts-gallery",
-    "title": "Annie Whiles — Doorway Guardians",
-    "startDate": "2026-09-30",
-    "endDate": "2026-11-22",
-    "shortDescription": "Matt's Gallery, London: PV Sunday 27 September, 2-5pm Continues 30 September- 22 November 2026 Flatland, Bexhill-on-Sea: PV Saturday 3 October, 3-7pm Continues 4 October 2026 - 17 January 2027 KARST, Plymouth: PV Thursday 15 October, 6-9pm Continues 16 October - 12 December 2026…",
-    "privateViews": [
-      {
-        "date": "2026-09-27",
-        "startTime": "14:00",
-        "endTime": "17:00",
-        "label": "Private view",
-        "sourceUrl": "https://www.mattsgallery.org/exhibitions/doorway-guardians"
-      }
-    ],
-    "imageUrl": "https://cdn.sanity.io/images/zje7y6w0/production/ef811ab0eeee6e76fdec409893d4851f4cc78bd4-2548x1876.jpg?w=1200&h=800&fit=crop&crop=entropy",
-    "cachedThumbnail": null,
-    "sourceUrl": "https://www.mattsgallery.org/exhibitions/doorway-guardians",
-    "priceStatus": "free",
-    "confidenceScore": 0.78,
-    "lastVerified": "2026-10-12",
-    "accent": "#334737"
-  },
-  {
-    "id": "matts-gallery-imogen-stidworthy-skydde-2026-09-30",
-    "venueId": "matts-gallery",
-    "title": "Imogen Stidworthy — Skydde",
-    "startDate": "2026-09-30",
-    "endDate": "2026-11-22",
-    "shortDescription": "30 September - 22 November 2026 Wednesday-Sunday, 12-6pm PV Sunday 27 September, 2-5pm Matt’s Gallery is pleased to announce Skydde, Imogen Stidworthy’s forthcoming solo exhibition, co-commissioned with Chapter, Cardiff. Her newly devised installation is the second part of a two…",
-    "imageUrl": "https://cdn.sanity.io/images/zje7y6w0/production/3575d368a41965eae6cfb0dfed6293006859b943-3840x2003.jpg?w=1200&h=800&fit=crop&crop=entropy",
-    "cachedThumbnail": null,
-    "sourceUrl": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-",
-    "priceStatus": "free",
-    "confidenceScore": 0.78,
-    "lastVerified": "2026-10-12",
-    "accent": "#476d9b",
-    "privateViews": [
-      {
-        "date": "2026-09-27",
-        "startTime": "14:00",
-        "endTime": "17:00",
-        "label": "Private view",
-        "sourceUrl": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-"
-      }
-    ]
   },
   {
     "id": "chisenhale-gallery-wakaliga-uganda-kibuuka-omumbaale-2026-10-02",
@@ -452,7 +374,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://chisenhale.org.uk/project/wakaliga-uganda/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -467,7 +389,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://designmuseum.org/exhibitions/es-devlin-other-worlds",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -482,7 +404,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -497,7 +419,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#b75534"
   },
   {
@@ -507,12 +429,12 @@ export const exhibitions: Exhibition[] = [
     "startDate": "2026-10-03",
     "endDate": "2027-01-31",
     "shortDescription": "Fall in love with Renoir and his Impressionist paintings at the National Gallery.",
-    "imageUrl": "https://www.nationalgallery.org.uk/media/xcznhcnb/renoir-and-love-exhibition-listing-square-600-x-600.jpg?rmode=crop&amp;ranchor=center&amp;width=800&amp;height=800&amp;quality=85&amp;v=1dd23656be6a690",
+    "imageUrl": "https://www.nationalgallery.org.uk/media/piomihjm/renoir-exhibition-sc383167-hero-slideshow-phase-2-2000x1000.jpg?cc=0.2500080474962532,0,0.24999195250374678,0&amp;width=800&amp;height=800&amp;v=1dd75e6633bbc50",
     "cachedThumbnail": null,
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#385448"
   },
   {
@@ -527,7 +449,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-white-cube",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#433e79"
   },
   {
@@ -561,19 +483,19 @@ export const exhibitions: Exhibition[] = [
     "accent": "#6b5b73"
   },
   {
-    "id": "october-gallery-romuald-hazoume-my-blue-period-2026-10-08",
-    "venueId": "october-gallery",
-    "title": "Romuald Hazoumè: My Blue Period",
+    "id": "garden-museum-sabine-moritz-2026-10-08",
+    "venueId": "garden-museum",
+    "title": "Sabine Moritz",
     "startDate": "2026-10-08",
-    "endDate": "2026-11-21",
-    "shortDescription": "October Gallery presents My Blue Period, a solo exhibition by the internationally renowned artist Romuald Hazoumè",
-    "imageUrl": "https://octobergallery.co.uk/website_safezone/images/figures/romuald_hazoume_my_blue_period_squarish.webp",
+    "endDate": "2026-12-20",
+    "shortDescription": "This autumn, the Garden Museum will hold the first UK museum exhibition of contemporary German artist Sabine Moritz’s works.",
+    "imageUrl": "https://www.gardenmuseum.org.uk/wp-content/uploads/2026/01/SML00034-1024x783.jpg",
     "cachedThumbnail": null,
-    "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/romuald-hazoume-my-blue-period",
+    "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
     "priceStatus": "free",
-    "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
-    "accent": "#385448"
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-11-23",
+    "accent": "#277f8e"
   },
   {
     "id": "tate-britain-the-90s-art-and-fashion-2026-10-08",
@@ -587,7 +509,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#b75534"
   },
   {
@@ -626,7 +548,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.gasworks.org.uk/exhibitions/umi-ishihara/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#7a7863"
   },
   {
@@ -641,7 +563,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/samuel-palmer-and-modern-art",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#805440"
   },
   {
@@ -686,7 +608,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -701,7 +623,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#476d9b"
   },
   {
@@ -710,13 +632,13 @@ export const exhibitions: Exhibition[] = [
     "title": "Yinka Shonibare and Thomas Gainsborough: A Conversation",
     "startDate": "2026-10-15",
     "endDate": "2027-02-07",
-    "shortDescription": "One of Britain’s most celebrated works is playfully reimagined by British-Nigerian artist Yinka Shonibare",
-    "imageUrl": "https://www.nationalgallery.org.uk/media/h4sbd0tq/yg_a-conversation_exhibition-listing-square-600-x-600.jpg?width=800&amp;height=800&amp;v=1dd5b277e3a1210",
+    "shortDescription": "Past meets present as one of Britain’s most celebrated works is playfully reimagined",
+    "imageUrl": "https://www.nationalgallery.org.uk/media/mr5f1vw1/yinka-exhibition-ngc-39849-v2-hero-slideshow-2000x1000.jpg?cc=0.15624014640627573,0.06413332894761653,0.5403613345848974,0.3290696330347297&amp;width=800&amp;height=800&amp;v=1dd768e4ab71910",
     "cachedThumbnail": null,
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#b75534"
   },
   {
@@ -731,7 +653,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#433e79"
   },
   {
@@ -761,7 +683,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#277f8e"
   },
   {
@@ -776,7 +698,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.estorickcollection.com/exhibitions/tagged-with/intervention",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#334737"
   },
   {
@@ -795,18 +717,18 @@ export const exhibitions: Exhibition[] = [
     "accent": "#334737"
   },
   {
-    "id": "david-zwirner-london-no-plan-at-all-prints-from-borch-editions-2026-11-05",
-    "venueId": "david-zwirner-london",
-    "title": "No Plan at All: Prints from BORCH Editions",
-    "startDate": "2026-11-05",
-    "endDate": "2026-12-19",
-    "shortDescription": "",
-    "imageUrl": "https://cdn.sanity.io/images/juzvn5an/release-adp/6922f2a9cb92a1c77de6cdc057e7fa0ad0caa1a7-3000x1688.jpg?bg=ffffff&w=1200&h=630&fit=fill&crop=entropy&auto=format",
+    "id": "design-museum-the-nue-black-aesthetic-2026-11-06",
+    "venueId": "design-museum",
+    "title": "The Nue Black Aesthetic",
+    "startDate": "2026-11-06",
+    "endDate": "2027-08-08",
+    "shortDescription": "Explore a major exhibition celebrating contemporary Black designers who are reshaping the design landscape, from fashion and furniture to architecture, product design and sculpture.",
+    "imageUrl": "http://designmuseum.org//image/09964afe-3509-4520-a0e5-3f31b3d1cd7d?width=1920?width=240&height=240",
     "cachedThumbnail": null,
-    "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/no-plan-at-all-prints-from-borch-editions",
-    "priceStatus": "free",
-    "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "sourceUrl": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+    "priceStatus": "paid",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-11-23",
     "accent": "#6b5b73"
   },
   {
@@ -821,7 +743,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#476d9b"
   },
   {
@@ -866,7 +788,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -890,7 +812,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/600/overview/",
     "priceStatus": "unknown",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#385448"
   },
   {
@@ -900,12 +822,12 @@ export const exhibitions: Exhibition[] = [
     "startDate": "2026-11-13",
     "endDate": "2027-01-23",
     "shortDescription": "Three emerging abstract painters whose distinct practices transform colour and material into evocative visual languages.",
-    "imageUrl": "https://static-assets.artlogic.net/w_620,h_620,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/victoriamiro/images/view/f65f98b666e95de017fcf94aa3972470j.jpg",
+    "imageUrl": "https://static-assets.artlogic.net/w_3000,c_limit,f_auto,fl_lossy,q_auto/ws-victoriamiro3/usr/library/images/main/feature_panels/2670/alchemies_1.jpg",
     "cachedThumbnail": null,
     "sourceUrl": "https://www.victoria-miro.com/exhibitions/684/",
     "priceStatus": "free",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#277f8e"
   },
   {
@@ -954,6 +876,21 @@ export const exhibitions: Exhibition[] = [
     "accent": "#476d9b"
   },
   {
+    "id": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
+    "venueId": "museum-of-the-home",
+    "title": "Victorian Britain at Christmas",
+    "startDate": "2026-11-18",
+    "endDate": "2027-01-10",
+    "shortDescription": "Travel back to the Victorian era and hear about the royal traditions, festive customs, scandals, and surprising stories that shaped Christmas.",
+    "imageUrl": "https://museumofthehome.org.uk/wp-content/uploads/2026/10/image-f2a4f122-c531-4126-a41e-1b7d3aeec4ab.jpg",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
+    "priceStatus": "paid",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-11-23",
+    "accent": "#6b5b73"
+  },
+  {
     "id": "museum-of-the-home-winter-market-2026-11-18",
     "venueId": "museum-of-the-home",
     "title": "Winter Market",
@@ -980,7 +917,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#4f7694"
   },
   {
@@ -995,7 +932,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant/relaxed-hours-bell-and-grant",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#7a7863"
   },
   {
@@ -1004,13 +941,13 @@ export const exhibitions: Exhibition[] = [
     "title": "Cosimo I de’ Medici: Art and Dynasty",
     "startDate": "2026-11-18",
     "endDate": "2027-03-21",
-    "shortDescription": "Discover Cosimo I de' Medici's world of art and power in our upcoming free display.",
+    "shortDescription": "Discover Cosimo I de' Medici's world of art and power in our free display.",
     "imageUrl": "https://www.wallacecollection.org/media/images/image-c33930b8-c956-4fec-8b5e-0ca2.2e16d0ba.fill-720x720.jpg",
     "cachedThumbnail": null,
     "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/cosimo-i-de-medici-art-and-dynasty/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#334737"
   },
   {
@@ -1020,43 +957,58 @@ export const exhibitions: Exhibition[] = [
     "startDate": "2026-11-19",
     "endDate": "2027-01-30",
     "shortDescription": "Annely Juda Fine Art presents Leon Kossoff: Trains and Stations , an exhibition of paintings and drawings devoted to the stations, trains and railways in the North and East End of London where he lived and worked all his life. Kossoff drew his first station, Liverpool Street, in…",
+    "imageUrl": "https://static-assets.artlogic.net/w_1388,h_620,c_limit,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/exhibitions/images/exhibitions/407/ajfa_2026_12.jpg",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/installation_shots/",
+    "priceStatus": "unknown",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-11-23",
+    "accent": "#7a7863"
+  },
+  {
+    "id": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-video-2026-11-19",
+    "venueId": "annely-juda-fine-art",
+    "title": "Leon Kossoff | 19 November 2026 - 30 January 2027 - Video",
+    "startDate": "2026-11-19",
+    "endDate": "2027-01-30",
+    "shortDescription": "Annely Juda Fine Art presents Leon Kossoff: Trains and Stations , an exhibition of paintings and drawings devoted to the stations, trains and railways in the North and East End of London where he lived and worked all his life. Kossoff drew his first station, Liverpool Street, in…",
     "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/images/exhibitions/main_image_override/407/lk0603.jpg",
     "cachedThumbnail": null,
-    "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/overview/",
+    "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/video/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
-    "accent": "#7a7863"
+    "lastVerified": "2026-11-23",
+    "accent": "#277f8e"
   },
   {
-    "id": "maddox-gallery-cooper-in-good-company-2026-11-19",
-    "venueId": "maddox-gallery",
-    "title": "Cooper: In Good Company",
+    "id": "annely-juda-fine-art-works-leon-kossoff-2026-11-19",
+    "venueId": "annely-juda-fine-art",
+    "title": "Works - Leon Kossoff",
     "startDate": "2026-11-19",
-    "endDate": "2027-01-22",
-    "shortDescription": "19 Nov 2026 - 22 Jan 2027 at Maddox Street in Mayfair, London. 'In Good Company' a vibrant exploration of togetherness, belonging and what it means to feel at home.",
-    "imageUrl": "https://maddoxgallery.com/cdn/shop/files/cooper_hero_best_firends.png?v=1793104723&width=320",
+    "endDate": "2027-01-30",
+    "shortDescription": "Annely Juda Fine Art presents Leon Kossoff: Trains and Stations , an exhibition of paintings and drawings devoted to the stations, trains and railways in the North and East End of London where he lived and worked all his life. Kossoff drew his first station, Liverpool Street, in…",
+    "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/images/exhibitions/main_image_override/407/lk0603.jpg",
     "cachedThumbnail": null,
-    "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
+    "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/works/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
-    "accent": "#9e2026"
+    "lastVerified": "2026-11-23",
+    "accent": "#277f8e"
   },
   {
-    "id": "pippy-houldsworth-gallery-george-wilkin-20-november-2026-9-january-2027-2026-11-20",
-    "venueId": "pippy-houldsworth-gallery",
-    "title": "George Wilkin | 20 November 2026 - 9 January 2027",
+    "id": "royal-academy-sequence-2026-11-20",
+    "venueId": "royal-academy",
+    "title": "SEQUENCE",
     "startDate": "2026-11-20",
-    "endDate": "2027-01-09",
-    "shortDescription": "Throughout the exhibition, leather buckled harnesses and cotton ties exist as dual symbols of self-expression and constraint. Haberdasher (2026) presents an eruption of ribbons and fastenings, with underlayers shining through like sun beams in a dark attic.",
-    "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite0047/usr/images/exhibitions/main_image_override/176/wilkin_garden-of-idem_2026_ph13499_300dpil.jpg",
+    "endDate": "2027-01-10",
+    "shortDescription": "An exhibition of work by RA Schools students Woodsy Bransfield, Seren Metcalfe, Joshua Clague and Elliot Jeffries.",
+    "imageUrl": "https://cdn.royalacademy.org.uk/images/mwovrxh51xunju0pge.jpg?width=800&ratio=4:3&format=auto",
     "cachedThumbnail": null,
-    "sourceUrl": "https://www.houldsworth.co.uk/exhibitions/176-george-wilkin-ad-libidinum/press_release_text/",
-    "priceStatus": "unknown",
+    "sourceUrl": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence",
+    "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
-    "accent": "#7a7863"
+    "lastVerified": "2026-11-23",
+    "accent": "#8c704d"
   },
   {
     "id": "national-gallery-van-eyck-the-portraits-2026-11-21",
@@ -1064,13 +1016,13 @@ export const exhibitions: Exhibition[] = [
     "title": "Van Eyck: The Portraits",
     "startDate": "2026-11-21",
     "endDate": "2027-04-11",
-    "shortDescription": "For the first time in history, see all of Jan van Eyck’s portraits together. Only once, only at the National Gallery.",
-    "imageUrl": "https://www.nationalgallery.org.uk/media/ucclsxy4/van-eyck_15-primary_600-x-600.jpg?rxy=0.08974347795758929,0.510989010989011&amp;width=800&amp;height=800&amp;v=1dd6174ff00dc50",
+    "shortDescription": "For the first time in history, see all of Jan van Eyck’s portraits together. Only at the National Gallery.",
+    "imageUrl": "https://www.nationalgallery.org.uk/media/lt0hqug1/van-eyck-ng0222-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.08538107676048802,-0.0036529122966609587,0.164618923239512,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76838acae910",
     "cachedThumbnail": null,
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
-    "priceStatus": "unknown",
+    "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#9e2026"
   },
   {
@@ -1085,23 +1037,8 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#433e79"
-  },
-  {
-    "id": "david-zwirner-london-unseen-until-now-2026-11-25",
-    "venueId": "david-zwirner-london",
-    "title": "Unseen. Until Now.",
-    "startDate": "2026-11-25",
-    "endDate": "2026-12-05",
-    "shortDescription": "",
-    "imageUrl": "https://cdn.sanity.io/images/juzvn5an/release-adp/239e5a0dc539dad53ea088a84234226c1c915091-21462x12068.png?bg=ffffff&w=1200&h=630&fit=fill&crop=entropy&auto=format",
-    "cachedThumbnail": null,
-    "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-    "priceStatus": "free",
-    "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
-    "accent": "#9e2026"
   },
   {
     "id": "sadie-coles-hq-hidden-breeze-nabuqi-2026-11-25",
@@ -1115,7 +1052,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#7a7863"
   },
   {
@@ -1145,7 +1082,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/rafael-trelles-caliban",
     "priceStatus": "free",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#385448"
   },
   {
@@ -1160,7 +1097,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
     "priceStatus": "free",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#433e79"
   },
   {
@@ -1175,7 +1112,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#7a7863"
   },
   {
@@ -1190,8 +1127,53 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://autoitaliasoutheast.org/projects/magic-system/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-11-16",
+    "lastVerified": "2026-11-23",
     "accent": "#8c704d"
+  },
+  {
+    "id": "blueshop-cottage-earth-mysteries-by-sam-douglas-gallery-1-2026-12-02",
+    "venueId": "blueshop-cottage",
+    "title": "'Earth Mysteries' by Sam Douglas | Gallery 1",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-19",
+    "shortDescription": "",
+    "imageUrl": "http://static1.squarespace.com/static/62165cc62f0f7a66c5d2c1c5/t/6b0058c27fa6014852e10729/1795184834572/Assynt_front_THUMB.jpg?format=1500w",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
+    "priceStatus": "unknown",
+    "confidenceScore": 0.96,
+    "lastVerified": "2026-11-23",
+    "accent": "#4f7694"
+  },
+  {
+    "id": "blueshop-cottage-the-lightest-dance-by-ines-fernandez-de-cordova-gallery-2-2026-12-02",
+    "venueId": "blueshop-cottage",
+    "title": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-19",
+    "shortDescription": "",
+    "imageUrl": "http://static1.squarespace.com/static/62165cc62f0f7a66c5d2c1c5/t/6b00515a77492715d99a6bd9/1795182938198/INES_BSG_6_THUMB.jpg?format=1500w",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
+    "priceStatus": "unknown",
+    "confidenceScore": 0.96,
+    "lastVerified": "2026-11-23",
+    "accent": "#433e79"
+  },
+  {
+    "id": "sadie-coles-hq-rushes-karimah-ashadu-2026-12-02",
+    "venueId": "sadie-coles-hq",
+    "title": "RUSHES | Karimah Ashadu",
+    "startDate": "2026-12-02",
+    "endDate": "2027-02-27",
+    "shortDescription": "In RUSHES, Ashadu’s first solo exhibition at Sadie Coles HQ, the British-born Nigerian artist unveils her latest film WAVES, 2026, presented in the UK for…",
+    "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Karimah-Ashadu/Exhibitions/2026-SCHQ/HR_WAVES_Foam_Bucket_2026_Research_Still_Karimah_Ashadu.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1794919457&s=6c89a2ac14cedef394f56767ff244e68",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
+    "priceStatus": "unknown",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-11-23",
+    "accent": "#b75534"
   },
   {
     "id": "south-london-gallery-kang-seung-lee-weeds-of-cultivation-2026-12-11",

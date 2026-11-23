@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T11:34:21.685409+00:00",
-  "windowStart": "2026-11-16",
-  "windowEnd": "2026-12-16",
+  "generatedAt": "2026-11-23T12:56:48.270805+00:00",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-12-23",
   "windowKind": "calendar-month-inclusive",
   "records": [
     {
@@ -16,7 +16,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://chisenhale.org.uk/project/wakaliga-uganda/",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -30,21 +30,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.octobergallery.co.uk/exhibitions/rafael-trelles-caliban",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
-      "confidenceScore": 0.85
-    },
-    {
-      "exhibitionId": "october-gallery-romuald-hazoume-my-blue-period-2026-10-08",
-      "venueId": "october-gallery",
-      "title": "Romuald Hazoumè: My Blue Period",
-      "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/romuald-hazoume-my-blue-period",
-      "priceStatusBeforeOverride": "free",
-      "priceStatus": "free",
-      "reasonCode": "source-price-extracted",
-      "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.octobergallery.co.uk/exhibitions/romuald-hazoume-my-blue-period",
-      "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -58,36 +44,8 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://kristinhjellegjerde.com/exhibitions/600/overview/",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
-    },
-    {
-      "exhibitionId": "matts-gallery-annie-whiles-doorway-guardians-2026-09-30",
-      "venueId": "matts-gallery",
-      "title": "Annie Whiles — Doorway Guardians",
-      "sourceUrl": "https://www.mattsgallery.org/exhibitions/doorway-guardians",
-      "priceStatusBeforeOverride": "free",
-      "priceStatus": "free",
-      "reasonCode": "source-price-extracted",
-      "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.mattsgallery.org/exhibitions/doorway-guardians",
-      "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-10-12",
-      "confidenceScore": 0.85
-    },
-    {
-      "exhibitionId": "matts-gallery-imogen-stidworthy-skydde-2026-09-30",
-      "venueId": "matts-gallery",
-      "title": "Imogen Stidworthy — Skydde",
-      "sourceUrl": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-",
-      "priceStatusBeforeOverride": "free",
-      "priceStatus": "free",
-      "reasonCode": "user-policy-independent-default-free",
-      "evidenceScope": "user-policy",
-      "evidenceUrl": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-",
-      "evidence": "User policy defaults independent venues to free when no official paid admission, ticket restriction, or members-only evidence is present.",
-      "verifiedAt": "2026-10-12",
-      "confidenceScore": 0.65
     },
     {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-2026-11-13",
@@ -184,7 +142,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant/relaxed-hours-bell-and-grant",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -198,7 +156,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -212,7 +170,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -244,20 +202,6 @@
       "confidenceScore": 0.4
     },
     {
-      "exhibitionId": "pippy-houldsworth-gallery-george-wilkin-20-november-2026-9-january-2027-2026-11-20",
-      "venueId": "pippy-houldsworth-gallery",
-      "title": "George Wilkin | 20 November 2026 - 9 January 2027",
-      "sourceUrl": "https://www.houldsworth.co.uk/exhibitions/176-george-wilkin-ad-libidinum/press_release_text/",
-      "priceStatusBeforeOverride": "unknown",
-      "priceStatus": "unknown",
-      "reasonCode": "no-explicit-admission-evidence",
-      "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.houldsworth.co.uk/exhibitions/176-george-wilkin-ad-libidinum/press_release_text/",
-      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
-      "confidenceScore": 0.4
-    },
-    {
       "exhibitionId": "sadie-coles-hq-hidden-breeze-nabuqi-2026-11-25",
       "venueId": "sadie-coles-hq",
       "title": "Hidden Breeze | Nabuqi",
@@ -268,7 +212,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -282,50 +226,22 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
-      "exhibitionId": "sadie-coles-hq-nicole-eisenman-2026-09-23",
+      "exhibitionId": "sadie-coles-hq-rushes-karimah-ashadu-2026-12-02",
       "venueId": "sadie-coles-hq",
-      "title": "Nicole Eisenman",
-      "sourceUrl": "https://www.sadiecoles.com/exhibitions/nicole-eisenman-2",
+      "title": "RUSHES | Karimah Ashadu",
+      "sourceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
       "priceStatusBeforeOverride": "unknown",
       "priceStatus": "unknown",
       "reasonCode": "no-explicit-admission-evidence",
       "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.sadiecoles.com/exhibitions/nicole-eisenman-2",
+      "evidenceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-10-12",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
-    },
-    {
-      "exhibitionId": "david-zwirner-london-no-plan-at-all-prints-from-borch-editions-2026-11-05",
-      "venueId": "david-zwirner-london",
-      "title": "No Plan at All: Prints from BORCH Editions",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/no-plan-at-all-prints-from-borch-editions",
-      "priceStatusBeforeOverride": "unknown",
-      "priceStatus": "free",
-      "reasonCode": "official-free-admission",
-      "evidenceScope": "venue-policy",
-      "evidenceUrl": "https://www.davidzwirner.com/news/2019/your-visitor-faqs-answered",
-      "evidence": "Official visitor FAQ states the gallery is free and open to the public and no tickets are required.",
-      "verifiedAt": "2026-10-06",
-      "confidenceScore": 0.99
-    },
-    {
-      "exhibitionId": "david-zwirner-london-unseen-until-now-2026-11-25",
-      "venueId": "david-zwirner-london",
-      "title": "Unseen. Until Now.",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-      "priceStatusBeforeOverride": "unknown",
-      "priceStatus": "free",
-      "reasonCode": "official-free-admission",
-      "evidenceScope": "venue-policy",
-      "evidenceUrl": "https://www.davidzwirner.com/news/2019/your-visitor-faqs-answered",
-      "evidence": "Official visitor FAQ states the gallery is free and open to the public and no tickets are required.",
-      "verifiedAt": "2026-10-06",
-      "confidenceScore": 0.99
     },
     {
       "exhibitionId": "the-courtauld-gallery-salman-toor-someone-like-you-2026-10-02",
@@ -342,20 +258,6 @@
       "confidenceScore": 0.99
     },
     {
-      "exhibitionId": "maddox-gallery-cooper-in-good-company-2026-11-19",
-      "venueId": "maddox-gallery",
-      "title": "Cooper: In Good Company",
-      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
-      "priceStatusBeforeOverride": "unknown",
-      "priceStatus": "unknown",
-      "reasonCode": "no-explicit-admission-evidence",
-      "evidenceScope": "source-page",
-      "evidenceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
-      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
-      "confidenceScore": 0.4
-    },
-    {
       "exhibitionId": "royal-academy-emmanuel-awuni-2026-09-29",
       "venueId": "royal-academy",
       "title": "Emmanuel Awuni",
@@ -366,7 +268,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-emmanuel-awuni",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -380,7 +282,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-barbara-rae-ra",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -408,7 +310,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/nicole-eisenman-courtyard-sculpture",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -422,7 +324,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -436,7 +338,21 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.85
+    },
+    {
+      "exhibitionId": "royal-academy-sequence-2026-11-20",
+      "venueId": "royal-academy",
+      "title": "SEQUENCE",
+      "sourceUrl": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence",
+      "priceStatusBeforeOverride": "free",
+      "priceStatus": "free",
+      "reasonCode": "source-price-extracted",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence",
+      "evidence": "Price status extracted from the official exhibition page.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -450,7 +366,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/fine-rooms-open",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -464,7 +380,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-white-cube",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -486,14 +402,14 @@
       "venueId": "national-gallery",
       "title": "Van Eyck: The Portraits",
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
-      "priceStatusBeforeOverride": "unknown",
-      "priceStatus": "unknown",
-      "reasonCode": "no-explicit-admission-evidence",
+      "priceStatusBeforeOverride": "paid",
+      "priceStatus": "paid",
+      "reasonCode": "source-price-extracted",
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
-      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
-      "confidenceScore": 0.4
+      "evidence": "Price status extracted from the official exhibition page.",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.85
     },
     {
       "exhibitionId": "national-gallery-yinka-shonibare-and-thomas-gainsborough-a-conversation-2026-10-15",
@@ -506,7 +422,21 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.4
+    },
+    {
+      "exhibitionId": "blueshop-cottage-earth-mysteries-by-sam-douglas-gallery-1-2026-12-02",
+      "venueId": "blueshop-cottage",
+      "title": "'Earth Mysteries' by Sam Douglas | Gallery 1",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
+      "priceStatusBeforeOverride": "unknown",
+      "priceStatus": "unknown",
+      "reasonCode": "no-explicit-admission-evidence",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
+      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -521,6 +451,20 @@
       "evidenceUrl": "https://www.blueshopcottage.com/exhibitions/jenny-lewis",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
       "verifiedAt": "2026-11-09",
+      "confidenceScore": 0.4
+    },
+    {
+      "exhibitionId": "blueshop-cottage-the-lightest-dance-by-ines-fernandez-de-cordova-gallery-2-2026-12-02",
+      "venueId": "blueshop-cottage",
+      "title": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
+      "priceStatusBeforeOverride": "unknown",
+      "priceStatus": "unknown",
+      "reasonCode": "no-explicit-admission-evidence",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
+      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -541,14 +485,42 @@
       "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-2026-11-19",
       "venueId": "annely-juda-fine-art",
       "title": "Leon Kossoff | 19 November 2026 - 30 January 2027",
-      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/overview/",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/installation_shots/",
       "priceStatusBeforeOverride": "unknown",
       "priceStatus": "unknown",
       "reasonCode": "no-explicit-admission-evidence",
       "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/overview/",
+      "evidenceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/installation_shots/",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.4
+    },
+    {
+      "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-video-2026-11-19",
+      "venueId": "annely-juda-fine-art",
+      "title": "Leon Kossoff | 19 November 2026 - 30 January 2027 - Video",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/video/",
+      "priceStatusBeforeOverride": "unknown",
+      "priceStatus": "unknown",
+      "reasonCode": "no-explicit-admission-evidence",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/video/",
+      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.4
+    },
+    {
+      "exhibitionId": "annely-juda-fine-art-works-leon-kossoff-2026-11-19",
+      "venueId": "annely-juda-fine-art",
+      "title": "Works - Leon Kossoff",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/works/",
+      "priceStatusBeforeOverride": "unknown",
+      "priceStatus": "unknown",
+      "reasonCode": "no-explicit-admission-evidence",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/works/",
+      "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -576,7 +548,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://autoitaliasoutheast.org/projects/magic-system/",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -604,7 +576,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://designmuseum.org/exhibitions/es-devlin-other-worlds",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -618,7 +590,21 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://designmuseum.org/exhibitions/platform-simone-brewster",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.85
+    },
+    {
+      "exhibitionId": "design-museum-the-nue-black-aesthetic-2026-11-06",
+      "venueId": "design-museum",
+      "title": "The Nue Black Aesthetic",
+      "sourceUrl": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+      "priceStatusBeforeOverride": "paid",
+      "priceStatus": "paid",
+      "reasonCode": "source-price-extracted",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+      "evidence": "Price status extracted from the official exhibition page.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -646,8 +632,22 @@
       "evidenceScope": "user-policy",
       "evidenceUrl": "https://www.estorickcollection.com/exhibitions/tagged-with/intervention",
       "evidence": "User policy defaults independent venues to free when no official paid admission, ticket restriction, or members-only evidence is present.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.65
+    },
+    {
+      "exhibitionId": "garden-museum-sabine-moritz-2026-10-08",
+      "venueId": "garden-museum",
+      "title": "Sabine Moritz",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
+      "priceStatusBeforeOverride": "free",
+      "priceStatus": "free",
+      "reasonCode": "source-price-extracted",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
+      "evidence": "Price status extracted from the official exhibition page.",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.85
     },
     {
       "exhibitionId": "gasworks-umi-ishihara-nocturnal-melody-2026-10-10",
@@ -660,7 +660,21 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.gasworks.org.uk/exhibitions/umi-ishihara/",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
+      "confidenceScore": 0.85
+    },
+    {
+      "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
+      "venueId": "museum-of-the-home",
+      "title": "Victorian Britain at Christmas",
+      "sourceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
+      "priceStatusBeforeOverride": "paid",
+      "priceStatus": "paid",
+      "reasonCode": "source-price-extracted",
+      "evidenceScope": "source-page",
+      "evidenceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
+      "evidence": "Price status extracted from the official exhibition page.",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -702,7 +716,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -720,20 +734,6 @@
       "confidenceScore": 0.85
     },
     {
-      "exhibitionId": "south-london-gallery-monika-sosnowska-weight-of-matter-2026-09-10",
-      "venueId": "south-london-gallery",
-      "title": "Monika Sosnowska: Weight of Matter",
-      "sourceUrl": "https://www.southlondongallery.org/exhibitions/monika-sosnowska-weight-of-matter/",
-      "priceStatusBeforeOverride": "paid",
-      "priceStatus": "paid",
-      "reasonCode": "source-price-extracted",
-      "evidenceScope": "source-page",
-      "evidenceUrl": "https://www.southlondongallery.org/exhibitions/monika-sosnowska-weight-of-matter/",
-      "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
-      "confidenceScore": 0.85
-    },
-    {
       "exhibitionId": "tate-modern-ana-mendieta-2026-07-14",
       "venueId": "tate-modern",
       "title": "Ana Mendieta",
@@ -744,7 +744,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -758,7 +758,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -786,7 +786,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -814,7 +814,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -828,7 +828,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -842,7 +842,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/american-photographs",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -856,7 +856,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -870,7 +870,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -884,7 +884,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -898,7 +898,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/dimensions-contemporary-chinese-studio-crafts",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -912,7 +912,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -926,7 +926,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/henri-cartier-bresson-self-published-photobook-award-shortlist",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -940,7 +940,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/lost-music-venues",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -954,7 +954,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -968,7 +968,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/sacred-treasures-from-kyiv",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -982,7 +982,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/samuel-palmer-and-modern-art",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -996,7 +996,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -1010,7 +1010,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.vam.ac.uk/exhibitions/urushi-now-contemporary-japanese-lacquer",
       "evidence": "Official exhibition page and verified venue policies provide no explicit admission price evidence.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.4
     },
     {
@@ -1024,7 +1024,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/cosimo-i-de-medici-art-and-dynasty/",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {
@@ -1038,7 +1038,7 @@
       "evidenceScope": "source-page",
       "evidenceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
       "evidence": "Price status extracted from the official exhibition page.",
-      "verifiedAt": "2026-11-16",
+      "verifiedAt": "2026-11-23",
       "confidenceScore": 0.85
     },
     {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T11:34:21.686845+00:00",
-  "windowStart": "2026-11-16",
-  "windowEnd": "2026-12-16",
+  "generatedAt": "2026-11-23T12:56:48.271698+00:00",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-12-23",
   "windowKind": "calendar-month-inclusive",
   "rejectedRecords": [
     {
@@ -56,13 +56,6 @@
     },
     {
       "venueId": "saatchi-yates",
-      "title": "Neil Stokoe",
-      "sourceUrl": "https://saatchiyates.com/exhibitions/neil-stokoe",
-      "reasonCode": "generic-listing-not-exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Neil Stokoe 17th January - 25th February 2024 About the exhibition Saatchi Yates is proud to present a solo exhibition by Neil Stokoe, the first posthumous display of works pa…"
-    },
-    {
-      "venueId": "saatchi-yates",
       "title": "Noku / Nauman",
       "sourceUrl": "https://saatchiyates.com/exhibitions/noku-nauman",
       "reasonCode": "generic-listing-not-exhibition",
@@ -83,13 +76,6 @@
       "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Slawn's Studio 22 January - 25 February 2026 About the exhibition For his latest exhibition at Saatchi Yates, London-based artist Slawn turns the gallery into a functioning st…"
     },
     {
-      "venueId": "saatchi-yates",
-      "title": "Sujin Lee",
-      "sourceUrl": "https://saatchiyates.com/exhibitions/sujin-lee-in-hong-kong",
-      "reasonCode": "generic-listing-not-exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Sujin Lee 25th March - 9th April 2024 About the exhibition Opening this March, Sujin Lee’s novel exhibition ‘I Became You’, will be taking place at H Queen’s, Hong Kong. Born…"
-    },
-    {
       "venueId": "john-martin-gallery",
       "title": "Current exhibitions",
       "sourceUrl": "https://jmlondon.com/exhibitions/current/",
@@ -102,13 +88,6 @@
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/past",
       "reasonCode": "generic-listing-not-exhibition",
       "evidence": "Past exhibition £ Exhibition The Credit Suisse Exhibition Frans Hals Past exhibition 30 September 2023 – 21 January 2024 Discover Frans Hals, one of the greatest portrait painters in Western art Past exhibition Free Exhibition Paula Rego: Crivelli's Garden Past exhibition 20 Jul…"
-    },
-    {
-      "venueId": "annely-juda-fine-art",
-      "title": "Current exhibitions",
-      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/current/",
-      "reasonCode": "generic-listing-not-exhibition",
-      "evidence": "Current exhibitions"
     },
     {
       "venueId": "flowers-gallery",
@@ -169,7 +148,7 @@
       "sourceUrl": "https://chisenhale.org.uk/project/wakaliga-uganda/",
       "reasonCode": "official-title-override",
       "evidence": "Official H1 identifies the artist collective and commission title.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "october-gallery-rafael-trelles-caliban-2026-11-26",
@@ -179,17 +158,7 @@
       "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/rafael-trelles-caliban",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "october-gallery-romuald-hazoume-my-blue-period-2026-10-08",
-      "venueId": "october-gallery",
-      "title": "Romuald Hazoumè: My Blue Period",
-      "titleBeforeOverride": "Romuald Hazoumè: My Blue Period",
-      "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/romuald-hazoume-my-blue-period",
-      "reasonCode": "official-source-title",
-      "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "kristin-hjellegjerde-gallery-ruth-speer-the-village-2026-11-13",
@@ -199,27 +168,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/600/overview/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "matts-gallery-annie-whiles-doorway-guardians-2026-09-30",
-      "venueId": "matts-gallery",
-      "title": "Annie Whiles — Doorway Guardians",
-      "titleBeforeOverride": "Annie Whiles — Doorway Guardians",
-      "sourceUrl": "https://www.mattsgallery.org/exhibitions/doorway-guardians",
-      "reasonCode": "official-title-override",
-      "evidence": "Official page names Annie Whiles as the artist; Matt’s Gallery is the venue, not the artist.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "matts-gallery-imogen-stidworthy-skydde-2026-09-30",
-      "venueId": "matts-gallery",
-      "title": "Imogen Stidworthy — Skydde",
-      "titleBeforeOverride": "Imogen Stidworthy — Skydde",
-      "sourceUrl": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-",
-      "reasonCode": "official-title-override",
-      "evidence": "Official page names Imogen Stidworthy as the artist; Matt’s Gallery is the venue, not the artist.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-2026-11-13",
@@ -229,7 +178,7 @@
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/684/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-13-november-2026-23-january-2027-2026-11-13",
@@ -239,7 +188,7 @@
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/684/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "victoria-miro-conrad-shawcross-shadows-of-the-mechanism-2026-11-26",
@@ -249,7 +198,7 @@
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "victoria-miro-conrad-shawcross-shadows-of-the-mechanism-26-november-2026-23-january-2027-2026-11-26",
@@ -259,7 +208,7 @@
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-the-90s-art-and-fashion-2026-10-20",
@@ -269,7 +218,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s/relaxed-hours-the-90s-art-and-fashion",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-the-90s-art-and-fashion-2026-11-17",
@@ -279,7 +228,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s/relaxed-hours-the-90s-art-and-fashion",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-vanessa-bell-and-duncan-grant-2026-11-18",
@@ -289,7 +238,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant/relaxed-hours-bell-and-grant",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-britain-the-90s-art-and-fashion-2026-10-08",
@@ -299,7 +248,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-britain-vanessa-bell-duncan-grant-2026-11-12",
@@ -309,7 +258,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "whitechapel-gallery-cecilia-vicuna-foraging-quipu-2026-10-07",
@@ -319,7 +268,7 @@
       "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna-foraging-quipu/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "whitechapel-gallery-cecilia-vicuna-living-threads-2026-10-07",
@@ -329,17 +278,7 @@
       "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/cecilia-vicuna/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "pippy-houldsworth-gallery-george-wilkin-20-november-2026-9-january-2027-2026-11-20",
-      "venueId": "pippy-houldsworth-gallery",
-      "title": "George Wilkin | 20 November 2026 - 9 January 2027",
-      "titleBeforeOverride": "George Wilkin | 20 November 2026 - 9 January 2027",
-      "sourceUrl": "https://www.houldsworth.co.uk/exhibitions/176-george-wilkin-ad-libidinum/press_release_text/",
-      "reasonCode": "official-source-title",
-      "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "sadie-coles-hq-hidden-breeze-nabuqi-2026-11-25",
@@ -349,7 +288,7 @@
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "sadie-coles-hq-jim-lambie-jim-lambie-2026-11-18",
@@ -359,37 +298,17 @@
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
-      "exhibitionId": "sadie-coles-hq-nicole-eisenman-2026-09-23",
+      "exhibitionId": "sadie-coles-hq-rushes-karimah-ashadu-2026-12-02",
       "venueId": "sadie-coles-hq",
-      "title": "Nicole Eisenman",
-      "titleBeforeOverride": "Nicole Eisenman",
-      "sourceUrl": "https://www.sadiecoles.com/exhibitions/nicole-eisenman-2",
-      "reasonCode": "official-title-override",
-      "evidence": "Official H1 contains the artist name once; Open Graph metadata duplicates it.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "david-zwirner-london-no-plan-at-all-prints-from-borch-editions-2026-11-05",
-      "venueId": "david-zwirner-london",
-      "title": "No Plan at All: Prints from BORCH Editions",
-      "titleBeforeOverride": "No Plan at All: Prints from BORCH Editions",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/no-plan-at-all-prints-from-borch-editions",
+      "title": "RUSHES | Karimah Ashadu",
+      "titleBeforeOverride": "RUSHES | Karimah Ashadu",
+      "sourceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "david-zwirner-london-unseen-until-now-2026-11-25",
-      "venueId": "david-zwirner-london",
-      "title": "Unseen. Until Now.",
-      "titleBeforeOverride": "Unseen. Until Now.",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-      "reasonCode": "official-source-title",
-      "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "the-courtauld-gallery-salman-toor-someone-like-you-2026-10-02",
@@ -399,17 +318,7 @@
       "sourceUrl": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "maddox-gallery-cooper-in-good-company-2026-11-19",
-      "venueId": "maddox-gallery",
-      "title": "Cooper: In Good Company",
-      "titleBeforeOverride": "Cooper: In Good Company",
-      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
-      "reasonCode": "official-source-title",
-      "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-emmanuel-awuni-2026-09-29",
@@ -419,7 +328,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-emmanuel-awuni",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-in-provence-and-southern-france-2026-09-29",
@@ -429,7 +338,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-barbara-rae-ra",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-in-the-cradle-of-british-art-john-constable-and-the-ra-2026-10-12",
@@ -439,7 +348,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/john-constable-at-ra",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-nicole-eisenman-2026-09-22",
@@ -449,7 +358,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/nicole-eisenman-courtyard-sculpture",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-painting-the-french-riviera-2026-10-02",
@@ -459,7 +368,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-peggy-guggenheim-in-london-2026-11-21",
@@ -469,7 +378,17 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "royal-academy-sequence-2026-11-20",
+      "venueId": "royal-academy",
+      "title": "SEQUENCE",
+      "titleBeforeOverride": "SEQUENCE",
+      "sourceUrl": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence",
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-the-john-madejski-fine-rooms-2025-12-16",
@@ -479,7 +398,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/fine-rooms-open",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "royal-academy-white-cube-x-ra-2026-10-06",
@@ -489,7 +408,7 @@
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-white-cube",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "national-gallery-renoir-and-love-2026-10-03",
@@ -499,7 +418,7 @@
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "national-gallery-van-eyck-the-portraits-2026-11-21",
@@ -509,7 +428,7 @@
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "national-gallery-yinka-shonibare-and-thomas-gainsborough-a-conversation-2026-10-15",
@@ -519,7 +438,17 @@
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "blueshop-cottage-earth-mysteries-by-sam-douglas-gallery-1-2026-12-02",
+      "venueId": "blueshop-cottage",
+      "title": "'Earth Mysteries' by Sam Douglas | Gallery 1",
+      "titleBeforeOverride": "'Earth Mysteries' by Sam Douglas | Gallery 1 — Blue Shop Cottage",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
+      "reasonCode": "venue-site-affix-normalized",
+      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "blueshop-cottage-mutinous-bodies-and-other-stories-by-jenny-lewis-gallery-2-2026-11-11",
@@ -529,7 +458,17 @@
       "sourceUrl": "https://www.blueshopcottage.com/exhibitions/jenny-lewis",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "blueshop-cottage-the-lightest-dance-by-ines-fernandez-de-cordova-gallery-2-2026-12-02",
+      "venueId": "blueshop-cottage",
+      "title": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2",
+      "titleBeforeOverride": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2 — Blue Shop Cottage",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
+      "reasonCode": "venue-site-affix-normalized",
+      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "blueshop-cottage-to-be-pretty-and-free-by-ned-elliott-gallery-1-2026-11-11",
@@ -539,17 +478,37 @@
       "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ned-elliott-2026",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-2026-11-19",
       "venueId": "annely-juda-fine-art",
       "title": "Leon Kossoff | 19 November 2026 - 30 January 2027",
       "titleBeforeOverride": "Leon Kossoff | 19 November 2026 - 30 January 2027",
-      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/overview/",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/installation_shots/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-video-2026-11-19",
+      "venueId": "annely-juda-fine-art",
+      "title": "Leon Kossoff | 19 November 2026 - 30 January 2027 - Video",
+      "titleBeforeOverride": "Leon Kossoff | 19 November 2026 - 30 January 2027 - Video",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/video/",
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "annely-juda-fine-art-works-leon-kossoff-2026-11-19",
+      "venueId": "annely-juda-fine-art",
+      "title": "Works - Leon Kossoff",
+      "titleBeforeOverride": "Works - Leon Kossoff",
+      "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/works/",
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "auto-italia-magic-system-2026-11-26",
@@ -559,7 +518,7 @@
       "sourceUrl": "https://autoitaliasoutheast.org/projects/magic-system/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "auto-italia-magic-system-2026-11-27",
@@ -569,7 +528,7 @@
       "sourceUrl": "https://autoitaliasoutheast.org/projects/magic-system/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "camden-art-centre-liz-larner-a-hard-line-to-bend-2026-09-11",
@@ -579,7 +538,7 @@
       "sourceUrl": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend",
       "reasonCode": "official-title-override",
       "evidence": "Official page identifies Liz Larner as the artist and A hard line to bend as the exhibition.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "design-museum-es-devlin-other-worlds-2026-10-02",
@@ -589,7 +548,7 @@
       "sourceUrl": "https://designmuseum.org/exhibitions/es-devlin-other-worlds",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "design-museum-platform-simone-brewster-2026-02-13",
@@ -599,7 +558,17 @@
       "sourceUrl": "https://designmuseum.org/exhibitions/platform-simone-brewster",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "design-museum-the-nue-black-aesthetic-2026-11-06",
+      "venueId": "design-museum",
+      "title": "The Nue Black Aesthetic",
+      "titleBeforeOverride": "The Nue Black Aesthetic",
+      "sourceUrl": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "dulwich-picture-gallery-charlie-mackesy-the-boy-the-mole-the-fox-the-horse-and-you-2026-11-03",
@@ -609,7 +578,7 @@
       "sourceUrl": "https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "estorick-collection-exhibitions-tagged-with-intervention-2026-10-28",
@@ -619,7 +588,17 @@
       "sourceUrl": "https://www.estorickcollection.com/exhibitions/tagged-with/intervention",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "garden-museum-sabine-moritz-2026-10-08",
+      "venueId": "garden-museum",
+      "title": "Sabine Moritz",
+      "titleBeforeOverride": "Sabine Moritz - Garden Museum",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
+      "reasonCode": "venue-site-affix-normalized",
+      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "gasworks-umi-ishihara-nocturnal-melody-2026-10-10",
@@ -629,17 +608,27 @@
       "sourceUrl": "https://www.gasworks.org.uk/exhibitions/umi-ishihara/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
+      "venueId": "museum-of-the-home",
+      "title": "Victorian Britain at Christmas",
+      "titleBeforeOverride": "Victorian Britain at Christmas - Museum of the Home",
+      "sourceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
+      "reasonCode": "venue-site-affix-normalized",
+      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "museum-of-the-home-winter-market-2026-11-18",
       "venueId": "museum-of-the-home",
       "title": "Winter Market",
-      "titleBeforeOverride": "Winter Market - Museum of the Home",
+      "titleBeforeOverride": "Winter Market",
       "sourceUrl": "https://museumofthehome.org.uk/whats-on/winter-market/",
-      "reasonCode": "venue-site-affix-normalized",
-      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
-      "verifiedAt": "2026-11-16"
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "refuses-at-queensrollahouse-elspeth-vince-soft-tissue-2026-10-09",
@@ -649,7 +638,7 @@
       "sourceUrl": "https://www.instagram.com/p/Dd4SAcair6M/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "sir-john-soanes-museum-michael-landy-future-ruins-2026-10-14",
@@ -659,27 +648,17 @@
       "sourceUrl": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "south-london-gallery-kang-seung-lee-weeds-of-cultivation-2026-12-11",
       "venueId": "south-london-gallery",
       "title": "Kang Seung Lee: Weeds of Cultivation",
-      "titleBeforeOverride": "Kang Seung Lee: Weeds of Cultivation - South London Gallery",
+      "titleBeforeOverride": "Kang Seung Lee: Weeds of Cultivation",
       "sourceUrl": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/",
-      "reasonCode": "venue-site-affix-normalized",
-      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
-      "verifiedAt": "2026-11-16"
-    },
-    {
-      "exhibitionId": "south-london-gallery-monika-sosnowska-weight-of-matter-2026-09-10",
-      "venueId": "south-london-gallery",
-      "title": "Monika Sosnowska: Weight of Matter",
-      "titleBeforeOverride": "Monika Sosnowska: Weight of Matter - South London Gallery",
-      "sourceUrl": "https://www.southlondongallery.org/exhibitions/monika-sosnowska-weight-of-matter/",
-      "reasonCode": "venue-site-affix-normalized",
-      "evidence": "Removed an HTML/SEO venue or parent-institution affix; the remaining text is the specific exhibition title.",
-      "verifiedAt": "2026-11-16"
+      "reasonCode": "official-source-title",
+      "evidence": "Generated title matches the accepted official source metadata.",
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-ana-mendieta-2026-07-14",
@@ -689,7 +668,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-frida-the-making-of-an-icon-2026-06-25",
@@ -699,7 +678,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-frida-the-making-of-an-icon-2026-11-17",
@@ -709,7 +688,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon/frida-the-making-of-an-icon",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-gathering-ground-2025-01-29",
@@ -719,7 +698,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-hyundai-commission-tarek-atoui-2026-10-13",
@@ -729,7 +708,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/tarek-atoui",
       "reasonCode": "official-title-override",
       "evidence": "Official H1 identifies the Hyundai Commission title.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-julio-le-parc-light-colour-action-2026-06-08",
@@ -739,7 +718,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
       "reasonCode": "official-title-override",
       "evidence": "Official exhibition H1 supplies the subtitle omitted by Open Graph metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "tate-modern-light-and-magic-the-birth-of-art-photography-2026-10-14",
@@ -749,7 +728,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
       "reasonCode": "official-title-override",
       "evidence": "Official H1 supplies the exhibition subtitle omitted by Open Graph metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-american-photographs-2025-06-14",
@@ -759,7 +738,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/american-photographs",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-bharti-kher-at-the-v-a-2026-07-20",
@@ -769,7 +748,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-constantinople-to-istanbul-one-city-two-empires-2026-11-07",
@@ -779,7 +758,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-degrees-of-disruption-vera-molnar-and-generative-art-2026-10-16",
@@ -789,7 +768,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-dimensions-contemporary-chinese-studio-crafts-2025-10-28",
@@ -799,7 +778,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/dimensions-contemporary-chinese-studio-crafts",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-freddie-mercury-splendid-things-2026-10-24",
@@ -809,7 +788,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-henri-cartier-bresson-self-published-photobook-award-shortlist-2026-09-21",
@@ -819,7 +798,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/henri-cartier-bresson-self-published-photobook-award-shortlist",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-lost-music-venues-2026-05-30",
@@ -829,7 +808,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/lost-music-venues",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-rising-voices-contemporary-art-from-asia-australia-and-the-pacific-2026-05-16",
@@ -839,7 +818,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-sacred-treasures-from-kyiv-2026-09-14",
@@ -849,7 +828,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/sacred-treasures-from-kyiv",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-samuel-palmer-and-modern-art-2026-10-10",
@@ -859,7 +838,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/samuel-palmer-and-modern-art",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-the-burberry-trench-crafting-an-icon-2026-09-21",
@@ -869,7 +848,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "vam-urushi-now-contemporary-japanese-lacquer-2026-04-30",
@@ -879,7 +858,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/urushi-now-contemporary-japanese-lacquer",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wallace-collection-cosimo-i-de-medici-art-and-dynasty-2026-11-18",
@@ -889,7 +868,7 @@
       "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/cosimo-i-de-medici-art-and-dynasty/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",
@@ -899,7 +878,7 @@
       "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wellcome-collection-audrey-amiss-the-surviving-exhibitions-2026-07-10",
@@ -909,7 +888,7 @@
       "sourceUrl": "https://wellcomecollection.org/exhibitions/audrey-amiss-the-surviving-exhibitions",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wellcome-collection-rudy-loewe-intimacies-of-care-spaces-of-grief-and-possibility-2026-07-10",
@@ -919,7 +898,7 @@
       "sourceUrl": "https://wellcomecollection.org/exhibitions/rudy-loewe-intimacies-of-care-spaces-of-grief-and-possibility",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wellcome-collection-tenderness-and-rage-2026-05-29",
@@ -929,7 +908,7 @@
       "sourceUrl": "https://wellcomecollection.org/exhibitions/tenderness-and-rage",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     },
     {
       "exhibitionId": "wellcome-collection-the-coming-of-age-2026-03-26",
@@ -939,7 +918,7 @@
       "sourceUrl": "https://wellcomecollection.org/exhibitions/the-coming-of-age",
       "reasonCode": "official-source-title",
       "evidence": "Generated title matches the accepted official source metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-23"
     }
   ]
 }

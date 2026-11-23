@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T11:34:21.667116+00:00",
-  "windowStart": "2026-11-16",
-  "windowEnd": "2026-12-16",
+  "generatedAt": "2026-11-23T12:56:48.259398+00:00",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-12-23",
   "windowKind": "calendar-month-inclusive",
   "windowInclusiveDays": 31,
   "userAgent": "LondonExhibitionsBot/1.0 (private non-commercial exhibition index; contact: Tim Green)",
   "totalVenues": 100,
-  "successfulScrapes": 37,
-  "linkOnlyBlockedFailedOrUnverified": 63,
+  "successfulScrapes": 35,
+  "linkOnlyBlockedFailedOrUnverified": 65,
   "exhibitionsFound": 78,
-  "activeLondonVenues": 30,
-  "rejectedCandidates": 1060,
-  "rejectedNonLondonRecords": 197,
-  "rejectedLocationUnverifiedRecords": 41,
+  "activeLondonVenues": 27,
+  "rejectedCandidates": 1057,
+  "rejectedNonLondonRecords": 188,
+  "rejectedLocationUnverifiedRecords": 42,
   "priorityInstitutionCount": 53,
   "priorityVenueRecordCount": 54,
-  "priorityInstitutionsWithVerifiedShows": 15,
-  "priorityExhibitionsFound": 38,
+  "priorityInstitutionsWithVerifiedShows": 11,
+  "priorityExhibitionsFound": 34,
   "addressVerifiedVenues": 53,
   "addressUnresolvedVenues": 47,
-  "titleOverridesApplied": 11,
-  "independentPolicyFreeExhibitions": 2,
+  "titleOverridesApplied": 9,
+  "independentPolicyFreeExhibitions": 1,
   "exhibitionsWithImages": 78,
   "exhibitionsMissingImages": 0,
-  "privateViewCount": 4,
+  "privateViewCount": 2,
   "openTodayPriceCountsBeforePolicy": {
     "free": 20,
-    "paid": 15,
-    "unknown": 24
+    "paid": 22,
+    "unknown": 26
   },
   "openTodayPriceCounts": {
-    "free": 28,
-    "paid": 15,
-    "unknown": 16
+    "free": 27,
+    "paid": 22,
+    "unknown": 19
   },
   "priorityGaps": [
     {
@@ -180,6 +180,17 @@
       "locationVerified": false
     },
     {
+      "rank": 17,
+      "name": "Matt's Gallery",
+      "venueIds": [
+        "matts-gallery"
+      ],
+      "statuses": [
+        "no-current-shows"
+      ],
+      "locationVerified": true
+    },
+    {
       "rank": 18,
       "name": "Maureen Paley",
       "venueIds": [
@@ -197,7 +208,7 @@
         "kate-macgarry"
       ],
       "statuses": [
-        "unresolved"
+        "no-current-shows"
       ],
       "locationVerified": true
     },
@@ -253,6 +264,17 @@
       ],
       "statuses": [
         "failed"
+      ],
+      "locationVerified": true
+    },
+    {
+      "rank": 28,
+      "name": "Pippy Houldsworth Gallery",
+      "venueIds": [
+        "pippy-houldsworth-gallery"
+      ],
+      "statuses": [
+        "unresolved"
       ],
       "locationVerified": true
     },
@@ -391,6 +413,17 @@
       "locationVerified": false
     },
     {
+      "rank": 42,
+      "name": "David Zwirner London",
+      "venueIds": [
+        "david-zwirner-london"
+      ],
+      "statuses": [
+        "blocked"
+      ],
+      "locationVerified": true
+    },
+    {
       "rank": 43,
       "name": "White Cube Mason's Yard",
       "venueIds": [
@@ -411,6 +444,17 @@
         "unresolved"
       ],
       "locationVerified": false
+    },
+    {
+      "rank": 46,
+      "name": "Maddox Gallery",
+      "venueIds": [
+        "maddox-gallery"
+      ],
+      "statuses": [
+        "unresolved"
+      ],
+      "locationVerified": true
     },
     {
       "rank": 47,
@@ -459,14 +503,14 @@
   ],
   "statusCounts": {
     "ambiguous": 3,
-    "blocked": 12,
+    "blocked": 13,
     "closed": 2,
     "failed": 3,
     "instagram-only": 1,
-    "no-current-shows": 7,
-    "success": 30,
+    "no-current-shows": 8,
+    "success": 27,
     "temporarily-closed-unverified": 1,
-    "unresolved": 41
+    "unresolved": 42
   },
   "accuracyClaim": null,
   "accuracyNote": "No accuracy percentage is claimed; spot-check measurement has not been run."

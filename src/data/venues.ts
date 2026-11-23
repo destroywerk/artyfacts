@@ -40,7 +40,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 7
   },
   {
@@ -79,9 +79,9 @@ export const venues: Venue[] = [
         "close": "17:30"
       }
     },
-    "hoursLastChecked": "2026-11-16",
+    "hoursLastChecked": "2026-11-23",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 10
   },
   {
@@ -126,49 +126,8 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 16
-  },
-  {
-    "id": "matts-gallery",
-    "name": "Matt's Gallery",
-    "type": "independent",
-    "address": "6 Charles Clowes Walk, Nine Elms",
-    "postcode": "SW11 7AN",
-    "coordinates": {
-      "lat": 51.481047,
-      "lng": -0.132567
-    },
-    "area": "South West & Lambeth",
-    "website": "https://www.mattsgallery.org/",
-    "whatsOnUrl": "https://www.mattsgallery.org/exhibitions",
-    "instagramUrl": null,
-    "openingHours": {
-      "wednesday": {
-        "open": "12:00",
-        "close": "18:00"
-      },
-      "thursday": {
-        "open": "12:00",
-        "close": "18:00"
-      },
-      "friday": {
-        "open": "12:00",
-        "close": "18:00"
-      },
-      "saturday": {
-        "open": "12:00",
-        "close": "18:00"
-      },
-      "sunday": {
-        "open": "12:00",
-        "close": "18:00"
-      }
-    },
-    "hoursLastChecked": "2026-10-06",
-    "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
-    "priorityRank": 17
   },
   {
     "id": "victoria-miro",
@@ -208,7 +167,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 22
   },
   {
@@ -257,7 +216,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 23
   },
   {
@@ -302,49 +261,8 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 26
-  },
-  {
-    "id": "pippy-houldsworth-gallery",
-    "name": "Pippy Houldsworth Gallery",
-    "type": "commercial",
-    "address": "6 Heddon Street",
-    "postcode": "W1B 4BT",
-    "coordinates": {
-      "lat": 51.511057,
-      "lng": -0.139396
-    },
-    "area": "Central",
-    "website": "https://www.houldsworth.co.uk/",
-    "whatsOnUrl": "https://www.houldsworth.co.uk/exhibitions/",
-    "instagramUrl": null,
-    "openingHours": {
-      "tuesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "wednesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "thursday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "friday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "saturday": {
-        "open": "11:00",
-        "close": "18:00"
-      }
-    },
-    "hoursLastChecked": "2026-10-06",
-    "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
-    "priorityRank": 28
   },
   {
     "id": "sadie-coles-hq",
@@ -384,49 +302,8 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 39
-  },
-  {
-    "id": "david-zwirner-london",
-    "name": "David Zwirner London",
-    "type": "commercial",
-    "address": "24 Grafton Street",
-    "postcode": "W1S 4EZ",
-    "coordinates": {
-      "lat": 51.509477,
-      "lng": -0.143005
-    },
-    "area": "Central",
-    "website": "https://www.davidzwirner.com/locations/london",
-    "whatsOnUrl": "https://www.davidzwirner.com/exhibitions",
-    "instagramUrl": null,
-    "openingHours": {
-      "tuesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "wednesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "thursday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "friday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "saturday": {
-        "open": "10:00",
-        "close": "18:00"
-      }
-    },
-    "hoursLastChecked": "2026-11-16",
-    "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
-    "priorityRank": 42
   },
   {
     "id": "the-courtauld-gallery",
@@ -474,49 +351,8 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 45
-  },
-  {
-    "id": "maddox-gallery",
-    "name": "Maddox Gallery",
-    "type": "commercial",
-    "address": "9 Maddox Street London",
-    "postcode": "W1S 2QE",
-    "coordinates": {
-      "lat": 51.513312,
-      "lng": -0.141538
-    },
-    "area": "Central",
-    "website": "https://maddoxgallery.com/",
-    "whatsOnUrl": "https://maddoxgallery.com/exhibitions/",
-    "instagramUrl": null,
-    "openingHours": {
-      "monday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "tuesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "wednesday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "thursday": {
-        "open": "10:00",
-        "close": "18:00"
-      },
-      "friday": {
-        "open": "10:00",
-        "close": "18:00"
-      }
-    },
-    "hoursLastChecked": "2026-11-16",
-    "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
-    "priorityRank": 46
   },
   {
     "id": "royal-academy",
@@ -560,7 +396,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 49
   },
   {
@@ -609,7 +445,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 50
   },
   {
@@ -642,7 +478,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": 53
   },
   {
@@ -662,7 +498,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -699,7 +535,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -744,7 +580,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -764,7 +600,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -804,7 +640,27 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
+    "priorityRank": null
+  },
+  {
+    "id": "garden-museum",
+    "name": "Garden Museum",
+    "type": "independent",
+    "address": "Lambeth Palace Road London",
+    "postcode": "SE1 7LB",
+    "coordinates": {
+      "lat": 51.495049,
+      "lng": -0.120196
+    },
+    "area": "South Bank & Bankside",
+    "website": "https://gardenmuseum.org.uk/",
+    "whatsOnUrl": "https://gardenmuseum.org.uk/exhibitions/",
+    "instagramUrl": null,
+    "openingHours": null,
+    "hoursLastChecked": null,
+    "scrapeMethod": "website",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -824,7 +680,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -844,7 +700,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -884,7 +740,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -904,7 +760,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -953,7 +809,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -1002,7 +858,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -1022,7 +878,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   },
   {
@@ -1042,7 +898,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-16",
+    "lastSuccessfulScrape": "2026-11-23",
     "priorityRank": null
   }
 ];
