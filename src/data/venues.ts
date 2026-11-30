@@ -40,7 +40,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 7
   },
   {
@@ -79,10 +79,30 @@ export const venues: Venue[] = [
         "close": "17:30"
       }
     },
-    "hoursLastChecked": "2026-11-23",
+    "hoursLastChecked": "2026-11-30",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 10
+  },
+  {
+    "id": "hannah-barry-gallery",
+    "name": "Hannah Barry Gallery",
+    "type": "commercial",
+    "address": "4 Holly Grove, Peckham",
+    "postcode": "SE15 5DF",
+    "coordinates": {
+      "lat": 51.469744,
+      "lng": -0.071517
+    },
+    "area": "South East",
+    "website": "https://hannahbarry.com/",
+    "whatsOnUrl": "https://hannahbarry.com/exhibitions",
+    "instagramUrl": null,
+    "openingHours": null,
+    "hoursLastChecked": null,
+    "scrapeMethod": "website",
+    "lastSuccessfulScrape": "2026-11-30",
+    "priorityRank": 14
   },
   {
     "id": "kristin-hjellegjerde-gallery",
@@ -126,7 +146,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 16
   },
   {
@@ -167,7 +187,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 22
   },
   {
@@ -216,7 +236,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 23
   },
   {
@@ -261,8 +281,53 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 26
+  },
+  {
+    "id": "ben-brown-fine-arts",
+    "name": "Ben Brown Fine Arts",
+    "type": "commercial",
+    "address": "12 Brook's Mews",
+    "postcode": "W1K 4DG",
+    "coordinates": {
+      "lat": 51.512413,
+      "lng": -0.146114
+    },
+    "area": "Central",
+    "website": "https://www.benbrownfinearts.com/",
+    "whatsOnUrl": "https://www.benbrownfinearts.com/exhibitions/",
+    "instagramUrl": null,
+    "openingHours": {
+      "monday": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "tuesday": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "wednesday": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "thursday": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "friday": {
+        "open": "11:00",
+        "close": "18:00"
+      },
+      "saturday": {
+        "open": "10:30",
+        "close": "14:30"
+      }
+    },
+    "hoursLastChecked": "2026-10-06",
+    "scrapeMethod": "website",
+    "lastSuccessfulScrape": "2026-11-30",
+    "priorityRank": 35
   },
   {
     "id": "sadie-coles-hq",
@@ -302,7 +367,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 39
   },
   {
@@ -351,7 +416,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 45
   },
   {
@@ -396,7 +461,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 49
   },
   {
@@ -445,7 +510,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 50
   },
   {
@@ -478,7 +543,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": 53
   },
   {
@@ -498,7 +563,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -535,7 +600,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -580,7 +645,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -600,7 +665,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -640,7 +705,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -660,7 +725,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -680,7 +745,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -700,27 +765,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
-    "priorityRank": null
-  },
-  {
-    "id": "refuses-at-queensrollahouse",
-    "name": "Refusés at Queensrollahouse",
-    "type": "independent",
-    "address": "18 Trading Estate Road",
-    "postcode": "NW10 7LU",
-    "coordinates": {
-      "lat": 51.526479,
-      "lng": -0.268658
-    },
-    "area": "South Kensington & West",
-    "website": "https://refuses.info/",
-    "whatsOnUrl": "https://refuses.info/Archive",
-    "instagramUrl": "https://www.instagram.com/r.efuses/",
-    "openingHours": null,
-    "hoursLastChecked": null,
-    "scrapeMethod": "link-only",
-    "lastSuccessfulScrape": null,
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -740,7 +785,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -760,7 +805,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -809,7 +854,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -858,7 +903,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -878,7 +923,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   },
   {
@@ -898,7 +943,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-11-23",
+    "lastSuccessfulScrape": "2026-11-30",
     "priorityRank": null
   }
 ];

@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T12:56:48.259398+00:00",
-  "windowStart": "2026-11-23",
-  "windowEnd": "2026-12-23",
+  "generatedAt": "2026-11-30T13:56:54.176395+00:00",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-30",
   "windowKind": "calendar-month-inclusive",
   "windowInclusiveDays": 31,
   "userAgent": "LondonExhibitionsBot/1.0 (private non-commercial exhibition index; contact: Tim Green)",
   "totalVenues": 100,
   "successfulScrapes": 35,
   "linkOnlyBlockedFailedOrUnverified": 65,
-  "exhibitionsFound": 78,
-  "activeLondonVenues": 27,
-  "rejectedCandidates": 1057,
-  "rejectedNonLondonRecords": 188,
-  "rejectedLocationUnverifiedRecords": 42,
+  "exhibitionsFound": 80,
+  "activeLondonVenues": 28,
+  "rejectedCandidates": 1051,
+  "rejectedNonLondonRecords": 186,
+  "rejectedLocationUnverifiedRecords": 34,
   "priorityInstitutionCount": 53,
   "priorityVenueRecordCount": 54,
-  "priorityInstitutionsWithVerifiedShows": 11,
-  "priorityExhibitionsFound": 34,
+  "priorityInstitutionsWithVerifiedShows": 13,
+  "priorityExhibitionsFound": 35,
   "addressVerifiedVenues": 53,
   "addressUnresolvedVenues": 47,
-  "titleOverridesApplied": 9,
+  "titleOverridesApplied": 6,
   "independentPolicyFreeExhibitions": 1,
-  "exhibitionsWithImages": 78,
+  "exhibitionsWithImages": 80,
   "exhibitionsMissingImages": 0,
-  "privateViewCount": 2,
+  "privateViewCount": 1,
   "openTodayPriceCountsBeforePolicy": {
-    "free": 20,
+    "free": 24,
     "paid": 22,
-    "unknown": 26
+    "unknown": 28
   },
   "openTodayPriceCounts": {
-    "free": 27,
+    "free": 31,
     "paid": 22,
-    "unknown": 19
+    "unknown": 21
   },
   "priorityGaps": [
     {
@@ -154,17 +154,6 @@
       ],
       "statuses": [
         "unresolved"
-      ],
-      "locationVerified": true
-    },
-    {
-      "rank": 14,
-      "name": "Hannah Barry Gallery",
-      "venueIds": [
-        "hannah-barry-gallery"
-      ],
-      "statuses": [
-        "no-current-shows"
       ],
       "locationVerified": true
     },
@@ -347,17 +336,6 @@
       "locationVerified": false
     },
     {
-      "rank": 35,
-      "name": "Ben Brown Fine Arts",
-      "venueIds": [
-        "ben-brown-fine-arts"
-      ],
-      "statuses": [
-        "unresolved"
-      ],
-      "locationVerified": true
-    },
-    {
       "rank": 36,
       "name": "Thaddaeus Ropac London",
       "venueIds": [
@@ -507,10 +485,11 @@
     "closed": 2,
     "failed": 3,
     "instagram-only": 1,
-    "no-current-shows": 8,
-    "success": 27,
+    "link-only": 1,
+    "no-current-shows": 7,
+    "success": 28,
     "temporarily-closed-unverified": 1,
-    "unresolved": 42
+    "unresolved": 41
   },
   "accuracyClaim": null,
   "accuracyNote": "No accuracy percentage is claimed; spot-check measurement has not been run."

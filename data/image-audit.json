@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T12:56:48.274498+00:00",
-  "windowStart": "2026-11-23",
-  "windowEnd": "2026-12-23",
+  "generatedAt": "2026-11-30T13:56:54.202551+00:00",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-30",
   "windowKind": "calendar-month-inclusive",
   "records": [
     {
@@ -14,7 +14,7 @@
       "imageUrl": "https://chisenhale.org.uk/img/contain/1200/1200/2026/10/12/1_2026_10_-_3.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "october-gallery-rafael-trelles-caliban-2026-11-26",
@@ -25,7 +25,18 @@
       "imageUrl": "https://octobergallery.co.uk/website_safezone/images/figures/rafael_trelles_caliban_squarish.webp",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "exhibitionId": "hannah-barry-gallery-leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027-hannah-barry-gallery-2026-11-26",
+      "venueId": "hannah-barry-gallery",
+      "title": "Leo Benavides & Ellen Poppy Hill - Triple Socket (26 November 2026 – 23 January 2027) • Hannah Barry Gallery",
+      "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+      "status": "exhibition-official",
+      "imageUrl": "https://hannahbarry.com/wp-content/uploads/2026/11/DSC8504LR.jpg",
+      "cachedThumbnail": null,
+      "reason": "Official exhibition installation image extracted from the gallery's dedicated image template.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "kristin-hjellegjerde-gallery-ruth-speer-the-village-2026-11-13",
@@ -36,7 +47,7 @@
       "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-kh/usr/images/exhibitions/main_image_override/600/rsp-0025-image-2-1-.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-2026-11-13",
@@ -47,7 +58,7 @@
       "imageUrl": "https://static-assets.artlogic.net/w_3000,c_limit,f_auto,fl_lossy,q_auto/ws-victoriamiro3/usr/library/images/main/feature_panels/2670/alchemies_1.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-13-november-2026-23-january-2027-2026-11-13",
@@ -66,10 +77,10 @@
       "title": "Conrad Shawcross: Shadows of the Mechanism",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
       "status": "official-remote-image",
-      "imageUrl": "https://www.victoria-miro.com/custom_images/1200x630c/usr/images/news/main_image/2466/conrad-shawcross_eye-of-the-needle-time-pebble-e30a13-_2026_frieze-sculpture-2026_presented-by-victoria-miro_photo-by-linda-nylind_01_retouched.jpg",
+      "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-victoriamiro3/usr/images/viewing_rooms/main_image_override/items/70/709ccccae9f14d4489aba2bfa49d5482/conrad-shawcross_shadows-of-the-mechanism_4.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "victoria-miro-conrad-shawcross-shadows-of-the-mechanism-26-november-2026-23-january-2027-2026-11-26",
@@ -81,6 +92,17 @@
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
       "verifiedAt": "2026-11-23"
+    },
+    {
+      "exhibitionId": "tate-britain-art-now-clara-hastrup-2026-12-04",
+      "venueId": "tate-britain",
+      "title": "Art Now: Clara Hastrup",
+      "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
+      "status": "official-remote-image",
+      "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Art_Now_Clara_Hastrup_lead_image.width-600.jpg",
+      "cachedThumbnail": null,
+      "reason": "Usable image extracted from official structured or social metadata.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-the-90s-art-and-fashion-2026-10-20",
@@ -113,7 +135,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Tate_Website_-_VBDG_2.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-britain-the-90s-art-and-fashion-2026-10-08",
@@ -124,7 +146,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-britain-vanessa-bell-duncan-grant-2026-11-12",
@@ -135,7 +157,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Tate_Website_-_VBDG_2.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "whitechapel-gallery-cecilia-vicuna-foraging-quipu-2026-10-07",
@@ -160,15 +182,26 @@
       "verifiedAt": "2026-10-12"
     },
     {
+      "exhibitionId": "ben-brown-fine-arts-the-architecture-of-seeing-2026-11-25",
+      "venueId": "ben-brown-fine-arts",
+      "title": "The Architecture of Seeing",
+      "sourceUrl": "https://www.benbrownfinearts.com/exhibitions/237-thearchitectureofseeing-photographyandthedusseldorfschool/",
+      "status": "official-remote-image",
+      "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-benbrownfinearts/usr/images/exhibitions/main_image_override/237/gursky-pyongyang-iii-2007-gur00017-_scale_1.jpg",
+      "cachedThumbnail": null,
+      "reason": "Usable image extracted from official structured or social metadata.",
+      "verifiedAt": "2026-11-30"
+    },
+    {
       "exhibitionId": "sadie-coles-hq-hidden-breeze-nabuqi-2026-11-25",
       "venueId": "sadie-coles-hq",
       "title": "Hidden Breeze | Nabuqi",
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
       "status": "official-remote-image",
-      "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Nabuqi/Exhibitions/2026-Kingly-Street/6661790150667_.pic.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1794224094&s=c645fed219394f8ba02b1db51ebf6286",
+      "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Nabuqi/Exhibitions/2026-Kingly-Street/Installation_view__Nabuqi__Hidden_Breeze__Sadie_Coles_HQ__Kingly_Street__25_November_2026_-_20_February_2027_1.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1795694234&s=3e9615a67d47ca916612e52028a6e539",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "sadie-coles-hq-jim-lambie-jim-lambie-2026-11-18",
@@ -176,10 +209,10 @@
       "title": "Jim Lambie | Jim Lambie",
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
       "status": "official-remote-image",
-      "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Jim-Lambie/2026-Bury-Street/JL_Web_3x4.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1794222559&s=1e3ebb697b89115744398c32235a0d70",
+      "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Jim-Lambie/2026-Bury-Street/Artworks/HQ30-JL23262S_PEARL-SKY_2026_4x3.jpg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1795448127&s=28f5288efab5341cc087722a0883b8a5",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "sadie-coles-hq-rushes-karimah-ashadu-2026-12-02",
@@ -190,7 +223,7 @@
       "imageUrl": "https://sadie-coles.transforms.svdcdn.com/production/images/Artists/Karimah-Ashadu/Exhibitions/2026-SCHQ/HR_WAVES_Foam_Bucket_2026_Research_Still_Karimah_Ashadu.jpeg?w=1200&h=630&q=82&auto=format&fit=crop&dm=1794919457&s=6c89a2ac14cedef394f56767ff244e68",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "the-courtauld-gallery-salman-toor-someone-like-you-2026-10-02",
@@ -201,7 +234,7 @@
       "imageUrl": "https://courtauld.ac.uk/wp-content/uploads/2025/09/toor-social.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-emmanuel-awuni-2026-09-29",
@@ -212,7 +245,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/ms4gbus311e686ob0u.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-in-provence-and-southern-france-2026-09-29",
@@ -223,7 +256,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/mspy1rdx22vb4tsyes.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-in-the-cradle-of-british-art-john-constable-and-the-ra-2026-10-12",
@@ -256,7 +289,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/00tadbg01g6et9i2.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-peggy-guggenheim-in-london-2026-11-21",
@@ -267,7 +300,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/00tadbpgz65wqiib.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-sequence-2026-11-20",
@@ -278,7 +311,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/mwovrxh51xunju0pge.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-the-john-madejski-fine-rooms-2025-12-16",
@@ -289,7 +322,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/00tadbhlohzn1n0l.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "royal-academy-white-cube-x-ra-2026-10-06",
@@ -300,7 +333,7 @@
       "imageUrl": "https://cdn.royalacademy.org.uk/images/mspxugvb2hagraz1c1.jpg?width=800&ratio=4:3&format=auto",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "national-gallery-renoir-and-love-2026-10-03",
@@ -311,7 +344,7 @@
       "imageUrl": "https://www.nationalgallery.org.uk/media/piomihjm/renoir-exhibition-sc383167-hero-slideshow-phase-2-2000x1000.jpg?cc=0.2500080474962532,0,0.24999195250374678,0&amp;width=800&amp;height=800&amp;v=1dd75e6633bbc50",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "national-gallery-van-eyck-the-portraits-2026-11-21",
@@ -322,7 +355,7 @@
       "imageUrl": "https://www.nationalgallery.org.uk/media/lt0hqug1/van-eyck-ng0222-exhibition-hero-slideshow-phase-2-2000x1000.jpg?cc=0.08538107676048802,-0.0036529122966609587,0.164618923239512,0.0036529122966609587&amp;width=800&amp;height=800&amp;v=1dd76838acae910",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "national-gallery-yinka-shonibare-and-thomas-gainsborough-a-conversation-2026-10-15",
@@ -333,7 +366,7 @@
       "imageUrl": "https://www.nationalgallery.org.uk/media/mr5f1vw1/yinka-exhibition-ngc-39849-v2-hero-slideshow-2000x1000.jpg?cc=0.15624014640627573,0.06413332894761653,0.5403613345848974,0.3290696330347297&amp;width=800&amp;height=800&amp;v=1dd768e4ab71910",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "blueshop-cottage-earth-mysteries-by-sam-douglas-gallery-1-2026-12-02",
@@ -344,18 +377,7 @@
       "imageUrl": "http://static1.squarespace.com/static/62165cc62f0f7a66c5d2c1c5/t/6b0058c27fa6014852e10729/1795184834572/Assynt_front_THUMB.jpg?format=1500w",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
-    },
-    {
-      "exhibitionId": "blueshop-cottage-mutinous-bodies-and-other-stories-by-jenny-lewis-gallery-2-2026-11-11",
-      "venueId": "blueshop-cottage",
-      "title": "'Mutinous Bodies and other stories' by Jenny Lewis | Gallery 2",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/jenny-lewis",
-      "status": "official-remote-image",
-      "imageUrl": "http://static1.squarespace.com/static/62165cc62f0f7a66c5d2c1c5/t/6aea0b6b259ce4280345985d/1793723243800/Screenshot+2026-11-03+at+16.26.15.png?format=1500w",
-      "cachedThumbnail": null,
-      "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-09"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "blueshop-cottage-the-lightest-dance-by-ines-fernandez-de-cordova-gallery-2-2026-12-02",
@@ -369,17 +391,6 @@
       "verifiedAt": "2026-11-23"
     },
     {
-      "exhibitionId": "blueshop-cottage-to-be-pretty-and-free-by-ned-elliott-gallery-1-2026-11-11",
-      "venueId": "blueshop-cottage",
-      "title": "'To Be Pretty and Free' by Ned Elliott | Gallery 1",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ned-elliott-2026",
-      "status": "official-remote-image",
-      "imageUrl": "http://static1.squarespace.com/static/62165cc62f0f7a66c5d2c1c5/t/6aeb339f90e8f31814159867/1793799071277/Ned_Elliott_BSG_2026_Thumb.jpg?format=1500w",
-      "cachedThumbnail": null,
-      "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-09"
-    },
-    {
       "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-2026-11-19",
       "venueId": "annely-juda-fine-art",
       "title": "Leon Kossoff | 19 November 2026 - 30 January 2027",
@@ -388,7 +399,7 @@
       "imageUrl": "https://static-assets.artlogic.net/w_1388,h_620,c_limit,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/exhibitions/images/exhibitions/407/ajfa_2026_12.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "annely-juda-fine-art-leon-kossoff-19-november-2026-30-january-2027-video-2026-11-19",
@@ -399,7 +410,7 @@
       "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/images/exhibitions/main_image_override/407/lk0603.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "annely-juda-fine-art-works-leon-kossoff-2026-11-19",
@@ -410,7 +421,7 @@
       "imageUrl": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-annelyjudafineart/usr/images/exhibitions/main_image_override/407/lk0603.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "auto-italia-magic-system-2026-11-26",
@@ -432,7 +443,7 @@
       "imageUrl": "https://autoitaliasoutheast.org/wp-content/uploads/2026/10/OPACITY-MAGICSYSTEMLEAD-GRAIN.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "camden-art-centre-liz-larner-a-hard-line-to-bend-2026-09-11",
@@ -443,7 +454,7 @@
       "imageUrl": "https://camdenartcentre.s3.eu-west-2.amazonaws.com/uploads/2026/07/Installation-view-Liz-Larner-A-hard-line-to-bend.-Camden-Art-Centre-2026.-Photo-Rob-Harris-5.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "design-museum-es-devlin-other-worlds-2026-10-02",
@@ -454,7 +465,7 @@
       "imageUrl": "http://designmuseum.org//image/9f022611-7f0e-46be-a6fe-18e919d760e8?width=1920?width=240&height=240",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "design-museum-platform-simone-brewster-2026-02-13",
@@ -465,7 +476,7 @@
       "imageUrl": "http://designmuseum.org//image/89fe1606-4291-492b-930e-042c71229a47?width=1920?width=240&height=240",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "design-museum-the-nue-black-aesthetic-2026-11-06",
@@ -476,7 +487,7 @@
       "imageUrl": "http://designmuseum.org//image/09964afe-3509-4520-a0e5-3f31b3d1cd7d?width=1920?width=240&height=240",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "dulwich-picture-gallery-charlie-mackesy-the-boy-the-mole-the-fox-the-horse-and-you-2026-11-03",
@@ -498,7 +509,7 @@
       "imageUrl": "https://www.estorickcollection.com/img/asset/bWFpbi9pbWcvRXhoaWJpdGlvbnMvMjgtc2VuemEtdGl0b2xvLTI4LS0tMjV4MzUtLS0xOTg0LS0tYWNyaWxpY2ktc3UtdGVsYS5qcGc=?w=600&fit=crop&s=37cab53ba473e8f57bea0e5572567f43",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "garden-museum-sabine-moritz-2026-10-08",
@@ -520,7 +531,7 @@
       "imageUrl": "https://www.gasworks.org.uk/CACHE/images/2026/01/29/GW-EXH-2026-umi_ishihara_install_19_LO/215ac4d160d553ef05f4c14d408ee836.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
@@ -545,17 +556,6 @@
       "verifiedAt": "2026-11-16"
     },
     {
-      "exhibitionId": "refuses-at-queensrollahouse-elspeth-vince-soft-tissue-2026-10-09",
-      "venueId": "refuses-at-queensrollahouse",
-      "title": "Elspeth Vince: Soft Tissue",
-      "sourceUrl": "https://www.instagram.com/p/Dd4SAcair6M/",
-      "status": "official-remote-image",
-      "imageUrl": "https://www.artyfacts.london/images/soft-tissue-elspeth-vince.jpg",
-      "cachedThumbnail": null,
-      "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-10-12"
-    },
-    {
       "exhibitionId": "sir-john-soanes-museum-michael-landy-future-ruins-2026-10-14",
       "venueId": "sir-john-soanes-museum",
       "title": "Michael Landy: Future Ruins",
@@ -564,7 +564,7 @@
       "imageUrl": "https://www.soane.org/sites/default/files/styles/meta_facebook/public/banners/Michael%20Landy%20John%20Soane%20in%20ruins%20web%20banner%20v8.png?itok=lXrkylgF",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "south-london-gallery-kang-seung-lee-weeds-of-cultivation-2026-12-11",
@@ -586,7 +586,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Ana_Mendieta_lead_img.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-modern-frida-the-making-of-an-icon-2026-06-25",
@@ -597,7 +597,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Frida_Kahlo_lead.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-modern-frida-the-making-of-an-icon-2026-11-17",
@@ -608,7 +608,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Frida_Kahlo_lead.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-modern-gathering-ground-2025-01-29",
@@ -619,7 +619,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_OlWyXGY.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-modern-hyundai-commission-tarek-atoui-2026-10-13",
@@ -641,7 +641,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_the.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "tate-modern-light-and-magic-the-birth-of-art-photography-2026-10-14",
@@ -652,7 +652,7 @@
       "imageUrl": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Fan_Ho_Smoky_World_ID_067_Light_and_Magic.width-600.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-american-photographs-2025-06-14",
@@ -663,7 +663,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2025/05/13/14/58/03/3b0ce373-ab8b-4e27-b853-57d40a22553b/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-bharti-kher-at-the-v-a-2026-07-20",
@@ -674,7 +674,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/07/22/15/43/51/44ad654d-0d44-4feb-b2ba-067808106e49/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-constantinople-to-istanbul-one-city-two-empires-2026-11-07",
@@ -685,7 +685,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/06/09/08/47/24/1456d19a-53fa-4c61-8201-94ecaaa9b64b/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-degrees-of-disruption-vera-molnar-and-generative-art-2026-10-16",
@@ -696,7 +696,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/08/26/10/24/40/61ab6661-ed18-4a25-80a9-bb979184b047/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-dimensions-contemporary-chinese-studio-crafts-2025-10-28",
@@ -707,7 +707,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2025/09/12/13/24/30/57af59a8-70a2-4b6f-86c4-b1a74868b7f8/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-freddie-mercury-splendid-things-2026-10-24",
@@ -718,7 +718,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/08/18/15/01/41/0a5825c3-8787-4acf-b9ad-7c14609dfd6c/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-henri-cartier-bresson-self-published-photobook-award-shortlist-2026-09-21",
@@ -729,7 +729,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/09/29/12/35/09/2f949e9d-1f3d-4d37-ad68-418af2ddf9ab/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-lost-music-venues-2026-05-30",
@@ -740,7 +740,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/02/16/16/07/22/cfef9ea1-e4dc-4abd-a99b-77c90ed3b0b8/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-rising-voices-contemporary-art-from-asia-australia-and-the-pacific-2026-05-16",
@@ -751,7 +751,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2025/11/26/11/22/50/0c683de3-6ea2-4974-a436-e18b879fd67b/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-sacred-treasures-from-kyiv-2026-09-14",
@@ -762,7 +762,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/08/04/11/00/05/33c39c99-107a-4128-91d1-77015b1cb997/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-samuel-palmer-and-modern-art-2026-10-10",
@@ -773,7 +773,18 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/09/22/12/26/26/e10038b1-4976-4020-a2c4-bf044a939f0b/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "exhibitionId": "vam-the-adobe-creative-residents-on-display-2026-2026-12-03",
+      "venueId": "vam",
+      "title": "The Adobe Creative Residents On Display, 2026",
+      "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-adobe-creative-residents-on-display-2026",
+      "status": "official-remote-image",
+      "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/11/03/16/44/26/ceb6a70d-66e1-49e8-afd7-d64cd2255666/960.jpg",
+      "cachedThumbnail": null,
+      "reason": "Usable image extracted from official structured or social metadata.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-the-burberry-trench-crafting-an-icon-2026-09-21",
@@ -784,7 +795,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/07/27/08/58/54/add4e7be-fd65-4d87-8ea1-84a2c8e67ddb/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "vam-urushi-now-contemporary-japanese-lacquer-2026-04-30",
@@ -795,7 +806,7 @@
       "imageUrl": "https://vanda-production-assets.s3.amazonaws.com/2026/02/24/13/14/48/52779567-3123-41a6-9e00-6310ecfe977a/960.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "wallace-collection-cosimo-i-de-medici-art-and-dynasty-2026-11-18",
@@ -806,7 +817,18 @@
       "imageUrl": "https://www.wallacecollection.org/media/images/image-c33930b8-c956-4fec-8b5e-0ca2.2e16d0ba.fill-720x720.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "exhibitionId": "wallace-collection-introducing-cosimo-i-de-medici-art-and-dynasty-2026-11-18",
+      "venueId": "wallace-collection",
+      "title": "Introducing ‘Cosimo I de’ Medici: Art and Dynasty’",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/introducing-cosimo-i-de-medici-art-and-dynasty/",
+      "status": "official-remote-image",
+      "imageUrl": "https://www.wallacecollection.org/media/images/image-642df058-8bf5-49e3-a020-588f.2e16d0ba.fill-720x720.jpg",
+      "cachedThumbnail": null,
+      "reason": "Usable image extracted from official structured or social metadata.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",
@@ -817,7 +839,18 @@
       "imageUrl": "https://www.wallacecollection.org/media/images/Rachel_Kneebone_-_Pull_-_2023_2.2e16d0ba.fill-720x720.jpg",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "exhibitionId": "wallace-collection-the-medici-makeover-cosimos-new-court-at-palazzo-vecchio-2026-11-18",
+      "venueId": "wallace-collection",
+      "title": "The Medici Makeover: Cosimo’s new court at Palazzo Vecchio",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/the-medici-makeover-cosimos-new-court-at-palazzo-vecchio/",
+      "status": "official-remote-image",
+      "imageUrl": "https://www.wallacecollection.org/media/images/image-2057090c-065b-42aa-94b0-a66f.2e16d0ba.fill-720x720.jpg",
+      "cachedThumbnail": null,
+      "reason": "Usable image extracted from official structured or social metadata.",
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "wellcome-collection-audrey-amiss-the-surviving-exhibitions-2026-07-10",
@@ -828,7 +861,7 @@
       "imageUrl": "https://images.prismic.io/wellcomecollection/iAXrdUQkBhpr5CAB_EP3621_0020.jpg?auto=format%2Ccompress&rect=0%2C792%2C4000%2C1875&w=800&h=375",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "wellcome-collection-rudy-loewe-intimacies-of-care-spaces-of-grief-and-possibility-2026-07-10",
@@ -839,7 +872,7 @@
       "imageUrl": "https://images.prismic.io/wellcomecollection/9nTrkFmIBv1FMmrS_EP3619_0001.jpg?auto=format%2Ccompress&rect=0%2C422%2C4000%2C1875&w=800&h=375",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     },
     {
       "exhibitionId": "wellcome-collection-tenderness-and-rage-2026-05-29",
@@ -850,18 +883,7 @@
       "imageUrl": "https://images.prismic.io/wellcomecollection/aikf6QeQX7-eXHyo_BTG260520093501.jpg?auto=format%2Ccompress&rect=0%2C432%2C3543%2C1661&w=800&h=375",
       "cachedThumbnail": null,
       "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
-    },
-    {
-      "exhibitionId": "wellcome-collection-the-coming-of-age-2026-03-26",
-      "venueId": "wellcome-collection",
-      "title": "The Coming of Age",
-      "sourceUrl": "https://wellcomecollection.org/exhibitions/the-coming-of-age",
-      "status": "official-remote-image",
-      "imageUrl": "https://images.prismic.io/wellcomecollection/ac4w7pGXnQHGZMe4_SDP_EP003369_260319_2680.jpg?auto=format%2Ccompress&rect=0%2C188%2C4000%2C1875&w=800&h=375",
-      "cachedThumbnail": null,
-      "reason": "Usable image extracted from official structured or social metadata.",
-      "verifiedAt": "2026-11-23"
+      "verifiedAt": "2026-11-30"
     }
   ]
 }

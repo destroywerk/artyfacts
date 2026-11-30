@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T12:56:48.269037+00:00",
-  "windowStart": "2026-11-23",
-  "windowEnd": "2026-12-23",
+  "generatedAt": "2026-11-30T13:56:54.191577+00:00",
+  "windowStart": "2026-11-30",
+  "windowEnd": "2026-12-30",
   "windowKind": "calendar-month-inclusive",
   "venues": [
     {
@@ -1185,6 +1185,15 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
+      "exhibitionId": "the-photographers-gallery-ninagawa-mika-book-signing-and-meet-greet-2026-06-19",
+      "venueId": "the-photographers-gallery",
+      "title": "NINAGAWA Mika: Book signing and meet & greet",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-book-signing-and-meet-greet",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
       "exhibitionId": "the-photographers-gallery-ninagawa-mika-captive-blooms-2026-06-19",
       "venueId": "the-photographers-gallery",
       "title": "NINAGAWA Mika: Captive Blooms",
@@ -1239,6 +1248,15 @@
       "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"October Gallery\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"24 Old Gloucester Street\", \"addressLocality\": \"London\", \"postalCode\": \"WC1N 3…; item-scoped official listing assigns the exhibition to London"
     },
     {
+      "exhibitionId": "hannah-barry-gallery-leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027-hannah-barry-gallery-2026-11-26",
+      "venueId": "hannah-barry-gallery",
+      "title": "Leo Benavides & Ellen Poppy Hill - Triple Socket (26 November 2026 – 23 January 2027) • Hannah Barry Gallery",
+      "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "official page London evidence: London"
+    },
+    {
       "exhibitionId": "kristin-hjellegjerde-gallery-alexander-appleby-west-palm-beach-salon-2026-12-05",
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Alexander Appleby: WEST PALM BEACH | SALON",
@@ -1257,15 +1275,6 @@
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
-      "exhibitionId": "kristin-hjellegjerde-gallery-charmaine-watkiss-west-palm-beach-salon-2026-10-30",
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Charmaine Watkiss: WEST PALM BEACH | SALON",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/589/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
       "exhibitionId": "kristin-hjellegjerde-gallery-citra-sasmita-empire-of-soul-2026-12-05",
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Citra Sasmita: Empire of Soul",
@@ -1275,37 +1284,10 @@
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
-      "exhibitionId": "kristin-hjellegjerde-gallery-elin-melberg-west-palm-beach-salon-2026-10-30",
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Elin Melberg: WEST PALM BEACH | SALON",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/612/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
       "exhibitionId": "kristin-hjellegjerde-gallery-henry-baldwin-west-palm-beach-salon-2026-12-05",
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Henry Baldwin: WEST PALM BEACH | SALON",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/608/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
-      "exhibitionId": "kristin-hjellegjerde-gallery-makiko-harris-i-hold-you-in-devotion-2026-10-30",
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Makiko Harris: I Hold You in Devotion",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/583/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
-      "exhibitionId": "kristin-hjellegjerde-gallery-manuela-benaim-west-palm-beach-salon-2026-10-30",
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Manuela Benaim: West Palm Beach | Salon",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/578/overview/",
       "accepted": false,
       "reasonCode": "missing-london-branch-evidence",
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
@@ -1324,15 +1306,6 @@
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Sara VanDerBeek: WEST PALM BEACH | SALON",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/606/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
-      "exhibitionId": "kristin-hjellegjerde-gallery-umar-rashid-west-palm-beach-salon-2026-10-30",
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Umar Rashid: West Palm Beach | Salon",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/577/overview/",
       "accepted": false,
       "reasonCode": "missing-london-branch-evidence",
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
@@ -1381,6 +1354,15 @@
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "page text explicitly assigns the event to London"
+    },
+    {
+      "exhibitionId": "tate-britain-art-now-clara-hastrup-2026-12-04",
+      "venueId": "tate-britain",
+      "title": "Art Now: Clara Hastrup",
+      "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "official location-specific branch URL; item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-the-90s-art-and-fashion-2026-10-20",
@@ -1432,15 +1414,6 @@
       "venueId": "saatchi-gallery",
       "title": "BEYOND THE STREETS » Saatchi Gallery",
       "sourceUrl": "https://www.saatchigallery.com/exhibition/beyond-the-streets",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "saatchi-gallery-upcoming-saatchi-gallery-2026-11-26",
-      "venueId": "saatchi-gallery",
-      "title": "Upcoming » Saatchi Gallery",
-      "sourceUrl": "https://www.saatchigallery.com/whats-on/upcoming",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -1536,6 +1509,15 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
+      "exhibitionId": "john-martin-gallery-still-light-2026-11-28",
+      "venueId": "john-martin-gallery",
+      "title": "Still Light",
+      "sourceUrl": "https://jmlondon.com/exhibitions/162-still-light-winter-show-in-suffolk-saturdays-sundays/",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
       "exhibitionId": "ben-brown-fine-arts-gavin-turk-2026-11-21",
       "venueId": "ben-brown-fine-arts",
       "title": "Gavin Turk",
@@ -1543,6 +1525,15 @@
       "accepted": false,
       "reasonCode": "missing-london-branch-evidence",
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+    },
+    {
+      "exhibitionId": "ben-brown-fine-arts-the-architecture-of-seeing-2026-11-25",
+      "venueId": "ben-brown-fine-arts",
+      "title": "The Architecture of Seeing",
+      "sourceUrl": "https://www.benbrownfinearts.com/exhibitions/237-thearchitectureofseeing-photographyandthedusseldorfschool/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "sadie-coles-hq-hidden-breeze-nabuqi-2026-11-25",
@@ -1570,24 +1561,6 @@
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "official page London evidence: SW1Y 6AB"
-    },
-    {
-      "exhibitionId": "david-zwirner-london-no-plan-at-all-prints-from-borch-editions-2026-11-05",
-      "venueId": "david-zwirner-london",
-      "title": "No Plan at All: Prints from BORCH Editions",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/no-plan-at-all-prints-from-borch-editions",
-      "accepted": false,
-      "reasonCode": "event-location-unverifiable",
-      "evidence": "Official exhibition page could not be read: robots-http-403"
-    },
-    {
-      "exhibitionId": "david-zwirner-london-unseen-until-now-2026-11-25",
-      "venueId": "david-zwirner-london",
-      "title": "Unseen. Until Now.",
-      "sourceUrl": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-      "accepted": false,
-      "reasonCode": "event-location-unverifiable",
-      "evidence": "Official exhibition page could not be read: robots-http-403"
     },
     {
       "exhibitionId": "rhodes-contemporary-art-project-room-incantations-2026-11-27",
@@ -1788,19 +1761,10 @@
       "evidence": "official page London evidence: London"
     },
     {
-      "exhibitionId": "blueshop-cottage-mutinous-bodies-and-other-stories-by-jenny-lewis-gallery-2-2026-11-11",
+      "exhibitionId": "blueshop-cottage-earth-mysteries-by-sam-douglas-gallery-1-2026-12-02",
       "venueId": "blueshop-cottage",
-      "title": "'Mutinous Bodies and other stories' by Jenny Lewis | Gallery 2",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/jenny-lewis",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "official page London evidence: London"
-    },
-    {
-      "exhibitionId": "blueshop-cottage-mutinous-bodies-and-other-stories-by-jenny-lewis-gallery-2-2026-11-11",
-      "venueId": "blueshop-cottage",
-      "title": "'Mutinous Bodies and other stories' by Jenny Lewis | Gallery 2",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/jenny-lewis",
+      "title": "'Earth Mysteries' by Sam Douglas | Gallery 1",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "official page London evidence: London"
@@ -1815,19 +1779,10 @@
       "evidence": "official page London evidence: London"
     },
     {
-      "exhibitionId": "blueshop-cottage-to-be-pretty-and-free-by-ned-elliott-gallery-1-2026-11-11",
+      "exhibitionId": "blueshop-cottage-the-lightest-dance-by-ines-fernandez-de-cordova-gallery-2-2026-12-02",
       "venueId": "blueshop-cottage",
-      "title": "'To Be Pretty and Free' by Ned Elliott | Gallery 1",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ned-elliott-2026",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "official page London evidence: London"
-    },
-    {
-      "exhibitionId": "blueshop-cottage-to-be-pretty-and-free-by-ned-elliott-gallery-1-2026-11-11",
-      "venueId": "blueshop-cottage",
-      "title": "'To Be Pretty and Free' by Ned Elliott | Gallery 1",
-      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ned-elliott-2026",
+      "title": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "official page London evidence: London"
@@ -2004,6 +1959,15 @@
       "evidence": "official page London evidence: SE1 7LB"
     },
     {
+      "exhibitionId": "garden-museum-sabine-moritz-2026-10-08",
+      "venueId": "garden-museum",
+      "title": "Sabine Moritz",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "official page London evidence: SE1 7LB"
+    },
+    {
       "exhibitionId": "gasworks-umi-ishihara-nocturnal-melody-2026-10-10",
       "venueId": "gasworks",
       "title": "Umi Ishihara: Nocturnal Melody",
@@ -2040,7 +2004,16 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-11-28",
+      "exhibitionId": "london-museum-family-show-digging-into-roman-london-2026-12-06",
+      "venueId": "london-museum",
+      "title": "Family show: Digging into Roman London",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-digging-roman-london/",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-12-06",
       "venueId": "london-museum",
       "title": "Family show: Great Fire of London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-great-fire-of-london/",
@@ -2049,16 +2022,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-friendly-snowman-craft-2026-11-27",
-      "venueId": "london-museum",
-      "title": "Friendly snowman craft",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/friendly-snowman-craft/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-general-admission-2026-11-28",
+      "exhibitionId": "london-museum-general-admission-2026-12-04",
       "venueId": "london-museum",
       "title": "General admission",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/",
@@ -2067,37 +2031,10 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-in-around-smithfield-market-2026-11-29",
-      "venueId": "london-museum",
-      "title": "In & around Smithfield Market",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/in-around-smithfield-market/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-london-tastes-2026-11-28",
-      "venueId": "london-museum",
-      "title": "London Tastes",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/london-tastes/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-mudlarks-family-gallery-2026-11-28",
+      "exhibitionId": "london-museum-mudlarks-family-gallery-2026-12-16",
       "venueId": "london-museum",
       "title": "Mudlarks family gallery",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-second-world-war-family-walk-2026-11-28",
-      "venueId": "london-museum",
-      "title": "Second World War family walk",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/second-world-war-family-walk/",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -2121,22 +2058,13 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-tots-at-the-docks-2026-11-27",
-      "venueId": "london-museum",
-      "title": "Tots at the docks",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/tots-at-the-docks/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-victorian-santa-s-grotto-2026-11-27",
-      "venueId": "london-museum",
-      "title": "Victorian Santa's grotto",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/victorian-santas-grotto/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
+      "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
+      "venueId": "museum-of-the-home",
+      "title": "Victorian Britain at Christmas",
+      "sourceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "official page London evidence: E2 8EA"
     },
     {
       "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
@@ -2170,33 +2098,6 @@
       "venueId": "natural-history-museum",
       "title": "Wildlife Photographer of the Year",
       "sourceUrl": "https://www.nhm.ac.uk/visit/exhibitions/wildlife-photographer-of-the-year.html",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "refuses-at-queensrollahouse-elspeth-vince-soft-tissue-2026-10-09",
-      "venueId": "refuses-at-queensrollahouse",
-      "title": "Elspeth Vince: Soft Tissue",
-      "sourceUrl": "https://www.instagram.com/p/Dd4SAcair6M/",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "Official @r.efuses post identifies Queensrollahouse, 18 Trading Estate Road, London NW10 7LU."
-    },
-    {
-      "exhibitionId": "royal-museums-greenwich-afternoon-frequencies-2026-11-18",
-      "venueId": "royal-museums-greenwich",
-      "title": "Afternoon Frequencies",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/afternoon-frequencies",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "royal-museums-greenwich-crossings-hidden-passages-2026-11-18",
-      "venueId": "royal-museums-greenwich",
-      "title": "Crossings: Hidden Passages",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/crossings-hidden-passages",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -2262,7 +2163,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon/frida-the-making-of-an-icon",
       "accepted": true,
       "reasonCode": "verified-london",
-      "evidence": "official location-specific branch URL"
+      "evidence": "official location-specific branch URL; item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "tate-modern-gathering-ground-2025-01-29",
@@ -2400,6 +2301,15 @@
       "evidence": "Official display page identifies V&A South Kensington, Cromwell Road, London SW7 2RL."
     },
     {
+      "exhibitionId": "vam-the-adobe-creative-residents-on-display-2026-2026-12-03",
+      "venueId": "vam",
+      "title": "The Adobe Creative Residents On Display, 2026",
+      "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-adobe-creative-residents-on-display-2026",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"V&A South Kensington\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"London\", \"addressRegion\": \"London\", \"postalCode\": \"SW7 2RL\", \"streetAd…; item-scoped official listing assigns the exhibition to London"
+    },
+    {
       "exhibitionId": "vam-the-burberry-trench-crafting-an-icon-2026-09-21",
       "venueId": "vam",
       "title": "The Burberry Trench: Crafting an Icon",
@@ -2427,10 +2337,28 @@
       "evidence": "item-scoped official listing assigns the exhibition to London"
     },
     {
+      "exhibitionId": "wallace-collection-introducing-cosimo-i-de-medici-art-and-dynasty-2026-11-18",
+      "venueId": "wallace-collection",
+      "title": "Introducing ‘Cosimo I de’ Medici: Art and Dynasty’",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/introducing-cosimo-i-de-medici-art-and-dynasty/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
+    },
+    {
       "exhibitionId": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",
       "venueId": "wallace-collection",
       "title": "Metamorphoses: Porcelain Sculpture by Rachel Kneebone",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
+    },
+    {
+      "exhibitionId": "wallace-collection-the-medici-makeover-cosimos-new-court-at-palazzo-vecchio-2026-11-18",
+      "venueId": "wallace-collection",
+      "title": "The Medici Makeover: Cosimo’s new court at Palazzo Vecchio",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/the-medici-makeover-cosimos-new-court-at-palazzo-vecchio/",
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "item-scoped official listing assigns the exhibition to London"
@@ -2458,15 +2386,6 @@
       "venueId": "wellcome-collection",
       "title": "Tenderness and Rage",
       "sourceUrl": "https://wellcomecollection.org/exhibitions/tenderness-and-rage",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "official page London evidence: NW1 2BE"
-    },
-    {
-      "exhibitionId": "wellcome-collection-the-coming-of-age-2026-03-26",
-      "venueId": "wellcome-collection",
-      "title": "The Coming of Age",
-      "sourceUrl": "https://wellcomecollection.org/exhibitions/the-coming-of-age",
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "official page London evidence: NW1 2BE"
