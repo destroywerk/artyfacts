@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:56:54.180877+00:00",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-30",
+  "generatedAt": "2026-12-07T13:41:07.084376+00:00",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2027-01-07",
   "windowKind": "calendar-month-inclusive",
-  "total": 1051,
+  "total": 1043,
   "records": [
     {
       "venueId": "the-photographers-gallery",
@@ -32,6 +32,14 @@
     },
     {
       "venueId": "the-photographers-gallery",
+      "title": "Discussion and Book Launch: Green Archiving - Imaginaries of Archival Futures",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/discussion-and-book-launch-green-archiving-imaginaries-archival-futures",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-03-10 to 2027-06-06"
+    },
+    {
+      "venueId": "the-photographers-gallery",
       "title": "Exhibition Tour | Sanlé Sory: Colour Years",
       "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/exhibition-tour-sanle-sory-colour-years-0",
       "reasonCode": "excluded-event-type",
@@ -48,11 +56,11 @@
     },
     {
       "venueId": "the-photographers-gallery",
-      "title": "NINAGAWA Mika: Book signing and meet & greet",
-      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-book-signing-and-meet-greet",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
+      "title": "Members' Christmas Shopping Evening 2026",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/members-christmas-shopping-evening-2026",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
     },
     {
       "venueId": "the-photographers-gallery",
@@ -80,11 +88,11 @@
     },
     {
       "venueId": "the-photographers-gallery",
-      "title": "Teachers’ Session: Looking at & playing with photographs, together",
-      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/teachers-session-looking-playing-photographs-together",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "title": "Special Event: NINAGAWA Mika – book signing",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/special-event-ninagawa-mika-book-signing",
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
       "venueId": "the-photographers-gallery",
@@ -682,8 +690,8 @@
       "venueId": "hannah-barry-gallery",
       "title": "Sholto Blissett - Life in Deep Time (5 December 2024 - 8 February 2025) • Hannah Barry Gallery",
       "sourceUrl": "https://hannahbarry.com/exhibition/sholto-blissett-life-in-deep-time-5-december-2024-8-february-2025/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
       "evidence": "2024-12-05 to 2025-02-08"
     },
     {
@@ -936,6 +944,14 @@
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Charlie Stein",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/653/overview/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-08-19 to 2027-09-18"
+    },
+    {
+      "venueId": "kristin-hjellegjerde-gallery",
       "title": "Charmaine Watkiss: WEST PALM BEACH | SALON",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/589/overview/",
       "reasonCode": "outside-window",
@@ -980,7 +996,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/640/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-07-08 to 2027-08-07"
+      "evidence": "2027-06-03 to 2027-07-03"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1096,7 +1112,7 @@
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Gerald Chukwuma",
+      "title": "Gerald Chukwuma: Nzu: When White Speaks in Black",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/639/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
@@ -1108,7 +1124,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/598/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-06-04 to 2027-07-03"
+      "evidence": "2027-07-08 to 2027-08-14"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1132,7 +1148,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/651/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-09-16 to 2027-10-16"
+      "evidence": "2027-09-23 to 2027-10-23"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1157,6 +1173,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2027-04-23 to 2027-05-22"
+    },
+    {
+      "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Henry Baldwin",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/654/overview/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2028-01-06 to 2028-02-04"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1220,7 +1244,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/641/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-08-12 to 2027-09-11"
+      "evidence": "2027-10-28 to 2027-11-27"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1229,14 +1253,6 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2025-06-11 to 2025-07-12"
-    },
-    {
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Juan de la Rica: I Didn't Plan This",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/625/overview/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-01-07 to 2027-02-06"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1692,7 +1708,7 @@
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/652/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-10-21 to 2027-11-20"
+      "evidence": "2027-11-18 to 2027-12-18"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1728,7 +1744,7 @@
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
-      "title": "The Devil's Wine: Nancy Cadogan, Brian Chalkley, Kay Gasei, Wendell Gladstone, Andrew Leventis, Polina Osipova, William Schaeuble, Bethany Stead, and Zayn Qahtani",
+      "title": "The Devil's Wine: Nancy Cadogan, Brian Chalkley, Kay Gasei, Wendell Gladstone, Morteza Khakshoor, Andrew Leventis, Polina Osipova, Bethany Stead, and Zayn Qahtani",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/609/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
@@ -1864,14 +1880,6 @@
     },
     {
       "venueId": "matts-gallery",
-      "title": "Matt’s Gallery – Cold Light",
-      "sourceUrl": "https://www.mattsgallery.org/exhibitions/cold-light",
-      "reasonCode": "invalid-date-range",
-      "reason": "Dates are reversed or outside the two-year validation boundary",
-      "evidence": "2022-04-29 to 2022-07-17"
-    },
-    {
-      "venueId": "matts-gallery",
       "title": "Matt’s Gallery – Crosswords and constraints: notebooks, plans and ephemera from the writing of the novel Phantom at the Feast",
       "sourceUrl": "https://www.mattsgallery.org/exhibitions/crosswords-and-constraints",
       "reasonCode": "outside-window",
@@ -1949,6 +1957,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2025-09-24 to 2025-11-09"
+    },
+    {
+      "venueId": "matts-gallery",
+      "title": "Matt’s Gallery – Technocreep",
+      "sourceUrl": "https://www.mattsgallery.org/exhibitions/technocreep-",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-02-24 to 2027-04-18"
     },
     {
       "venueId": "matts-gallery",
@@ -2501,22 +2517,6 @@
       "reasonCode": "location-branch-mismatch",
       "reason": "Page is not explicitly assigned to this London branch",
       "evidence": "Matt Copson | Free Exhibition | Serpentine"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Relaxed Hours",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/relaxed-hours/",
-      "reasonCode": "missing-london-branch-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Relaxed Hours | Justin Caguiat | Serpentine",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/relaxed-hours/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Relaxed Hours | Justin Caguiat | Serpentine"
     },
     {
       "venueId": "serpentine-south",
@@ -3388,7 +3388,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s/relaxed-hours-the-90s-art-and-fashion",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-03-16 to 2027-06-08"
+      "evidence": "2027-03-16 to 2027-06-15"
     },
     {
       "venueId": "tate-britain",
@@ -3472,27 +3472,27 @@
     },
     {
       "venueId": "whitechapel-gallery",
-      "title": "Fozia Ismail: A Song for the Xeedho – The Knot Makers - Whitechapel Gallery",
-      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/fozia-ismail-a-song-for-the-xeedho-the-knot-makers/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-07-15 to 2026-09-06"
-    },
-    {
-      "venueId": "whitechapel-gallery",
-      "title": "John Smith Film Programme - Whitechapel Gallery",
-      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/john-smith-film-programme/",
+      "title": "East End Voices Film Programme - Whitechapel Gallery",
+      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/east-end-voices-film-programme/",
       "reasonCode": "excluded-event-type",
       "reason": "Page is a non-exhibition event",
       "evidence": null
     },
     {
       "venueId": "whitechapel-gallery",
-      "title": "OITIJ-JO Collective: TUFAN - Whitechapel Gallery",
-      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/oitij-jo-collective-tufan/",
+      "title": "East of the Aldgate Pump - Whitechapel Gallery",
+      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/east-of-the-aldgate-pump/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-07-15 to 2026-09-06"
+    },
+    {
+      "venueId": "whitechapel-gallery",
+      "title": "Gabriel Chaile: Archaeology of Memory - Whitechapel Gallery",
+      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/gabriel-chaile-archaeology-of-memory/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-04-01 to 2026-09-06"
     },
     {
       "venueId": "whitechapel-gallery",
@@ -3597,14 +3597,6 @@
       "reasonCode": "location-branch-mismatch",
       "reason": "Page is not explicitly assigned to this London branch",
       "evidence": "Georg Baselitz: Meine Schule, 555 West 24th Street, New York, November 12, 2026–January 23, 2027"
-    },
-    {
-      "venueId": "gagosian-britannia-street",
-      "title": "John Chamberlain & Robert Rauschenberg, Rome, November 5–December 1, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/john-chamberlain-and-robert-rauschenberg/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "John Chamberlain & Robert Rauschenberg, Rome, November 5–December 1, 2026"
     },
     {
       "venueId": "gagosian-britannia-street",
@@ -3728,14 +3720,6 @@
     },
     {
       "venueId": "gagosian-grosvenor-hill",
-      "title": "John Chamberlain & Robert Rauschenberg, Rome, November 5–December 1, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/john-chamberlain-and-robert-rauschenberg/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "John Chamberlain & Robert Rauschenberg, Rome, November 5–December 1, 2026"
-    },
-    {
-      "venueId": "gagosian-grosvenor-hill",
       "title": "Julie Curtiss: UNREAL, 541 West 24th Street, New York, November 10–December 19, 2026",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
       "reasonCode": "location-branch-mismatch",
@@ -3812,7 +3796,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/cato",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Cato 13 November 2025 - 14 January 2026 About the exhibition Saatchi Yates is delighted to announce a solo exhibition by the emerging multidisciplinary artist Toby Grant, also…"
+      "evidence": "Close Cart Total: Checkout Exhibitions Cato 13 November 2025 - 14 January 2026 About the exhibition Saatchi Yates is delighted to announce a solo exhibition by the emerging multidisciplinary artist Toby Grant, also known as Cato (b. 1999, Brighton)."
     },
     {
       "venueId": "saatchi-yates",
@@ -3852,7 +3836,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/marina-abramovic",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Marina Abramović 1 October - 9 November 2025 About the exhibition Saatchi Yates is presenting an ambitious exhibition by renowned conceptual artist Marina Abramović at the gal…"
+      "evidence": "Close Cart Total: Checkout Exhibitions Marina Abramović 1 October - 9 November 2025 About the exhibition Saatchi Yates is presenting an ambitious exhibition by renowned conceptual artist Marina Abramović at the gallery in St. James, London."
     },
     {
       "venueId": "saatchi-yates",
@@ -3868,7 +3852,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/noku-nauman",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Noku / Nauman 19th June - 16th August About the exhibition Saatchi Yates presents a two person exhibition featuring works by radical contemporary artist Nokukha-nya Langa alon…"
+      "evidence": "Close Cart Total: Checkout Exhibitions Noku / Nauman 19th June - 16th August About the exhibition Saatchi Yates presents a two person exhibition featuring works by radical contemporary artist Nokukha-nya Langa alongside leading American conceptual master Bruce Nauman. Opening on…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3884,7 +3868,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/omar-el-lahib-brussels",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Omar El Lahib 16th - 27th April 2026 About the exhibition Saatchi Yates is pleased to announce Omar El Lahib's exhibition in Brussels. Omar El Lahib was born in Sidon, Lebanon…"
+      "evidence": "Close Cart Total: Checkout Exhibitions Omar El Lahib 16th - 27th April 2026 About the exhibition Saatchi Yates is pleased to announce Omar El Lahib's exhibition in Brussels. Omar El Lahib was born in Sidon, Lebanon in 1986 and studied Fine Art at the Kunstakademie Düsseldorf bef…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3922,9 +3906,9 @@
       "venueId": "saatchi-yates",
       "title": "Slawn's Studio",
       "sourceUrl": "https://saatchiyates.com/exhibitions/slawn-s-studio",
-      "reasonCode": "generic-listing-not-exhibition",
-      "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "James's London SW1Y 6AL Monday - Saturday: 10-6pm Sunday: 12-6pm Close Cart Total: Checkout Exhibitions Slawn's Studio 22 January - 25 February 2026 About the exhibition For his latest exhibition at Saatchi Yates, London-based artist Slawn turns the gallery into a functioning st…"
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-01-22 to 2026-02-25"
     },
     {
       "venueId": "saatchi-yates",
@@ -3960,8 +3944,8 @@
     },
     {
       "venueId": "john-martin-gallery",
-      "title": "Anne Magill - Journeys",
-      "sourceUrl": "https://jmlondon.com/exhibitions/161-anne-magill-journeys-an-autumn-highlight/",
+      "title": "Christmas at John Martin Gallery | 1 - 19 December 2026",
+      "sourceUrl": "https://jmlondon.com/exhibitions/164-christmas-at-john-martin-gallery-online-and-at-spirit-studios-suffolk/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -3976,8 +3960,8 @@
     },
     {
       "venueId": "john-martin-gallery",
-      "title": "Forthcoming exhibitions",
-      "sourceUrl": "https://jmlondon.com/exhibitions/forthcoming/",
+      "title": "Fred Yates | 1 - 27 February 2027",
+      "sourceUrl": "https://jmlondon.com/exhibitions/163-fred-yates-coming-soon.../",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -4336,22 +4320,6 @@
     },
     {
       "venueId": "sadie-coles-hq",
-      "title": "GLAS NEGUS SUPREME | Arthur Jafa",
-      "sourceUrl": "https://www.sadiecoles.com/exhibitions/glas-negus-supreme",
-      "reasonCode": "missing-dates",
-      "reason": "Exhibition requires both start and end dates",
-      "evidence": null
-    },
-    {
-      "venueId": "sadie-coles-hq",
-      "title": "GLAS NEGUS SUPREME | Arthur Jafa",
-      "sourceUrl": "https://www.sadiecoles.com/exhibitions/glas-negus-supreme",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2025-10-10 to 2025-12-20"
-    },
-    {
-      "venueId": "sadie-coles-hq",
       "title": "Hidden Breeze | Nabuqi",
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
       "reasonCode": "missing-dates",
@@ -4498,9 +4466,25 @@
       "venueId": "sadie-coles-hq",
       "title": "RUSHES | Karimah Ashadu",
       "sourceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
-      "reasonCode": "excluded-event-type",
-      "reason": "Talk, tour, course, screening, preview, or other non-exhibition event",
+      "reasonCode": "missing-dates",
+      "reason": "Exhibition requires both start and end dates",
       "evidence": null
+    },
+    {
+      "venueId": "sadie-coles-hq",
+      "title": "Recent Work | Catherine Murphy",
+      "sourceUrl": "https://www.sadiecoles.com/exhibitions/recent-work",
+      "reasonCode": "missing-dates",
+      "reason": "Exhibition requires both start and end dates",
+      "evidence": null
+    },
+    {
+      "venueId": "sadie-coles-hq",
+      "title": "Recent Work | Catherine Murphy",
+      "sourceUrl": "https://www.sadiecoles.com/exhibitions/recent-work",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-09-02 to 2026-11-07"
     },
     {
       "venueId": "sadie-coles-hq",
@@ -4621,14 +4605,6 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2025-09-11 to 2025-10-03"
-    },
-    {
-      "venueId": "the-redfern-gallery",
-      "title": "Centenary Exhibition: Part 2 - The Red Studio - Works",
-      "sourceUrl": "https://www.redfern-gallery.com/exhibitions/95-centenary-exhibition-part-2-the-red-studio/",
-      "reasonCode": "invalid-date-range",
-      "reason": "Dates are reversed or outside the two-year validation boundary",
-      "evidence": "2023-09-13 to 2023-10-27"
     },
     {
       "venueId": "the-redfern-gallery",
@@ -4936,27 +4912,19 @@
     },
     {
       "venueId": "maddox-gallery",
-      "title": "Altered Perception",
-      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/altered-perception",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2025-07-21 to 2025-08-29"
-    },
-    {
-      "venueId": "maddox-gallery",
       "title": "Art Miami 2025",
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/art-miami-2025-booth-am225",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2025-12-02 to 2025-12-07"
     },
     {
       "venueId": "maddox-gallery",
       "title": "Art Miami 2026",
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/art-miami-2026",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-11-15 to 2026-12-06"
     },
     {
       "venueId": "maddox-gallery",
@@ -4964,15 +4932,7 @@
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/bibi-lei-where-light-blooms",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-10-14 to 2026-11-13"
-    },
-    {
-      "venueId": "maddox-gallery",
-      "title": "Cooper: In Good Company",
-      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
-      "reasonCode": "missing-london-branch-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+      "evidence": "2026-10-16 to 2026-11-13"
     },
     {
       "venueId": "maddox-gallery",
@@ -5010,9 +4970,9 @@
       "venueId": "maddox-gallery",
       "title": "Maddox Dubai",
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/maddox-dubai",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "missing-london-branch-evidence",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
       "venueId": "maddox-gallery",
@@ -5026,9 +4986,9 @@
       "venueId": "maddox-gallery",
       "title": "Mina Alikhani: Artist in Residence",
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/mina-alikhani-artist-in-residence",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-09-08 to 2026-11-20"
     },
     {
       "venueId": "maddox-gallery",
@@ -5044,7 +5004,7 @@
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/summer-group-show",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-07-09 to 2026-08-14"
+      "evidence": "2026-07-09 to 2026-08-27"
     },
     {
       "venueId": "maddox-gallery",
@@ -5060,7 +5020,7 @@
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/shape-of-heat",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-06-25 to 2026-08-28"
+      "evidence": "2026-06-25 to 2026-08-27"
     },
     {
       "venueId": "maddox-gallery",
@@ -5100,15 +5060,7 @@
       "sourceUrl": "https://www.pacegallery.com/exhibitions/amedeo-modigliani/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-10-30 to 2026-11-23"
-    },
-    {
-      "venueId": "pace-gallery-london",
-      "title": "At the Edge of Things | Pace Gallery",
-      "sourceUrl": "https://www.pacegallery.com/exhibitions/baer-corse-martin/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "evidence": "2026-11-18 to 2026-11-23"
     },
     {
       "venueId": "pace-gallery-london",
@@ -5176,6 +5128,14 @@
     },
     {
       "venueId": "pace-gallery-london",
+      "title": "Irving Penn: Photographs 1939–2006 | Pace Gallery",
+      "sourceUrl": "https://www.pacegallery.com/exhibitions/irving-penn-photographs-1939-2006/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2025-07-29 to 2025-11-21"
+    },
+    {
+      "venueId": "pace-gallery-london",
       "title": "Kiki Smith: Untethered Journey | Pace Gallery",
       "sourceUrl": "https://www.pacegallery.com/exhibitions/kiki-smith-untethered-journey/",
       "reasonCode": "venue-location-unverified",
@@ -5196,7 +5156,7 @@
       "sourceUrl": "https://www.pacegallery.com/exhibitions/li-hei-di-the-year-of-mud/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-10-22 to 2026-11-18"
+      "evidence": "2026-10-30 to 2026-11-18"
     },
     {
       "venueId": "pace-gallery-london",
@@ -5359,6 +5319,14 @@
       "evidence": null
     },
     {
+      "venueId": "institute-of-contemporary-arts",
+      "title": "ICA | CURRENTS: Ana Viktoria Dzinic, Existers, Louis Morlæ, Ruoru Mou and Claudia Williams",
+      "sourceUrl": "https://www.ica.art/exhibitions/currents",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
       "venueId": "royal-academy",
       "title": "Rembrandt",
       "sourceUrl": "https://www.royalacademy.org.uk/exhibition/rembrandt",
@@ -5448,7 +5416,7 @@
     },
     {
       "venueId": "national-gallery",
-      "title": "German Expressionism Modern Painting 1900–1918",
+      "title": "German Expressionism: Modern Painting 1900–1918",
       "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/german-expressionism-modern-painting-1900-1918",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
@@ -6056,14 +6024,6 @@
     },
     {
       "venueId": "estorick-collection",
-      "title": "Past exhibitions",
-      "sourceUrl": "https://www.estorickcollection.com/exhibitions/in-the/past",
-      "reasonCode": "out-of-scope",
-      "reason": "Page is outside the London temporary-exhibition scope",
-      "evidence": "Past exhibitions"
-    },
-    {
-      "venueId": "estorick-collection",
       "title": "Tino Stefanoni: Between Vision and Memory",
       "sourceUrl": "https://www.estorickcollection.com/exhibitions/tino-stefanoni-between-vision-and-memory",
       "reasonCode": "missing-london-event-evidence",
@@ -6256,11 +6216,11 @@
     },
     {
       "venueId": "garden-museum",
-      "title": "Beautiful & Useful Craft Fair 2026 - Garden Museum",
-      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/beautiful-useful-craft-fair-2026/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "title": "Frank Bowling & Dennis de Caires - Garden Museum",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/frank-bowling-dennis-de-caires/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-13 to 2027-02-28"
     },
     {
       "venueId": "garden-museum",
@@ -6552,14 +6512,6 @@
     },
     {
       "venueId": "london-museum",
-      "title": "Family show: Digging into Roman London",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-digging-roman-london/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "venueId": "london-museum",
       "title": "Family show: Great Fire of London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-great-fire-of-london/",
       "reasonCode": "venue-location-unverified",
@@ -6632,7 +6584,7 @@
     },
     {
       "venueId": "london-museum",
-      "title": "Sound of London DJ collective",
+      "title": "Sound of London DJ Collective",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/sound-of-london-dj-collective/",
       "reasonCode": "venue-location-unverified",
       "reason": "Rejected by the London location audit",
@@ -6847,6 +6799,14 @@
       "evidence": null
     },
     {
+      "venueId": "museum-of-the-home",
+      "title": "The Dead of Winter: The Demons, Witches and Ghosts of Christmas - Museum of the Home",
+      "sourceUrl": "https://museumofthehome.org.uk/whats-on/the-dead-of-winter-the-demons-witches-and-ghosts-of-christmas/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
       "venueId": "natural-history-museum",
       "title": "Act for Nature",
       "sourceUrl": "https://www.nhm.ac.uk/visit/exhibitions/our-story-with-david-attenborough/act-for-nature.html",
@@ -6992,6 +6952,14 @@
     },
     {
       "venueId": "royal-museums-greenwich",
+      "title": "Afternoon Frequencies",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/afternoon-frequencies",
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "venueId": "royal-museums-greenwich",
       "title": "Astronomers Take Over",
       "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/astronomers-take-over",
       "reasonCode": "missing-dates",
@@ -7032,40 +7000,32 @@
     },
     {
       "venueId": "royal-museums-greenwich",
-      "title": "Flamsteed Astronomy Society masterclass",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/flamsteed-astronomy-society-masterclass",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "title": "Introduction to Astronomy",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/astronomy-courses/introduction-astronomy",
+      "reasonCode": "out-of-scope",
+      "reason": "Page is outside the London temporary-exhibition scope",
+      "evidence": "Introduction to Astronomy"
     },
     {
       "venueId": "royal-museums-greenwich",
-      "title": "Foundation Astrophysics",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/astronomy-courses/foundation-astrophysics",
+      "title": "Introduction to Astrophotography Online",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/astronomy-courses/introduction-astrophotography",
       "reasonCode": "out-of-scope",
       "reason": "Page is outside the London temporary-exhibition scope",
-      "evidence": "Foundation Astrophysics"
+      "evidence": "Introduction to Astrophotography Online"
+    },
+    {
+      "venueId": "royal-museums-greenwich",
+      "title": "Introduction to Astrophysics",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/astronomy-courses/introduction-astrophysics",
+      "reasonCode": "out-of-scope",
+      "reason": "Page is outside the London temporary-exhibition scope",
+      "evidence": "Introduction to Astrophysics"
     },
     {
       "venueId": "royal-museums-greenwich",
       "title": "LGBTQ+ history month",
       "sourceUrl": "https://www.rmg.co.uk/whats-on/greenwich/lgbtq-history-month",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "royal-museums-greenwich",
-      "title": "Lunar New Year 2027",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "royal-museums-greenwich",
-      "title": "Members' Christmas celebration",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/members-christmas-celebration",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -7200,30 +7160,6 @@
     },
     {
       "venueId": "somerset-house",
-      "title": "Historical Highlights Tour",
-      "sourceUrl": "https://www.somersethouse.org.uk/whats-on/historical-highlights-tour",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "somerset-house",
-      "title": "Skate Lates with Aperol Spritz",
-      "sourceUrl": "https://www.somersethouse.org.uk/whats-on/skate-lates-26-27",
-      "reasonCode": "excluded-event-type",
-      "reason": "Talk, tour, course, screening, preview, or other non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "somerset-house",
-      "title": "Skate Lates with Aperol Spritz | Ice Skating London",
-      "sourceUrl": "https://www.somersethouse.org.uk/whats-on/skate-lates-26-27",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "somerset-house",
       "title": "Skate at Somerset House with Virgin Atlantic Holidays",
       "sourceUrl": "https://www.somersethouse.org.uk/whats-on/skate-somerset-house",
       "reasonCode": "excluded-event-type",
@@ -7272,22 +7208,6 @@
     },
     {
       "venueId": "studio-voltaire",
-      "title": "Chantal Akerman, 'No Home Movie' Screening - Studio Voltaire",
-      "sourceUrl": "https://studiovoltaire.org/whats-on/chantal-akerman-no-home-movie/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "studio-voltaire",
-      "title": "Guido Yannitto Open Studio - Studio Voltaire",
-      "sourceUrl": "https://studiovoltaire.org/whats-on/guido-yannito-open-studio/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "studio-voltaire",
       "title": "House of Voltaire, No.9 Cork Street - Studio Voltaire",
       "sourceUrl": "https://studiovoltaire.org/whats-on/house-of-voltaire-no9-cork-street/",
       "reasonCode": "missing-dates",
@@ -7328,10 +7248,10 @@
     },
     {
       "venueId": "studio-voltaire",
-      "title": "Katherine Hubbard Artist Talk - Studio Voltaire",
-      "sourceUrl": "https://studiovoltaire.org/whats-on/katherine-hubbard-artist-talk/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
+      "title": "Katherine Hubbard in conversation with Sally Tallant - Studio Voltaire",
+      "sourceUrl": "https://studiovoltaire.org/whats-on/katherine-hubbard-conversation-sally-tallant/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
       "evidence": null
     },
     {
@@ -7444,7 +7364,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/monet/relaxed-hours-monet",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-03-16 to 2027-06-08"
+      "evidence": "2027-03-16 to 2027-06-15"
     },
     {
       "venueId": "tate-modern",
@@ -7872,16 +7792,16 @@
     },
     {
       "venueId": "wallace-collection",
-      "title": "Arms and Armour of the Medici",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/arms-and-armour-of-the-medici/",
+      "title": "BSL Life Drawing: Movement",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/bsl-life-drawing-movement/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
     },
     {
       "venueId": "wallace-collection",
-      "title": "BSL Life Drawing: Movement",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/bsl-life-drawing-movement/",
+      "title": "Collection in Focus: Sculpture",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/collection-in-focus-sculpture-12/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -7914,6 +7834,30 @@
       "venueId": "wallace-collection",
       "title": "Highlights of the Collection Tours",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/events/highlights-of-the-collection-tours/",
+      "reasonCode": "excluded-event-type",
+      "reason": "Page is a non-exhibition event",
+      "evidence": null
+    },
+    {
+      "venueId": "wallace-collection",
+      "title": "Introducing ‘Cosimo I de’ Medici: Art and Dynasty’",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/introducing-cosimo-i-de-medici-art-and-dynasty/",
+      "reasonCode": "event-location-unverifiable",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Official exhibition page could not be read: HTTP 404"
+    },
+    {
+      "venueId": "wallace-collection",
+      "title": "Library and Archive Tour: Arms and Armour",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/library-and-archive-tour-arms-and-armour/",
+      "reasonCode": "excluded-event-type",
+      "reason": "Page is a non-exhibition event",
+      "evidence": null
+    },
+    {
+      "venueId": "wallace-collection",
+      "title": "Library and Archive Tour: Hertford House",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/library-and-archive-tour-hertford-house/",
       "reasonCode": "excluded-event-type",
       "reason": "Page is a non-exhibition event",
       "evidence": null
@@ -7957,14 +7901,6 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-04-15 to 2026-10-25"
-    },
-    {
-      "venueId": "wallace-collection",
-      "title": "中文普通話導覽 / Tour in Mandarin",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/%E4%B8%AD%E6%96%87%E6%99%AE%E9%80%9A%E8%A9%B1%E5%B0%8E%E8%A6%BD-tour-in-mandarin-3/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
     },
     {
       "venueId": "wellcome-collection",

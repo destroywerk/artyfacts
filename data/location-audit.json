@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:56:54.191577+00:00",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-30",
+  "generatedAt": "2026-12-07T13:41:07.091804+00:00",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2027-01-07",
   "windowKind": "calendar-month-inclusive",
   "venues": [
     {
@@ -1185,15 +1185,6 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "the-photographers-gallery-ninagawa-mika-book-signing-and-meet-greet-2026-06-19",
-      "venueId": "the-photographers-gallery",
-      "title": "NINAGAWA Mika: Book signing and meet & greet",
-      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/ninagawa-mika-book-signing-and-meet-greet",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
       "exhibitionId": "the-photographers-gallery-ninagawa-mika-captive-blooms-2026-06-19",
       "venueId": "the-photographers-gallery",
       "title": "NINAGAWA Mika: Captive Blooms",
@@ -1221,6 +1212,15 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
+      "exhibitionId": "the-photographers-gallery-special-event-ninagawa-mika-book-signing-2026-06-19",
+      "venueId": "the-photographers-gallery",
+      "title": "Special Event: NINAGAWA Mika – book signing",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/special-event-ninagawa-mika-book-signing",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
       "exhibitionId": "the-photographers-gallery-william-eggleston-all-that-goes-unnoticed-2026-10-14",
       "venueId": "the-photographers-gallery",
       "title": "William Eggleston: All that goes unnoticed",
@@ -1228,15 +1228,6 @@
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "chisenhale-gallery-wakaliga-uganda-kibuuka-omumbaale-2026-10-02",
-      "venueId": "chisenhale-gallery",
-      "title": "Wakaliga Uganda — Kibuuka Omumbaale",
-      "sourceUrl": "https://chisenhale.org.uk/project/wakaliga-uganda/",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "official page London evidence: E3 5QZ"
     },
     {
       "exhibitionId": "october-gallery-rafael-trelles-caliban-2026-11-26",
@@ -1293,6 +1284,15 @@
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
+      "exhibitionId": "kristin-hjellegjerde-gallery-juan-de-la-rica-i-didn-t-plan-this-2027-01-07",
+      "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Juan de la Rica: I Didn't Plan This",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/625/overview/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
+    },
+    {
       "exhibitionId": "kristin-hjellegjerde-gallery-ruth-speer-the-village-2026-11-13",
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Ruth Speer: The Village",
@@ -1306,15 +1306,6 @@
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Sara VanDerBeek: WEST PALM BEACH | SALON",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/606/overview/",
-      "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
-    },
-    {
-      "exhibitionId": "serpentine-south-relaxed-hours-2026-12-01",
-      "venueId": "serpentine-south",
-      "title": "Relaxed Hours",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/relaxed-hours/",
       "accepted": false,
       "reasonCode": "missing-london-branch-evidence",
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
@@ -1563,6 +1554,15 @@
       "evidence": "official page London evidence: SW1Y 6AB"
     },
     {
+      "exhibitionId": "the-redfern-gallery-sarah-armstrong-jones-short-verses-works-2026-12-02",
+      "venueId": "the-redfern-gallery",
+      "title": "Sarah Armstrong-Jones - Short Verses - Works",
+      "sourceUrl": "https://www.redfern-gallery.com/exhibitions/124-sarah-armstrong-jones-short-verses/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
+    },
+    {
       "exhibitionId": "rhodes-contemporary-art-project-room-incantations-2026-11-27",
       "venueId": "rhodes-contemporary-art",
       "title": "Project Room: Incantations",
@@ -1581,13 +1581,31 @@
       "evidence": "official page London evidence: London"
     },
     {
-      "exhibitionId": "maddox-gallery-cooper-in-good-company-2026-11-19",
+      "exhibitionId": "maddox-gallery-cooper-in-good-company-2026-11-20",
       "venueId": "maddox-gallery",
       "title": "Cooper: In Good Company",
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"Maddox Street, London\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"9 Maddox Street\", \"addressLocality\": \"London\", \"postalCode\": \"W1S 2QE\",…; item-scoped official listing assigns the exhibition to London"
+    },
+    {
+      "exhibitionId": "maddox-gallery-maddox-dubai-2026-11-20",
+      "venueId": "maddox-gallery",
+      "title": "Maddox Dubai",
+      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/maddox-dubai",
       "accepted": false,
       "reasonCode": "missing-london-branch-evidence",
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+    },
+    {
+      "exhibitionId": "maddox-gallery-our-dedicated-david-yarrow-permanent-space-2026-11-30",
+      "venueId": "maddox-gallery",
+      "title": "Our Dedicated David Yarrow Permanent Space",
+      "sourceUrl": "https://maddoxgallery.com/pages/exhibition/david-yarrow-our-dedicated-david-yarrow-permanent-space",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"Shepherd Market\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"8 Shepherd Street\", \"addressLocality\": \"London\", \"postalCode\": \"W1J 7JE\", \"ad…; item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "pace-gallery-london-constantin-brancusi-pace-gallery-2026-11-25",
@@ -2004,16 +2022,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-family-show-digging-into-roman-london-2026-12-06",
-      "venueId": "london-museum",
-      "title": "Family show: Digging into Roman London",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-digging-roman-london/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-12-06",
+      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-12-13",
       "venueId": "london-museum",
       "title": "Family show: Great Fire of London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-great-fire-of-london/",
@@ -2022,7 +2031,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-general-admission-2026-12-04",
+      "exhibitionId": "london-museum-general-admission-2026-12-11",
       "venueId": "london-museum",
       "title": "General admission",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/",
@@ -2040,9 +2049,9 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-sound-of-london-dj-collective-2026-12-04",
+      "exhibitionId": "london-museum-sound-of-london-dj-collective-2026-12-11",
       "venueId": "london-museum",
-      "title": "Sound of London DJ collective",
+      "title": "Sound of London DJ Collective",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/sound-of-london-dj-collective/",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
@@ -2067,15 +2076,6 @@
       "evidence": "official page London evidence: E2 8EA"
     },
     {
-      "exhibitionId": "museum-of-the-home-victorian-britain-at-christmas-2026-11-18",
-      "venueId": "museum-of-the-home",
-      "title": "Victorian Britain at Christmas",
-      "sourceUrl": "https://museumofthehome.org.uk/whats-on/victorian-britain-at-christmas/",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "item-scoped official listing assigns the exhibition to London"
-    },
-    {
       "exhibitionId": "museum-of-the-home-winter-market-2026-11-18",
       "venueId": "museum-of-the-home",
       "title": "Winter Market",
@@ -2098,6 +2098,15 @@
       "venueId": "natural-history-museum",
       "title": "Wildlife Photographer of the Year",
       "sourceUrl": "https://www.nhm.ac.uk/visit/exhibitions/wildlife-photographer-of-the-year.html",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "exhibitionId": "royal-museums-greenwich-afternoon-frequencies-2026-11-18",
+      "venueId": "royal-museums-greenwich",
+      "title": "Afternoon Frequencies",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/afternoon-frequencies",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -2341,9 +2350,9 @@
       "venueId": "wallace-collection",
       "title": "Introducing ‘Cosimo I de’ Medici: Art and Dynasty’",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/events/introducing-cosimo-i-de-medici-art-and-dynasty/",
-      "accepted": true,
-      "reasonCode": "verified-london",
-      "evidence": "item-scoped official listing assigns the exhibition to London"
+      "accepted": false,
+      "reasonCode": "event-location-unverifiable",
+      "evidence": "Official exhibition page could not be read: HTTP 404"
     },
     {
       "exhibitionId": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",

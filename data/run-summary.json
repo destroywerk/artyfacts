@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T13:56:54.176395+00:00",
-  "windowStart": "2026-11-30",
-  "windowEnd": "2026-12-30",
+  "generatedAt": "2026-12-07T13:41:07.077350+00:00",
+  "windowStart": "2026-12-07",
+  "windowEnd": "2027-01-07",
   "windowKind": "calendar-month-inclusive",
-  "windowInclusiveDays": 31,
+  "windowInclusiveDays": 32,
   "userAgent": "LondonExhibitionsBot/1.0 (private non-commercial exhibition index; contact: Tim Green)",
   "totalVenues": 100,
-  "successfulScrapes": 35,
-  "linkOnlyBlockedFailedOrUnverified": 65,
-  "exhibitionsFound": 80,
-  "activeLondonVenues": 28,
-  "rejectedCandidates": 1051,
-  "rejectedNonLondonRecords": 186,
-  "rejectedLocationUnverifiedRecords": 34,
+  "successfulScrapes": 37,
+  "linkOnlyBlockedFailedOrUnverified": 63,
+  "exhibitionsFound": 82,
+  "activeLondonVenues": 29,
+  "rejectedCandidates": 1043,
+  "rejectedNonLondonRecords": 182,
+  "rejectedLocationUnverifiedRecords": 35,
   "priorityInstitutionCount": 53,
   "priorityVenueRecordCount": 54,
-  "priorityInstitutionsWithVerifiedShows": 13,
-  "priorityExhibitionsFound": 35,
+  "priorityInstitutionsWithVerifiedShows": 14,
+  "priorityExhibitionsFound": 38,
   "addressVerifiedVenues": 53,
   "addressUnresolvedVenues": 47,
-  "titleOverridesApplied": 6,
+  "titleOverridesApplied": 5,
   "independentPolicyFreeExhibitions": 1,
-  "exhibitionsWithImages": 80,
+  "exhibitionsWithImages": 82,
   "exhibitionsMissingImages": 0,
   "privateViewCount": 1,
   "openTodayPriceCountsBeforePolicy": {
-    "free": 24,
-    "paid": 22,
-    "unknown": 28
+    "free": 22,
+    "paid": 24,
+    "unknown": 34
   },
   "openTodayPriceCounts": {
-    "free": 31,
-    "paid": 22,
-    "unknown": 21
+    "free": 29,
+    "paid": 24,
+    "unknown": 27
   },
   "priorityGaps": [
     {
@@ -101,6 +101,17 @@
         "ambiguous"
       ],
       "locationVerified": false
+    },
+    {
+      "rank": 7,
+      "name": "Chisenhale Gallery",
+      "venueIds": [
+        "chisenhale-gallery"
+      ],
+      "statuses": [
+        "no-current-shows"
+      ],
+      "locationVerified": true
     },
     {
       "rank": 8,
@@ -219,7 +230,7 @@
         "serpentine-south"
       ],
       "statuses": [
-        "unresolved"
+        "no-current-shows"
       ],
       "locationVerified": true
     },
@@ -369,17 +380,6 @@
       "locationVerified": false
     },
     {
-      "rank": 40,
-      "name": "The Redfern Gallery",
-      "venueIds": [
-        "the-redfern-gallery"
-      ],
-      "statuses": [
-        "no-current-shows"
-      ],
-      "locationVerified": true
-    },
-    {
       "rank": 41,
       "name": "Unit London",
       "venueIds": [
@@ -422,17 +422,6 @@
         "unresolved"
       ],
       "locationVerified": false
-    },
-    {
-      "rank": 46,
-      "name": "Maddox Gallery",
-      "venueIds": [
-        "maddox-gallery"
-      ],
-      "statuses": [
-        "unresolved"
-      ],
-      "locationVerified": true
     },
     {
       "rank": 47,
@@ -486,10 +475,10 @@
     "failed": 3,
     "instagram-only": 1,
     "link-only": 1,
-    "no-current-shows": 7,
-    "success": 28,
+    "no-current-shows": 8,
+    "success": 29,
     "temporarily-closed-unverified": 1,
-    "unresolved": 41
+    "unresolved": 39
   },
   "accuracyClaim": null,
   "accuracyNote": "No accuracy percentage is claimed; spot-check measurement has not been run."
