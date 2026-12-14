@@ -29,7 +29,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/american-photographs",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#385448"
   },
   {
@@ -44,7 +44,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/dimensions-contemporary-chinese-studio-crafts",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -59,7 +59,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/fine-rooms-open",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -74,7 +74,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://designmuseum.org/exhibitions/platform-simone-brewster",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#4f7694"
   },
   {
@@ -89,7 +89,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/urushi-now-contemporary-japanese-lacquer",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#9e2026"
   },
   {
@@ -104,7 +104,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/rising-voices-contemporary-art-from-asia-australia-and-the-pacific",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#8c704d"
   },
   {
@@ -119,7 +119,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/tenderness-and-rage",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -134,7 +134,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/lost-music-venues",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#805440"
   },
   {
@@ -149,7 +149,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/julio-le-parc",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -164,7 +164,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -179,7 +179,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/audrey-amiss-the-surviving-exhibitions",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -194,7 +194,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://wellcomecollection.org/exhibitions/rudy-loewe-intimacies-of-care-spaces-of-grief-and-possibility",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#4f7694"
   },
   {
@@ -224,7 +224,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/bharti-kher-at-the-va",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#9e2026"
   },
   {
@@ -239,7 +239,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://camdenartcentre.org/whats-on/a-hard-line-to-bend",
     "priceStatus": "free",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#334737"
   },
   {
@@ -254,7 +254,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/sacred-treasures-from-kyiv",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#9e2026"
   },
   {
@@ -269,7 +269,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/henri-cartier-bresson-self-published-photobook-award-shortlist",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#9e2026"
   },
   {
@@ -284,7 +284,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-burberry-trench-crafting-an-icon",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -314,7 +314,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/metamorphoses-porcelain-sculpture-by-rachel-kneebone/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#8c704d"
   },
   {
@@ -329,7 +329,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-emmanuel-awuni",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#4f7694"
   },
   {
@@ -344,7 +344,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-barbara-rae-ra",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#7a7863"
   },
   {
@@ -359,7 +359,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://designmuseum.org/exhibitions/es-devlin-other-worlds",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -374,7 +374,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/painting-the-french-riviera",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -389,7 +389,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://courtauld.ac.uk/whats-on/exh-salman-toor-someone-like-you/",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#b75534"
   },
   {
@@ -404,7 +404,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/renoir-and-love",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#385448"
   },
   {
@@ -419,7 +419,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/selling-display-white-cube",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -479,7 +479,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#b75534"
   },
   {
@@ -494,7 +494,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.gasworks.org.uk/exhibitions/umi-ishihara/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#7a7863"
   },
   {
@@ -509,7 +509,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/samuel-palmer-and-modern-art",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#805440"
   },
   {
@@ -554,7 +554,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -569,7 +569,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -584,7 +584,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#b75534"
   },
   {
@@ -599,7 +599,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/degrees-of-disruption-vera-molnar-and-generative-art",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -629,7 +629,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/freddie-mercury-splendid-things",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -644,7 +644,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.estorickcollection.com/exhibitions/tagged-with/intervention",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#334737"
   },
   {
@@ -674,7 +674,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://designmuseum.org/exhibitions/the-nue-black-aesthetic",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -689,7 +689,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -704,7 +704,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#4f7694"
   },
   {
@@ -728,7 +728,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/600/overview/",
     "priceStatus": "unknown",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#385448"
   },
   {
@@ -743,7 +743,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.victoria-miro.com/exhibitions/684/",
     "priceStatus": "free",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -788,7 +788,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon/frida-the-making-of-an-icon",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -833,7 +833,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.sadiecoles.com/exhibitions/jim-lambie-2",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#4f7694"
   },
   {
@@ -848,7 +848,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant/relaxed-hours-bell-and-grant",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#7a7863"
   },
   {
@@ -863,7 +863,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/cosimo-i-de-medici-art-and-dynasty/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#334737"
   },
   {
@@ -878,7 +878,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.wallacecollection.org/whats-on/events/the-medici-makeover-cosimos-new-court-at-palazzo-vecchio/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#476d9b"
   },
   {
@@ -893,7 +893,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/installation_shots/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#7a7863"
   },
   {
@@ -908,7 +908,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/video/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -923,7 +923,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.annelyjudafineart.co.uk/exhibitions/407-leon-kossoff-trains-and-stations/works/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -938,7 +938,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#277f8e"
   },
   {
@@ -953,7 +953,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/raschools-show-sequence",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#8c704d"
   },
   {
@@ -968,7 +968,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.nationalgallery.org.uk/exhibitions/van-eyck-the-portraits",
     "priceStatus": "paid",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#9e2026"
   },
   {
@@ -983,7 +983,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.royalacademy.org.uk/exhibition/peggy-guggenheim-in-london",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -998,7 +998,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.benbrownfinearts.com/exhibitions/237-thearchitectureofseeing-photographyandthedusseldorfschool/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#805440"
   },
   {
@@ -1013,7 +1013,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.sadiecoles.com/exhibitions/hidden-breeze",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#7a7863"
   },
   {
@@ -1043,7 +1043,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://hannahbarry.com/exhibition/leo-benavides-ellen-poppy-hill-triple-socket-26-november-2026-23-january-2027/",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#334737"
   },
   {
@@ -1058,7 +1058,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.octobergallery.co.uk/exhibitions/rafael-trelles-caliban",
     "priceStatus": "free",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#385448"
   },
   {
@@ -1073,7 +1073,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.victoria-miro.com/exhibitions/682/",
     "priceStatus": "free",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -1103,7 +1103,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://autoitaliasoutheast.org/projects/magic-system/",
     "priceStatus": "free",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#8c704d"
   },
   {
@@ -1118,7 +1118,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://maddoxgallery.com/pages/exhibition/david-yarrow-our-dedicated-david-yarrow-permanent-space",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#433e79"
   },
   {
@@ -1163,7 +1163,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.sadiecoles.com/exhibitions/rushes",
     "priceStatus": "unknown",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#b75534"
   },
   {
@@ -1178,7 +1178,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.redfern-gallery.com/exhibitions/124-sarah-armstrong-jones-short-verses/",
     "priceStatus": "paid",
     "confidenceScore": 0.78,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#385448"
   },
   {
@@ -1193,7 +1193,7 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://www.vam.ac.uk/exhibitions/the-adobe-creative-residents-on-display-2026",
     "priceStatus": "unknown",
     "confidenceScore": 0.96,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#6b5b73"
   },
   {
@@ -1238,7 +1238,37 @@ export const exhibitions: Exhibition[] = [
     "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/625/overview/",
     "priceStatus": "unknown",
     "confidenceScore": 0.92,
-    "lastVerified": "2026-12-07",
+    "lastVerified": "2026-12-14",
     "accent": "#8c704d"
+  },
+  {
+    "id": "garden-museum-frank-bowling-dennis-de-caires-2027-01-13",
+    "venueId": "garden-museum",
+    "title": "Frank Bowling & Dennis de Caires",
+    "startDate": "2027-01-13",
+    "endDate": "2027-02-28",
+    "shortDescription": "Frank Bowling has created six new works specially for this exhibition, responding to the Garden Museum’s medieval church architecture and stained-glass windows. Revisiting his 1980s Cathedral Paintings series at a larger scale, the new works will be displayed within the arches o…",
+    "imageUrl": "https://www.gardenmuseum.org.uk/wp-content/uploads/2026/10/Frank-Dennis_web-banner3-scaled.jpg",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/frank-bowling-dennis-de-caires/",
+    "priceStatus": "paid",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-12-14",
+    "accent": "#385448"
+  },
+  {
+    "id": "sir-john-soanes-museum-sir-john-soane-the-poetry-of-architecture-2027-01-14",
+    "venueId": "sir-john-soanes-museum",
+    "title": "Sir John Soane: The Poetry of Architecture",
+    "startDate": "2027-01-14",
+    "endDate": "2027-07-03",
+    "shortDescription": "In 2027, a landmark collaboration between Sir John Soane’s Museum and Yale School of Architecture will bring Sir John Soane: The Poetry of Architecture to the United States - the first monographic exhibition devoted to the visionary British architect Sir John Soane ever presente…",
+    "imageUrl": "https://www.soane.org/sites/default/files/styles/meta_facebook/public/banners/Yale_Exhibition_2027_banner.png?itok=NPVhfHyx",
+    "cachedThumbnail": null,
+    "sourceUrl": "https://www.soane.org/exhibitions/sir-john-soane-poetry-architecture",
+    "priceStatus": "unknown",
+    "confidenceScore": 0.78,
+    "lastVerified": "2026-12-14",
+    "accent": "#433e79"
   }
 ];

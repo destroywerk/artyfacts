@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:41:07.091804+00:00",
-  "windowStart": "2026-12-07",
-  "windowEnd": "2027-01-07",
+  "generatedAt": "2026-12-14T19:30:39.822387+00:00",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2027-01-14",
   "windowKind": "calendar-month-inclusive",
   "venues": [
     {
@@ -1311,6 +1311,15 @@
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
+      "exhibitionId": "kristin-hjellegjerde-gallery-shawn-mcgovern-cracks-in-the-cardboard-house-2027-01-09",
+      "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Shawn McGovern: Cracks In The Cardboard House",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/648/overview/",
+      "accepted": false,
+      "reasonCode": "missing-london-branch-evidence",
+      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+    },
+    {
       "exhibitionId": "victoria-miro-alchemies-may-cockcroft-nour-malas-sarah-martin-nuss-2026-11-13",
       "venueId": "victoria-miro",
       "title": "Alchemies: May Cockcroft, Nour Malas, Sarah Martin-Nuss",
@@ -1353,7 +1362,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-britain/art-now-clara-hastrup",
       "accepted": true,
       "reasonCode": "verified-london",
-      "evidence": "official location-specific branch URL; item-scoped official listing assigns the exhibition to London"
+      "evidence": "official location-specific branch URL"
     },
     {
       "exhibitionId": "tate-britain-relaxed-hours-the-90s-art-and-fashion-2026-10-20",
@@ -1464,18 +1473,18 @@
       "evidence": "Official exhibition page contains no explicit London location or London postcode"
     },
     {
-      "exhibitionId": "gagosian-grosvenor-hill-dan-flavin-european-couples-le-bourget-october-18-2026april-3-2027-2026-10-18",
+      "exhibitionId": "gagosian-grosvenor-hill-hao-liang-italian-journey-rome-december-10-2026march-13-2027-2026-12-10",
       "venueId": "gagosian-grosvenor-hill",
-      "title": "Dan Flavin: European Couples, Le Bourget, October 18, 2026–April 3, 2027",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/dan-flavin-european-couples/",
+      "title": "Hao Liang: Italian Journey, Rome, December 10, 2026–March 13, 2027",
+      "sourceUrl": "https://gagosian.com/exhibitions/2026/hao-liang-italian-journey/",
       "accepted": false,
-      "reasonCode": "missing-london-branch-evidence",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+      "reasonCode": "non-london-location",
+      "evidence": "Official event title/location assigns the exhibition to Rome, not London"
     },
     {
-      "exhibitionId": "gagosian-grosvenor-hill-lee-krasner-works-from-the-1960s-rue-de-ponthieu-paris-october-19december-18-2026-2026-10-04",
+      "exhibitionId": "gagosian-grosvenor-hill-lee-krasner-works-from-the-1960s-rue-de-ponthieu-paris-october-19-2026january-30-2027-2026-10-19",
       "venueId": "gagosian-grosvenor-hill",
-      "title": "Lee Krasner: Works from the 1960s, rue de Ponthieu, Paris, October 19–December 18, 2026",
+      "title": "Lee Krasner: Works from the 1960s, rue de Ponthieu, Paris, October 19, 2026–January 30, 2027",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/lee-krasner/",
       "accepted": false,
       "reasonCode": "non-london-location",
@@ -1587,7 +1596,7 @@
       "sourceUrl": "https://maddoxgallery.com/pages/exhibition/cooper-in-good-company",
       "accepted": true,
       "reasonCode": "verified-london",
-      "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"Maddox Street, London\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"9 Maddox Street\", \"addressLocality\": \"London\", \"postalCode\": \"W1S 2QE\",…; item-scoped official listing assigns the exhibition to London"
+      "evidence": "structured location: {\"@type\": \"Place\", \"name\": \"Maddox Street\", \"address\": {\"@type\": \"PostalAddress\", \"streetAddress\": \"9 Maddox Street\", \"addressLocality\": \"London\", \"postalCode\": \"W1S 2QE\", \"addres…; item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "maddox-gallery-maddox-dubai-2026-11-20",
@@ -1968,6 +1977,15 @@
       "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
     },
     {
+      "exhibitionId": "garden-museum-frank-bowling-dennis-de-caires-2027-01-13",
+      "venueId": "garden-museum",
+      "title": "Frank Bowling & Dennis de Caires",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/frank-bowling-dennis-de-caires/",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "official page London evidence: SE1 7LB"
+    },
+    {
       "exhibitionId": "garden-museum-sabine-moritz-2026-10-08",
       "venueId": "garden-museum",
       "title": "Sabine Moritz",
@@ -1995,34 +2013,25 @@
       "evidence": "page text explicitly assigns the event to London"
     },
     {
-      "exhibitionId": "goldsmiths-cca-goldsmiths-cca-exhibitions-episode-16-katie-shannon-2026-11-06",
-      "venueId": "goldsmiths-cca",
-      "title": "Goldsmiths CCA Exhibitions EPISODE 16: KATIE SHANNON",
-      "sourceUrl": "https://goldsmithscca.art/exhibition/episode-16-katie-shannon/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "goldsmiths-cca-goldsmiths-cca-exhibitions-evelyn-taocheng-wang-2026-09-25",
-      "venueId": "goldsmiths-cca",
-      "title": "Goldsmiths CCA Exhibitions EVELYN TAOCHENG WANG",
-      "sourceUrl": "https://goldsmithscca.art/exhibition/evelyn-taocheng-wang/",
-      "accepted": false,
-      "reasonCode": "venue-location-unverified",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "exhibitionId": "london-museum-big-fish-little-fish-pirate-snowball-family-rave-2026-12-16",
+      "exhibitionId": "london-museum-craft-chill-2026-12-16",
       "venueId": "london-museum",
-      "title": "Big Fish Little Fish pirate snowball family rave",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/snowball-family-rave/",
+      "title": "Craft & chill",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/craft-chill/",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-12-13",
+      "exhibitionId": "london-museum-family-show-digging-into-roman-london-2026-12-20",
+      "venueId": "london-museum",
+      "title": "Family show: Digging into Roman London",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-digging-roman-london/",
+      "accepted": false,
+      "reasonCode": "venue-location-unverified",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "exhibitionId": "london-museum-family-show-great-fire-of-london-2026-12-20",
       "venueId": "london-museum",
       "title": "Family show: Great Fire of London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-great-fire-of-london/",
@@ -2031,7 +2040,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-general-admission-2026-12-11",
+      "exhibitionId": "london-museum-general-admission-2026-12-18",
       "venueId": "london-museum",
       "title": "General admission",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/",
@@ -2049,7 +2058,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-sound-of-london-dj-collective-2026-12-11",
+      "exhibitionId": "london-museum-sound-of-london-dj-collective-2026-12-18",
       "venueId": "london-museum",
       "title": "Sound of London DJ Collective",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/sound-of-london-dj-collective/",
@@ -2058,7 +2067,7 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "london-museum-tea-club-2026-12-08",
+      "exhibitionId": "london-museum-tea-club-2026-12-15",
       "venueId": "london-museum",
       "title": "Tea Club",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/tea-club/",
@@ -2103,19 +2112,19 @@
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "royal-museums-greenwich-afternoon-frequencies-2026-11-18",
+      "exhibitionId": "royal-museums-greenwich-sensory-sailors-2026-10-10",
       "venueId": "royal-museums-greenwich",
-      "title": "Afternoon Frequencies",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/queens-house/afternoon-frequencies",
+      "title": "SENsory Sailors",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/sensory-sailors",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
-      "exhibitionId": "royal-museums-greenwich-sensory-sailors-2026-10-10",
+      "exhibitionId": "royal-museums-greenwich-stem-careers-event-2027-2026-10-10",
       "venueId": "royal-museums-greenwich",
-      "title": "SENsory Sailors",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/sensory-sailors",
+      "title": "STEM careers event 2027",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/stem-careers-event-2027",
       "accepted": false,
       "reasonCode": "venue-location-unverified",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -2128,6 +2137,15 @@
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "official page London evidence: WC2A 3BP"
+    },
+    {
+      "exhibitionId": "sir-john-soanes-museum-sir-john-soane-the-poetry-of-architecture-2027-01-14",
+      "venueId": "sir-john-soanes-museum",
+      "title": "Sir John Soane: The Poetry of Architecture",
+      "sourceUrl": "https://www.soane.org/exhibitions/sir-john-soane-poetry-architecture",
+      "accepted": true,
+      "reasonCode": "verified-london",
+      "evidence": "item-scoped official listing assigns the exhibition to London"
     },
     {
       "exhibitionId": "south-london-gallery-kang-seung-lee-weeds-of-cultivation-2026-12-11",
@@ -2181,7 +2199,7 @@
       "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/gathering-ground",
       "accepted": true,
       "reasonCode": "verified-london",
-      "evidence": "official location-specific branch URL; item-scoped official listing assigns the exhibition to London"
+      "evidence": "official location-specific branch URL"
     },
     {
       "exhibitionId": "tate-modern-hyundai-commission-tarek-atoui-2026-10-13",
@@ -2344,15 +2362,6 @@
       "accepted": true,
       "reasonCode": "verified-london",
       "evidence": "item-scoped official listing assigns the exhibition to London"
-    },
-    {
-      "exhibitionId": "wallace-collection-introducing-cosimo-i-de-medici-art-and-dynasty-2026-11-18",
-      "venueId": "wallace-collection",
-      "title": "Introducing ‘Cosimo I de’ Medici: Art and Dynasty’",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/introducing-cosimo-i-de-medici-art-and-dynasty/",
-      "accepted": false,
-      "reasonCode": "event-location-unverifiable",
-      "evidence": "Official exhibition page could not be read: HTTP 404"
     },
     {
       "exhibitionId": "wallace-collection-metamorphoses-porcelain-sculpture-by-rachel-kneebone-2026-09-23",

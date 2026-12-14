@@ -38,9 +38,9 @@ export const venues: Venue[] = [
         "close": "17:30"
       }
     },
-    "hoursLastChecked": "2026-12-07",
+    "hoursLastChecked": "2026-12-14",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 10
   },
   {
@@ -60,7 +60,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 14
   },
   {
@@ -105,7 +105,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 16
   },
   {
@@ -146,7 +146,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 22
   },
   {
@@ -195,7 +195,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 23
   },
   {
@@ -240,7 +240,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 26
   },
   {
@@ -285,7 +285,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 35
   },
   {
@@ -326,7 +326,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 39
   },
   {
@@ -346,7 +346,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 40
   },
   {
@@ -395,7 +395,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 45
   },
   {
@@ -436,7 +436,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-11-30",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 46
   },
   {
@@ -481,7 +481,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 49
   },
   {
@@ -530,7 +530,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 50
   },
   {
@@ -563,7 +563,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": 53
   },
   {
@@ -583,7 +583,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -620,7 +620,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -665,7 +665,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -685,7 +685,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -725,7 +725,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -745,7 +745,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -765,7 +765,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -805,7 +805,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -825,7 +825,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -874,7 +874,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -923,7 +923,7 @@ export const venues: Venue[] = [
     },
     "hoursLastChecked": "2026-10-06",
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -943,7 +943,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   },
   {
@@ -963,7 +963,7 @@ export const venues: Venue[] = [
     "openingHours": null,
     "hoursLastChecked": null,
     "scrapeMethod": "website",
-    "lastSuccessfulScrape": "2026-12-07",
+    "lastSuccessfulScrape": "2026-12-14",
     "priorityRank": null
   }
 ];
