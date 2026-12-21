@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:30:39.813593+00:00",
-  "windowStart": "2026-12-14",
-  "windowEnd": "2027-01-14",
+  "generatedAt": "2026-12-21T10:50:04.772781+00:00",
+  "windowStart": "2026-12-21",
+  "windowEnd": "2027-01-21",
   "windowKind": "calendar-month-inclusive",
   "windowInclusiveDays": 32,
   "userAgent": "LondonExhibitionsBot/1.0 (private non-commercial exhibition index; contact: Tim Green)",
   "totalVenues": 100,
-  "successfulScrapes": 37,
-  "linkOnlyBlockedFailedOrUnverified": 63,
-  "exhibitionsFound": 84,
+  "successfulScrapes": 36,
+  "linkOnlyBlockedFailedOrUnverified": 64,
+  "exhibitionsFound": 81,
   "activeLondonVenues": 29,
-  "rejectedCandidates": 1031,
-  "rejectedNonLondonRecords": 186,
-  "rejectedLocationUnverifiedRecords": 33,
+  "rejectedCandidates": 1014,
+  "rejectedNonLondonRecords": 178,
+  "rejectedLocationUnverifiedRecords": 30,
   "priorityInstitutionCount": 53,
   "priorityVenueRecordCount": 54,
-  "priorityInstitutionsWithVerifiedShows": 14,
-  "priorityExhibitionsFound": 38,
+  "priorityInstitutionsWithVerifiedShows": 15,
+  "priorityExhibitionsFound": 37,
   "addressVerifiedVenues": 53,
   "addressUnresolvedVenues": 47,
-  "titleOverridesApplied": 5,
-  "independentPolicyFreeExhibitions": 1,
-  "exhibitionsWithImages": 84,
+  "titleOverridesApplied": 6,
+  "independentPolicyFreeExhibitions": 0,
+  "exhibitionsWithImages": 81,
   "exhibitionsMissingImages": 0,
-  "privateViewCount": 1,
+  "privateViewCount": 0,
   "openTodayPriceCountsBeforePolicy": {
-    "free": 22,
+    "free": 21,
     "paid": 25,
-    "unknown": 34
+    "unknown": 30
   },
   "openTodayPriceCounts": {
-    "free": 29,
+    "free": 27,
     "paid": 25,
-    "unknown": 27
+    "unknown": 24
   },
   "priorityGaps": [
     {
@@ -101,17 +101,6 @@
         "ambiguous"
       ],
       "locationVerified": false
-    },
-    {
-      "rank": 7,
-      "name": "Chisenhale Gallery",
-      "venueIds": [
-        "chisenhale-gallery"
-      ],
-      "statuses": [
-        "no-current-shows"
-      ],
-      "locationVerified": true
     },
     {
       "rank": 8,
@@ -200,17 +189,6 @@
         "unresolved"
       ],
       "locationVerified": false
-    },
-    {
-      "rank": 19,
-      "name": "Kate MacGarry",
-      "venueIds": [
-        "kate-macgarry"
-      ],
-      "statuses": [
-        "no-current-shows"
-      ],
-      "locationVerified": true
     },
     {
       "rank": 20,
@@ -466,19 +444,30 @@
         "blocked"
       ],
       "locationVerified": true
+    },
+    {
+      "rank": 53,
+      "name": "Blue Shop Cottage",
+      "venueIds": [
+        "blueshop-cottage"
+      ],
+      "statuses": [
+        "no-current-shows"
+      ],
+      "locationVerified": true
     }
   ],
   "statusCounts": {
     "ambiguous": 3,
-    "blocked": 13,
+    "blocked": 12,
     "closed": 2,
     "failed": 3,
     "instagram-only": 1,
     "link-only": 1,
-    "no-current-shows": 8,
+    "no-current-shows": 7,
     "success": 29,
     "temporarily-closed-unverified": 1,
-    "unresolved": 39
+    "unresolved": 41
   },
   "accuracyClaim": null,
   "accuracyNote": "No accuracy percentage is claimed; spot-check measurement has not been run."

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T19:30:39.818218+00:00",
-  "windowStart": "2026-12-14",
-  "windowEnd": "2027-01-14",
+  "generatedAt": "2026-12-21T10:50:04.778054+00:00",
+  "windowStart": "2026-12-21",
+  "windowEnd": "2027-01-21",
   "windowKind": "calendar-month-inclusive",
-  "total": 1031,
+  "total": 1014,
   "records": [
     {
       "venueId": "the-photographers-gallery",
@@ -32,6 +32,14 @@
     },
     {
       "venueId": "the-photographers-gallery",
+      "title": "Exhibition Tour | William Eggleston: All that goes unnoticed",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/exhibition-tour-william-eggleston-all-goes-unnoticed",
+      "reasonCode": "excluded-event-type",
+      "reason": "Page is a non-exhibition event",
+      "evidence": null
+    },
+    {
+      "venueId": "the-photographers-gallery",
       "title": "Juno Calypso: Empty Pleasures",
       "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/juno-calypso-empty-pleasures",
       "reasonCode": "venue-location-unverified",
@@ -40,11 +48,11 @@
     },
     {
       "venueId": "the-photographers-gallery",
-      "title": "Members' Christmas Shopping Evening 2026",
-      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/members-christmas-shopping-evening-2026",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "title": "Listening session: Sounds of Sanlé Sory with TrYb",
+      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/listening-session-sounds-sanle-sory-tryb",
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
       "venueId": "the-photographers-gallery",
@@ -66,14 +74,6 @@
       "venueId": "the-photographers-gallery",
       "title": "Snap Happy! How Children Became Photographers",
       "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/snap-happy-how-children-became-photographers",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "venueId": "the-photographers-gallery",
-      "title": "Special Event: NINAGAWA Mika – book signing",
-      "sourceUrl": "https://thephotographersgallery.org.uk/whats-on/special-event-ninagawa-mika-book-signing",
       "reasonCode": "venue-location-unverified",
       "reason": "Rejected by the London location audit",
       "evidence": "Venue lacks an official-source postcode verified to the London region"
@@ -112,8 +112,24 @@
     },
     {
       "venueId": "pilar-corrias",
+      "title": "As if They Themselves Were Flowers, curated by Jean de Loisy",
+      "sourceUrl": "https://www.pilarcorrias.com/exhibitions/544-as-if-they-themselves-were-flowers-curated-by/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
+      "venueId": "pilar-corrias",
       "title": "Exhibitions",
       "sourceUrl": "https://www.pilarcorrias.com/exhibitions/all/current/",
+      "reasonCode": "generic-listing-not-exhibition",
+      "reason": "Title identifies a calendar or listing page, not a named exhibition",
+      "evidence": "Exhibitions"
+    },
+    {
+      "venueId": "pilar-corrias",
+      "title": "Exhibitions",
+      "sourceUrl": "https://www.pilarcorrias.com/exhibitions/all/forthcoming/",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Title identifies a calendar or listing page, not a named exhibition",
       "evidence": "Exhibitions"
@@ -231,14 +247,6 @@
       "evidence": "2027-04-09 to 2027-06-13"
     },
     {
-      "venueId": "chisenhale-gallery",
-      "title": "Trust - Chisenhale Gallery",
-      "sourceUrl": "https://chisenhale.org.uk/project/wisrahc.v.dar.celestino",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-01-16 to 2027-03-14"
-    },
-    {
       "venueId": "soho-revue",
       "title": "A boy falling out of the sky - November 2025 - Group Show — Soho Revue",
       "sourceUrl": "https://www.sohorevue.com/exhibitions/aboyfallingoutofthesky",
@@ -320,14 +328,6 @@
     },
     {
       "venueId": "soho-revue",
-      "title": "IMMATERIAL - June 2025 - Group Show — Soho Revue",
-      "sourceUrl": "https://www.sohorevue.com/exhibitions/immaterial25",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "soho-revue",
       "title": "LOVESICK : Louise Benton- April 2026 — Soho Revue",
       "sourceUrl": "https://www.sohorevue.com/exhibitions/lovesick",
       "reasonCode": "missing-dates",
@@ -346,6 +346,14 @@
       "venueId": "soho-revue",
       "title": "Lull’d In These Flowers - January 2026 - Group Show — Soho Revue",
       "sourceUrl": "https://www.sohorevue.com/exhibitions/lulld-in-these-flowers",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
+      "venueId": "soho-revue",
+      "title": "Pressed and Dried - January 2027 - Group Show — Soho Revue",
+      "sourceUrl": "https://www.sohorevue.com/exhibitions/pressed-and-dried",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -712,14 +720,6 @@
     },
     {
       "venueId": "sprueth-magers-london",
-      "title": "Elizabeth Warfel - Escapist Tendencies - Berlin – Sprüth Magers",
-      "sourceUrl": "https://spruethmagers.com/exhibitions/elizabeth-warfel-escapist-tendencies-berlin/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Elizabeth Warfel - Escapist Tendencies - Berlin – Sprüth Magers"
-    },
-    {
-      "venueId": "sprueth-magers-london",
       "title": "Hyun-Sook Song - Hyun-Sook Song - London – Sprüth Magers",
       "sourceUrl": "https://spruethmagers.com/exhibitions/hyun-sook-song-london/",
       "reasonCode": "missing-dates",
@@ -736,27 +736,11 @@
     },
     {
       "venueId": "sprueth-magers-london",
-      "title": "Thomas Scheibitz - Figuren unter Einfluss - Berlin – Sprüth Magers",
-      "sourceUrl": "https://spruethmagers.com/exhibitions/thomas-scheibitz-figuren-unter-einfluss-berlin/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Thomas Scheibitz - Figuren unter Einfluss - Berlin – Sprüth Magers"
-    },
-    {
-      "venueId": "sprueth-magers-london",
       "title": "Upcoming Exhibitions",
       "sourceUrl": "https://spruethmagers.com/exhibitions/upcoming/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
-    },
-    {
-      "venueId": "sprueth-magers-london",
-      "title": "Walter Dahn - Let’s Get Married, Let’s Get Lost - Berlin – Sprüth Magers",
-      "sourceUrl": "https://spruethmagers.com/exhibitions/walter-dahn-lets-get-married-lets-get-lost-berlin/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Walter Dahn - Let’s Get Married, Let’s Get Lost - Berlin – Sprüth Magers"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -800,19 +784,19 @@
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Amy Dury",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/602/overview/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-02-11 to 2027-03-13"
-    },
-    {
-      "venueId": "kristin-hjellegjerde-gallery",
       "title": "Amy Dury: Always, Everything",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/557/overview/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-03-27 to 2026-04-25"
+    },
+    {
+      "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Amy Dury: Fit for Purpose",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/602/overview/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-02-11 to 2027-03-13"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -850,9 +834,9 @@
       "venueId": "kristin-hjellegjerde-gallery",
       "title": "Anne Griffiths: The Bliss of Rain",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/553/overview/",
-      "reasonCode": "missing-london-branch-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Multi-location gallery page does not explicitly assign this exhibition to London"
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-11-05 to 2026-12-19"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1160,14 +1144,6 @@
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Hiva Alizadeh: WEST PALM BEACH I SALON",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/468/overview/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2025-05-23 to 2025-09-13"
-    },
-    {
-      "venueId": "kristin-hjellegjerde-gallery",
       "title": "Hynek Martinec: West Palm Beach | Salon",
       "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/618/overview/",
       "reasonCode": "outside-window",
@@ -1269,14 +1245,6 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2027-01-30 to 2027-02-27"
-    },
-    {
-      "venueId": "kristin-hjellegjerde-gallery",
-      "title": "Kwadwo A Asiedu: WEST PALM BEACH | SALON",
-      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/495/overview/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2025-05-23 to 2025-09-13"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -1589,6 +1557,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2025-09-19 to 2025-10-25"
+    },
+    {
+      "venueId": "kristin-hjellegjerde-gallery",
+      "title": "Ruth Speer: The Village",
+      "sourceUrl": "https://kristinhjellegjerde.com/exhibitions/600/overview/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-11-13 to 2026-12-19"
     },
     {
       "venueId": "kristin-hjellegjerde-gallery",
@@ -2136,19 +2112,11 @@
     },
     {
       "venueId": "kate-macgarry",
-      "title": "CONDO hosting Galeria Stereo, Warsaw",
-      "sourceUrl": "https://www.katemacgarry.com/exhibitions/152-condo-hosting-galeria-stereo-warsaw/press_release_text/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-01-16 to 2027-02-20"
-    },
-    {
-      "venueId": "kate-macgarry",
       "title": "Current/Future",
       "sourceUrl": "https://www.katemacgarry.com/exhibitions/current-future/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-01-16 to 2027-02-20"
+      "reasonCode": "missing-london-event-evidence",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Official exhibition page contains no explicit London location or London postcode"
     },
     {
       "venueId": "kate-macgarry",
@@ -2352,22 +2320,6 @@
     },
     {
       "venueId": "serpentine-south",
-      "title": "Changing Play",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/changing-play/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Event is not explicitly assigned to this London branch",
-      "evidence": "{\"@type\": \"Place\", \"name\": \"Serpentine Gallery\"}"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Changing Play - Serpentine Galleries",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/changing-play/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Changing Play - Serpentine Galleries"
-    },
-    {
-      "venueId": "serpentine-south",
       "title": "Future Art Ecosystems",
       "sourceUrl": "https://www.serpentinegalleries.org/whats-on/future-art-ecosystems/",
       "reasonCode": "location-branch-mismatch",
@@ -2405,22 +2357,6 @@
       "reasonCode": "location-branch-mismatch",
       "reason": "Page is not explicitly assigned to this London branch",
       "evidence": "Gozo Yoshimasu | Free Exhibition | Serpentine"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "How We Hold | Rehearsals for Art & Social Change | Resource | Serpentine",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/how-we-hold-rehearsals-for-art-and-social-change-resource/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "How We Hold | Rehearsals for Art & Social Change | Resource | Serpentine"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "How We Hold: Rehearsals for Art and Social Change",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/how-we-hold-rehearsals-for-art-and-social-change-resource/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Event is not explicitly assigned to this London branch",
-      "evidence": "{\"@type\": \"Place\", \"name\": \"Serpentine Gallery\"}"
     },
     {
       "venueId": "serpentine-south",
@@ -2528,43 +2464,11 @@
     },
     {
       "venueId": "serpentine-south",
-      "title": "Serpentine Podcast",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/serpentine-podcast/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Talk, tour, course, screening, preview, or other non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Serpentine Podcast - Serpentine Galleries",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/serpentine-podcast/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "serpentine-south",
       "title": "Serpentine x The Flag Foundation Prize: Gozo Yoshimasu",
       "sourceUrl": "https://www.serpentinegalleries.org/whats-on/serpentine-x-the-flag-foundation-prize-gozo-yoshimasu/",
       "reasonCode": "location-branch-mismatch",
       "reason": "Event is not explicitly assigned to this London branch",
       "evidence": "{\"@type\": \"Place\", \"name\": \"Serpentine North Gallery\"}"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Support Structures for Support Structures",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/support-structures-for-support-structures/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Event is not explicitly assigned to this London branch",
-      "evidence": "{\"@type\": \"Place\", \"name\": \"Serpentine Gallery\"}"
-    },
-    {
-      "venueId": "serpentine-south",
-      "title": "Support Structures for Support Structures - Serpentine Galleries",
-      "sourceUrl": "https://www.serpentinegalleries.org/whats-on/support-structures-for-support-structures/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Support Structures for Support Structures - Serpentine Galleries"
     },
     {
       "venueId": "serpentine-south",
@@ -2712,6 +2616,22 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Chantal Joffe: Romantic Love",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/690/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-04-09 to 2027-05-22"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Chantal Joffe: Story",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/574/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2021-06-04 to 2021-07-31"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "Chantal Joffe: The Eel",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/624/",
       "reasonCode": "location-branch-mismatch",
@@ -2768,14 +2688,6 @@
     },
     {
       "venueId": "victoria-miro",
-      "title": "Do Ho Suh: Breathing Home | Recent Drawings",
-      "sourceUrl": "https://www.victoria-miro.com/exhibitions/654/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2025-05-10 to 2025-06-28"
-    },
-    {
-      "venueId": "victoria-miro",
       "title": "Doron Langberg: Flowers",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/630/",
       "reasonCode": "location-branch-mismatch",
@@ -2784,11 +2696,35 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Doron Langberg: Give Me Love",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/588/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2021-09-03 to 2021-11-06"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "Doron Langberg: Night",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/629/",
       "reasonCode": "invalid-date-range",
       "reason": "Dates are reversed or outside the two-year validation boundary",
       "evidence": "2024-01-26 to 2024-03-28"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Doug Aitken: Microcosmos",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/587/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Venice\"}"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Doug Aitken: Open",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/600/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2022-02-15 to 2022-03-26"
     },
     {
       "venueId": "victoria-miro",
@@ -2896,6 +2832,14 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Inka Essenhigh",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/592/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Venice\"}"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "Inka Essenhigh: The Greenhouse",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/648/",
       "reasonCode": "outside-window",
@@ -2989,6 +2933,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2025-09-26 to 2025-11-01"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Kudzanai-Violet Hwami: When You Need Letters for Your Skin",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/591/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2021-09-03 to 2021-11-06"
     },
     {
       "venueId": "victoria-miro",
@@ -3112,11 +3064,27 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Paula Rego: The Forgotten",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/590/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Victoria Miro\"}"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "Richard Ayodeji Ikhide: Incroci del Passato (Crossroads of the Past)",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/667/",
       "reasonCode": "location-branch-mismatch",
       "reason": "Event is not explicitly assigned to this London branch",
       "evidence": "{\"name\": \"Miro Presents, Venice\"}"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Sarah Sze",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/589/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2021-10-12 to 2021-11-06"
     },
     {
       "venueId": "victoria-miro",
@@ -3208,6 +3176,14 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Talia Levitt: Hand Me Downs",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/689/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Miro Presents, Venice\"}"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "The Stories We Tell: Tidawhitney Lek, Emil Sands, Khalif Tahir Thompson",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/668/",
       "reasonCode": "outside-window",
@@ -3229,6 +3205,14 @@
       "reasonCode": "invalid-date-range",
       "reason": "Dates are reversed or outside the two-year validation boundary",
       "evidence": "2022-09-08 to 2022-10-01"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Unmasked",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/597/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Venice\"}"
     },
     {
       "venueId": "victoria-miro",
@@ -3328,6 +3312,22 @@
     },
     {
       "venueId": "victoria-miro",
+      "title": "Victoria Miro Projects: Sarah Cain",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/596/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Miro Presents\"}"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Victoria Miro x OUT Collective",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/593/",
+      "reasonCode": "location-branch-mismatch",
+      "reason": "Event is not explicitly assigned to this London branch",
+      "evidence": "{\"name\": \"Miro Presents\"}"
+    },
+    {
+      "venueId": "victoria-miro",
       "title": "Victoria Miro: 40 Years",
       "sourceUrl": "https://www.victoria-miro.com/exhibitions/658/",
       "reasonCode": "location-branch-mismatch",
@@ -3365,6 +3365,14 @@
       "reasonCode": "invalid-date-range",
       "reason": "Dates are reversed or outside the two-year validation boundary",
       "evidence": "2024-09-25 to 2024-11-02"
+    },
+    {
+      "venueId": "victoria-miro",
+      "title": "Yayoi Kusama: I Want Your Tears to Flow with the Words I Wrote",
+      "sourceUrl": "https://www.victoria-miro.com/exhibitions/586/",
+      "reasonCode": "invalid-date-range",
+      "reason": "Dates are reversed or outside the two-year validation boundary",
+      "evidence": "2021-06-04 to 2021-07-31"
     },
     {
       "venueId": "tate-britain",
@@ -3440,19 +3448,19 @@
     },
     {
       "venueId": "whitechapel-gallery",
-      "title": "Backyard Biennial: East - Whitechapel Gallery",
-      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/backyard-biennial-east/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "whitechapel-gallery",
-      "title": "East of the Aldgate Pump - Whitechapel Gallery",
-      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/east-of-the-aldgate-pump/",
+      "title": "Fozia Ismail: A Song for the Xeedho – The Knot Makers - Whitechapel Gallery",
+      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/fozia-ismail-a-song-for-the-xeedho-the-knot-makers/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-07-15 to 2026-09-06"
+    },
+    {
+      "venueId": "whitechapel-gallery",
+      "title": "John Smith Film Programme - Whitechapel Gallery",
+      "sourceUrl": "https://www.whitechapelgallery.org/exhibitions/john-smith-film-programme/",
+      "reasonCode": "excluded-event-type",
+      "reason": "Page is a non-exhibition event",
+      "evidence": null
     },
     {
       "venueId": "whitechapel-gallery",
@@ -3512,14 +3520,6 @@
     },
     {
       "venueId": "gagosian-britannia-street",
-      "title": "Cady Noland, Davies Street, London, October 12–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/cady-noland/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Cady Noland, Davies Street, London, October 12–December 19, 2026"
-    },
-    {
-      "venueId": "gagosian-britannia-street",
       "title": "Dan Flavin: European Couples, Le Bourget, October 18, 2026–April 3, 2027",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/dan-flavin-european-couples/",
       "reasonCode": "location-branch-mismatch",
@@ -3560,14 +3560,6 @@
     },
     {
       "venueId": "gagosian-britannia-street",
-      "title": "Julie Curtiss: UNREAL, 541 West 24th Street, New York, November 10–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Julie Curtiss: UNREAL, 541 West 24th Street, New York, November 10–December 19, 2026"
-    },
-    {
-      "venueId": "gagosian-britannia-street",
       "title": "Lee Krasner: Works from the 1960s, rue de Ponthieu, Paris, October 19, 2026–January 30, 2027",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/lee-krasner/",
       "reasonCode": "location-branch-mismatch",
@@ -3589,14 +3581,6 @@
       "reasonCode": "location-branch-mismatch",
       "reason": "Page is not explicitly assigned to this London branch",
       "evidence": "Rachel Feinstein: Fates, Athens, September 24, 2026–January 9, 2027"
-    },
-    {
-      "venueId": "gagosian-britannia-street",
-      "title": "Richard Avedon: Hollywood, Beverly Hills, November 4–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/richard-avedon-hollywood/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Richard Avedon: Hollywood, Beverly Hills, November 4–December 19, 2026"
     },
     {
       "venueId": "gagosian-britannia-street",
@@ -3626,17 +3610,9 @@
       "venueId": "gagosian-grosvenor-hill",
       "title": "Bea Scaccia: Groomed, Park & 75, New York, September 22–December 23, 2026",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/bea-scaccia-groomed/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "gagosian-grosvenor-hill",
-      "title": "Cady Noland, Davies Street, London, October 12–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/cady-noland/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Cady Noland, Davies Street, London, October 12–December 19, 2026"
+      "reasonCode": "non-london-location",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Official event title/location assigns the exhibition to New York, not London"
     },
     {
       "venueId": "gagosian-grosvenor-hill",
@@ -3680,14 +3656,6 @@
     },
     {
       "venueId": "gagosian-grosvenor-hill",
-      "title": "Julie Curtiss: UNREAL, 541 West 24th Street, New York, November 10–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Julie Curtiss: UNREAL, 541 West 24th Street, New York, November 10–December 19, 2026"
-    },
-    {
-      "venueId": "gagosian-grosvenor-hill",
       "title": "Lee Krasner: Works from the 1960s, rue de Ponthieu, Paris, October 19, 2026–January 30, 2027",
       "sourceUrl": "https://gagosian.com/exhibitions/2026/lee-krasner/",
       "reasonCode": "non-london-location",
@@ -3709,14 +3677,6 @@
       "reasonCode": "location-branch-mismatch",
       "reason": "Page is not explicitly assigned to this London branch",
       "evidence": "Rachel Feinstein: Fates, Athens, September 24, 2026–January 9, 2027"
-    },
-    {
-      "venueId": "gagosian-grosvenor-hill",
-      "title": "Richard Avedon: Hollywood, Beverly Hills, November 4–December 19, 2026",
-      "sourceUrl": "https://gagosian.com/exhibitions/2026/richard-avedon-hollywood/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
     },
     {
       "venueId": "gagosian-grosvenor-hill",
@@ -3756,7 +3716,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/cato",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "Close Cart Total: Checkout Exhibitions Cato 13 November 2025 - 14 January 2026 About the exhibition Saatchi Yates is delighted to announce a solo exhibition by the emerging multidisciplinary artist Toby Grant, also known as Cato (b. 1999, Brighton)."
+      "evidence": "James's London SW1Y 6AL Monday - Saturday 10am - 6pm Sunday 12pm - 6pm Close Cart Total: Checkout Exhibitions Cato 13 November 2025 - 14 January 2026 About the exhibition Saatchi Yates is delighted to announce a solo exhibition by the emerging multidisciplinary artist Toby Grant…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3796,7 +3756,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/marina-abramovic",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "Close Cart Total: Checkout Exhibitions Marina Abramović 1 October - 9 November 2025 About the exhibition Saatchi Yates is presenting an ambitious exhibition by renowned conceptual artist Marina Abramović at the gallery in St. James, London."
+      "evidence": "James's London SW1Y 6AL Monday - Saturday 10am - 6pm Sunday 12pm - 6pm Close Cart Total: Checkout Exhibitions Marina Abramović 1 October - 9 November 2025 About the exhibition Saatchi Yates is presenting an ambitious exhibition by renowned conceptual artist Marina Abramović at t…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3812,7 +3772,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/noku-nauman",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "Close Cart Total: Checkout Exhibitions Noku / Nauman 19th June - 16th August About the exhibition Saatchi Yates presents a two person exhibition featuring works by radical contemporary artist Nokukha-nya Langa alongside leading American conceptual master Bruce Nauman. Opening on…"
+      "evidence": "James's London SW1Y 6AL Monday - Saturday 10am - 6pm Sunday 12pm - 6pm Close Cart Total: Checkout Exhibitions Noku / Nauman 19th June - 16th August About the exhibition Saatchi Yates presents a two person exhibition featuring works by radical contemporary artist Nokukha-nya Lang…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3828,7 +3788,7 @@
       "sourceUrl": "https://saatchiyates.com/exhibitions/omar-el-lahib-brussels",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Description lists mixed displays, events, programmes, or workshops rather than one named exhibition",
-      "evidence": "Close Cart Total: Checkout Exhibitions Omar El Lahib 16th - 27th April 2026 About the exhibition Saatchi Yates is pleased to announce Omar El Lahib's exhibition in Brussels. Omar El Lahib was born in Sidon, Lebanon in 1986 and studied Fine Art at the Kunstakademie Düsseldorf bef…"
+      "evidence": "James's London SW1Y 6AL Monday - Saturday 10am - 6pm Sunday 12pm - 6pm Close Cart Total: Checkout Exhibitions Omar El Lahib 16th - 27th April 2026 About the exhibition Saatchi Yates is pleased to announce Omar El Lahib's exhibition in Brussels. Omar El Lahib was born in Sidon, L…"
     },
     {
       "venueId": "saatchi-yates",
@@ -3904,22 +3864,6 @@
     },
     {
       "venueId": "john-martin-gallery",
-      "title": "Christmas at John Martin Gallery | 1 - 19 December 2026",
-      "sourceUrl": "https://jmlondon.com/exhibitions/164-christmas-at-john-martin-gallery-online-and-at-spirit-studios-suffolk/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "john-martin-gallery",
-      "title": "Current exhibitions",
-      "sourceUrl": "https://jmlondon.com/exhibitions/current/",
-      "reasonCode": "generic-listing-not-exhibition",
-      "reason": "Title identifies a calendar or listing page, not a named exhibition",
-      "evidence": "The exhibition runs until Saturday 19 December. Open Saturdays and Sundays, 11am to 3pm."
-    },
-    {
-      "venueId": "john-martin-gallery",
       "title": "Fred Yates | 1 - 27 February 2027",
       "sourceUrl": "https://jmlondon.com/exhibitions/163-fred-yates-coming-soon.../",
       "reasonCode": "missing-dates",
@@ -3935,36 +3879,20 @@
       "evidence": "Past exhibitions"
     },
     {
-      "venueId": "john-martin-gallery",
-      "title": "Richard Cartwright, Younger Than That Now",
-      "sourceUrl": "https://jmlondon.com/exhibitions/160-richard-cartwright-younger-than-that-now/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "venueId": "john-martin-gallery",
-      "title": "Still Light",
-      "sourceUrl": "https://jmlondon.com/exhibitions/162-still-light-winter-show-in-suffolk-saturdays-sundays/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "venueId": "timothy-taylor",
-      "title": "Alex Katz",
-      "sourceUrl": "https://www.timothytaylor.com/exhibitions/240-alex-katz-spring/",
-      "reasonCode": "invalid-date-range",
-      "reason": "Dates are reversed or outside the two-year validation boundary",
-      "evidence": "2024-09-12 to 2024-10-26"
-    },
-    {
       "venueId": "timothy-taylor",
       "title": "Alex Katz",
       "sourceUrl": "https://www.timothytaylor.com/exhibitions/260-alex-katz-various-trees/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-03-05 to 2026-04-11"
+    },
+    {
+      "venueId": "timothy-taylor",
+      "title": "Alex Katz",
+      "sourceUrl": "https://www.timothytaylor.com/exhibitions/267-alex-katz-a-centenary/",
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
       "venueId": "timothy-taylor",
@@ -4778,9 +4706,9 @@
       "venueId": "rhodes-contemporary-art",
       "title": "Project Room: Incantations",
       "sourceUrl": "https://rhodescontemporaryart.com/exhibitions/177-project-room-incantations-taylor-franklin-quinn/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-11-27 to 2026-12-19"
     },
     {
       "venueId": "rhodes-contemporary-art",
@@ -5020,11 +4948,19 @@
       "sourceUrl": "https://www.pacegallery.com/exhibitions/amedeo-modigliani/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-11-23 to 2026-12-12"
+      "evidence": "2026-12-11 to 2026-12-15"
     },
     {
       "venueId": "pace-gallery-london",
-      "title": "Constantin Brancusi | Pace Gallery",
+      "title": "At the Edge of Things | Pace Gallery",
+      "sourceUrl": "https://www.pacegallery.com/exhibitions/baer-corse-martin/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
+      "venueId": "pace-gallery-london",
+      "title": "Constantin Brancusi: Matrix Muse | Pace Gallery",
       "sourceUrl": "https://www.pacegallery.com/exhibitions/constantin-brancusi/",
       "reasonCode": "venue-location-unverified",
       "reason": "Rejected by the London location audit",
@@ -5053,6 +4989,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-01-30 to 2026-07-14"
+    },
+    {
+      "venueId": "pace-gallery-london",
+      "title": "Drawings and Prints: Calvin Burnett and Walter Feldman | Pace Gallery",
+      "sourceUrl": "https://www.pacegallery.com/exhibitions/drawings-and-prints-calvin-burnett-and-walter-feldman/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
     },
     {
       "venueId": "pace-gallery-london",
@@ -5112,27 +5056,11 @@
     },
     {
       "venueId": "pace-gallery-london",
-      "title": "Li Hei Di: the year of mud | Pace Gallery",
-      "sourceUrl": "https://www.pacegallery.com/exhibitions/li-hei-di-the-year-of-mud/",
-      "reasonCode": "outside-window",
-      "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-11-18 to 2026-12-12"
-    },
-    {
-      "venueId": "pace-gallery-london",
       "title": "Loie Hollowell | Pace Gallery",
       "sourceUrl": "https://www.pacegallery.com/exhibitions/loie-hollowell/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
-    },
-    {
-      "venueId": "pace-gallery-london",
-      "title": "Lucas Samaras: Boxes and Reconstructions | Pace Gallery",
-      "sourceUrl": "https://www.pacegallery.com/exhibitions/lucas-samaras-boxes-reconstructions/",
-      "reasonCode": "location-branch-mismatch",
-      "reason": "Page is not explicitly assigned to this London branch",
-      "evidence": "Lucas Samaras: Boxes and Reconstructions | Pace Gallery"
     },
     {
       "venueId": "pace-gallery-london",
@@ -5293,6 +5221,14 @@
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
+    },
+    {
+      "venueId": "royal-academy",
+      "title": "I Prefer Sunrises: Celebrating David Hockney at the RA",
+      "sourceUrl": "https://www.royalacademy.org.uk/exhibition/celebrating-david-hockney",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-03-02 to 2027-03-31"
     },
     {
       "venueId": "royal-academy",
@@ -5616,6 +5552,14 @@
     },
     {
       "venueId": "blueshop-cottage",
+      "title": "'Earth Mysteries' by Sam Douglas | Gallery 1 — Blue Shop Cottage",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/sam-douglas-2026",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-12-02 to 2026-12-19"
+    },
+    {
+      "venueId": "blueshop-cottage",
       "title": "'Interference' by Samantha Fellows | Gallery 1 — Blue Shop Cottage",
       "sourceUrl": "https://www.blueshopcottage.com/exhibitions/samantha-fellows",
       "reasonCode": "outside-window",
@@ -5629,6 +5573,14 @@
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2026-11-11 to 2026-11-28"
+    },
+    {
+      "venueId": "blueshop-cottage",
+      "title": "'The Lightest Dance' by Ines Fernandez de Cordova | Gallery 2 — Blue Shop Cottage",
+      "sourceUrl": "https://www.blueshopcottage.com/exhibitions/ines-fernandez-de-cordova",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-12-02 to 2026-12-19"
     },
     {
       "venueId": "blueshop-cottage",
@@ -5896,30 +5848,6 @@
     },
     {
       "venueId": "design-museum",
-      "title": "Designer Maker User",
-      "sourceUrl": "https://designmuseum.org/exhibitions/designer-maker-user",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Dwellings, Rehomed",
-      "sourceUrl": "https://designmuseum.org/exhibitions/dwellings-rehomed",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Fables for our Time",
-      "sourceUrl": "https://designmuseum.org/exhibitions/fables-for-our-time",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
       "title": "Families and young people",
       "sourceUrl": "https://designmuseum.org/whats-on/families-and-young-people",
       "reasonCode": "missing-dates",
@@ -5928,58 +5856,10 @@
     },
     {
       "venueId": "design-museum",
-      "title": "Future Observatory: A Matter of Land",
-      "sourceUrl": "https://designmuseum.org/exhibitions/future-observatory-a-matter-of-land",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Future Observatory: The Stone Demonstrator",
-      "sourceUrl": "https://designmuseum.org/exhibitions/future-observatory-the-stone-demonstrator",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Future exhibitions and displays",
-      "sourceUrl": "https://designmuseum.org/exhibitions/future-exhibitions-and-displays",
-      "reasonCode": "out-of-scope",
-      "reason": "Page is outside the London temporary-exhibition scope",
-      "evidence": "Future exhibitions and displays"
-    },
-    {
-      "venueId": "design-museum",
-      "title": "LAIKA presents Wildwood: The Exhibition",
-      "sourceUrl": "https://designmuseum.org/exhibitions/laika-presents-wildwood-the-exhibition",
-      "reasonCode": "missing-london-event-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Official exhibition page contains no explicit London location or London postcode"
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Past Exhibitions",
-      "sourceUrl": "https://designmuseum.org/exhibitions/past-exhibitions",
-      "reasonCode": "out-of-scope",
-      "reason": "Page is outside the London temporary-exhibition scope",
-      "evidence": "Past Exhibitions"
-    },
-    {
-      "venueId": "design-museum",
       "title": "Talks, courses and workshops",
       "sourceUrl": "https://designmuseum.org/whats-on/talks-courses-and-workshops",
       "reasonCode": "excluded-event-type",
       "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "design-museum",
-      "title": "Touring Exhibitions",
-      "sourceUrl": "https://designmuseum.org/exhibitions/touring-exhibitions",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
       "evidence": null
     },
     {
@@ -5997,22 +5877,6 @@
       "reasonCode": "out-of-scope",
       "reason": "Page is outside the London temporary-exhibition scope",
       "evidence": "Past exhibitions"
-    },
-    {
-      "venueId": "estorick-collection",
-      "title": "Tino Stefanoni: Between Vision and Memory",
-      "sourceUrl": "https://www.estorickcollection.com/exhibitions/tino-stefanoni-between-vision-and-memory",
-      "reasonCode": "missing-london-event-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Official exhibition page contains no explicit London location or London postcode"
-    },
-    {
-      "venueId": "estorick-collection",
-      "title": "Wanda and Marion Wulz: Avant-garde Photography in 20th-Century Italy",
-      "sourceUrl": "https://www.estorickcollection.com/exhibitions/wanda-and-marion-wulz-avant-garde-photography-in-20th-century-italy",
-      "reasonCode": "missing-london-event-evidence",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Official exhibition page contains no explicit London location or London postcode"
     },
     {
       "venueId": "fashion-and-textile-museum",
@@ -6199,6 +6063,14 @@
       "evidence": "Past exhibitions - Garden Museum"
     },
     {
+      "venueId": "garden-museum",
+      "title": "Sabine Moritz - Garden Museum",
+      "sourceUrl": "https://www.gardenmuseum.org.uk/whats-on/sabine-moritz/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2026-10-08 to 2026-12-20"
+    },
+    {
       "venueId": "gasworks",
       "title": "About Exhibitions",
       "sourceUrl": "https://www.gasworks.org.uk/exhibitions/about",
@@ -6224,11 +6096,11 @@
     },
     {
       "venueId": "gasworks",
-      "title": "Exhibitions Archive Pedro Neves Anna Engelhardt Monia Ben Hamouda Thuy Tien Nguyen: Press, Release Paloma Contreras Lomas: Disco Inferno Gabriel Abrantes: Bardo Loops Umi Ishihara…",
+      "title": "Exhibitions Archive Pedro Neves Anna Engelhardt Monia Ben Hamouda Thuỷ Tiên Nguyễn: Press, Release Paloma Contreras Lomas: Disco Inferno Gabriel Abrantes: Bardo Loops Umi Ishihara…",
       "sourceUrl": "https://www.gasworks.org.uk/exhibitions/archive/",
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Source URL is a generic calendar, programme, archive, search, or visit page",
-      "evidence": "Exhibitions Archive Pedro Neves Anna Engelhardt Monia Ben Hamouda Thuy Tien Nguyen: Press, Release Paloma Contreras Lomas: Disco Inferno Gabriel Abrantes: Bardo Loops Umi Ishihara…"
+      "evidence": "Exhibitions Archive Pedro Neves Anna Engelhardt Monia Ben Hamouda Thuỷ Tiên Nguyễn: Press, Release Paloma Contreras Lomas: Disco Inferno Gabriel Abrantes: Bardo Loops Umi Ishihara…"
     },
     {
       "venueId": "gasworks",
@@ -6272,7 +6144,7 @@
     },
     {
       "venueId": "gasworks",
-      "title": "Thuy Tien Nguyen: Press, Release Supporters",
+      "title": "Thuỷ Tiên Nguyễn: Press, Release",
       "sourceUrl": "https://www.gasworks.org.uk/exhibitions/thuy-tien-nguyen/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
@@ -6290,6 +6162,14 @@
       "venueId": "goldsmiths-cca",
       "title": "Goldsmiths CCA Exhibitions JJJJJEROME ELLIS",
       "sourceUrl": "https://goldsmithscca.art/exhibitions/upcoming/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-27 to 2027-04-18"
+    },
+    {
+      "venueId": "goldsmiths-cca",
+      "title": "Goldsmiths CCA Exhibitions JJJJJEROME ELLIS",
+      "sourceUrl": "https://goldsmithscca.art/exhibition/jjjjjerome-ellis/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
       "evidence": "2027-01-27 to 2027-04-18"
@@ -6458,38 +6338,22 @@
       "venueId": "london-museum",
       "title": "Craft & chill",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/craft-chill/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-27 to 2027-03-31"
     },
     {
       "venueId": "london-museum",
       "title": "Family show: Digging into Roman London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-digging-roman-london/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-23 to 2027-02-06"
     },
     {
       "venueId": "london-museum",
       "title": "Family show: Great Fire of London",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/family-show-great-fire-of-london/",
-      "reasonCode": "venue-location-unverified",
-      "reason": "Rejected by the London location audit",
-      "evidence": "Venue lacks an official-source postcode verified to the London region"
-    },
-    {
-      "venueId": "london-museum",
-      "title": "Festive family knees-up",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/festive-family-knees-up/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "london-museum",
-      "title": "Friendly snowman craft",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/friendly-snowman-craft/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -6514,9 +6378,17 @@
       "venueId": "london-museum",
       "title": "In & around Smithfield Market",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/in-around-smithfield-market/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "venueId": "london-museum",
+      "title": "London Tastes",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/london-tastes/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-02-06 to 2027-08-07"
     },
     {
       "venueId": "london-museum",
@@ -6528,11 +6400,27 @@
     },
     {
       "venueId": "london-museum",
+      "title": "Playdates",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/playdates/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-23 to 2027-02-06"
+    },
+    {
+      "venueId": "london-museum",
       "title": "Post-war Poplar & Call the Midwife",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/post-war-poplar-and-the-world-of-call-the-midwife/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
+    },
+    {
+      "venueId": "london-museum",
+      "title": "Second World War family walk",
+      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/second-world-war-family-walk/",
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
       "venueId": "london-museum",
@@ -6552,14 +6440,6 @@
     },
     {
       "venueId": "london-museum",
-      "title": "Tots at the docks",
-      "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/tots-at-the-docks/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "london-museum",
       "title": "Victorian Santa's grotto",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/victorian-santas-grotto/",
       "reasonCode": "missing-dates",
@@ -6570,9 +6450,9 @@
       "venueId": "london-museum",
       "title": "Wonders of the warehouse",
       "sourceUrl": "https://www.londonmuseum.org.uk/whats-on/secrets-of-the-warehouse-tour/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "venue-location-unverified",
+      "reason": "Rejected by the London location audit",
+      "evidence": "Venue lacks an official-source postcode verified to the London region"
     },
     {
       "venueId": "marian-goodman-gallery-london",
@@ -6724,7 +6604,7 @@
       "sourceUrl": "https://www.mariangoodman.com/exhibitions/all/past/2026/",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2026-09-10 to 2026-10-24"
+      "evidence": "2026-10-19 to 2026-12-19"
     },
     {
       "venueId": "museum-of-the-home",
@@ -6746,14 +6626,6 @@
       "venueId": "museum-of-the-home",
       "title": "Rooms Through Time - Museum of the Home",
       "sourceUrl": "https://museumofthehome.org.uk/whats-on/rooms-through-time/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "museum-of-the-home",
-      "title": "The Dead of Winter: The Demons, Witches and Ghosts of Christmas - Museum of the Home",
-      "sourceUrl": "https://museumofthehome.org.uk/whats-on/the-dead-of-winter-the-demons-witches-and-ghosts-of-christmas/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -6968,6 +6840,14 @@
     },
     {
       "venueId": "royal-museums-greenwich",
+      "title": "Jack and Nancy family trail",
+      "sourceUrl": "https://www.rmg.co.uk/whats-on/cutty-sark/jack-nancy-family-trail",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
+      "venueId": "royal-museums-greenwich",
       "title": "LGBTQ+ history month",
       "sourceUrl": "https://www.rmg.co.uk/whats-on/greenwich/lgbtq-history-month",
       "reasonCode": "missing-dates",
@@ -7024,14 +6904,6 @@
     },
     {
       "venueId": "royal-museums-greenwich",
-      "title": "Unboxing the Universe",
-      "sourceUrl": "https://www.rmg.co.uk/whats-on/national-maritime-museum/unboxing-universe",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "royal-museums-greenwich",
       "title": "ZWO Astronomy Photographer of the Year 2026 winners",
       "sourceUrl": "https://www.rmg.co.uk/whats-on/astronomy-photographer-year/galleries/overall-winners-2026",
       "reasonCode": "missing-dates",
@@ -7053,14 +6925,6 @@
       "reasonCode": "generic-listing-not-exhibition",
       "reason": "Title identifies a calendar or listing page, not a named exhibition",
       "evidence": "Read more Exhibitions Egypt: Influencing British Design 1775 - 2025 08 Oct 2025 - 18 Jan 2026 Free to all visitors This exhibition will explore the British fascination with all things Egyptian through evocative drawings, decorative objects and architecture, from Soane's time to…"
-    },
-    {
-      "venueId": "sir-john-soanes-museum",
-      "title": "BSL Tour - Michael Landy: Future Ruins",
-      "sourceUrl": "https://www.soane.org/whats-on/bsl-tour-michael-landy-future-ruins",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
     },
     {
       "venueId": "sir-john-soanes-museum",
@@ -7088,11 +6952,19 @@
     },
     {
       "venueId": "sir-john-soanes-museum",
-      "title": "Soane Late: A Georgian Christmas",
-      "sourceUrl": "https://www.soane.org/whats-on/soane-late-georgian-christmas-18-dec-2026",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
-      "evidence": null
+      "title": "Sam Belinfante: All that I have to say is…",
+      "sourceUrl": "https://www.soane.org/exhibitions/sam-belinfante-all-i-have-say",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-27 to 2027-02-28"
+    },
+    {
+      "venueId": "sir-john-soanes-museum",
+      "title": "The Architecture Drawing Prize 2026",
+      "sourceUrl": "https://www.soane.org/exhibitions/architecture-drawing-prize-2026-0",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-27 to 2027-02-28"
     },
     {
       "venueId": "sir-john-soanes-museum",
@@ -7192,14 +7064,6 @@
     },
     {
       "venueId": "studio-voltaire",
-      "title": "House of Voltaire, No.9 Cork Street - Studio Voltaire",
-      "sourceUrl": "https://studiovoltaire.org/whats-on/house-of-voltaire-no9-cork-street/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "studio-voltaire",
       "title": "Inner Bark Out, Flo Brooks - Studio Voltaire",
       "sourceUrl": "https://studiovoltaire.org/whats-on/flo-brooks-inner-bark-out/",
       "reasonCode": "missing-dates",
@@ -7212,14 +7076,6 @@
       "sourceUrl": "https://studiovoltaire.org/whats-on/jackie-forster-rainbow-plaque/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "studio-voltaire",
-      "title": "Jared Leite Performance Lecture - Studio Voltaire",
-      "sourceUrl": "https://studiovoltaire.org/whats-on/jared-leite-performance-lecture/",
-      "reasonCode": "excluded-event-type",
-      "reason": "Page is a non-exhibition event",
       "evidence": null
     },
     {
@@ -7311,6 +7167,14 @@
       "evidence": null
     },
     {
+      "venueId": "tate-modern",
+      "title": "Relaxed Hours: Light and Magic",
+      "sourceUrl": "https://www.tate.org.uk/whats-on/tate-modern/light-and-magic/relaxed-hours-light-and-magic",
+      "reasonCode": "missing-required-description",
+      "reason": "Tate exhibition has no reliable exhibition-specific description",
+      "evidence": null
+    },
+    {
       "venueId": "vam",
       "title": "Chintz",
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/chintz",
@@ -7340,7 +7204,7 @@
       "sourceUrl": "https://www.vam.ac.uk/exhibitions/punk-to-pop",
       "reasonCode": "outside-window",
       "reason": "Exhibition does not overlap the generated calendar-month window",
-      "evidence": "2027-03-13 to 2027-03-21"
+      "evidence": "2027-03-13 to 2028-01-30"
     },
     {
       "venueId": "vam",
@@ -7704,6 +7568,14 @@
     },
     {
       "venueId": "wallace-collection",
+      "title": "2027 Exhibitions and Displays",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/2027-exhibitions-and-displays/",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-03-12 to 2027-07-25"
+    },
+    {
+      "venueId": "wallace-collection",
       "title": "Audio-Described Tour: Cosimo I de’ Medici",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/events/audio-described-tour-cosimo-i-de-medici/",
       "reasonCode": "excluded-event-type",
@@ -7728,19 +7600,11 @@
     },
     {
       "venueId": "wallace-collection",
-      "title": "Describe and Draw",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/describe-and-draw-10/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
-    },
-    {
-      "venueId": "wallace-collection",
       "title": "Exhibitions and Displays",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
-      "evidence": null
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-03-12 to 2027-07-25"
     },
     {
       "venueId": "wallace-collection",
@@ -7748,14 +7612,6 @@
       "sourceUrl": "https://www.wallacecollection.org/whats-on/events/",
       "reasonCode": "excluded-event-type",
       "reason": "Page is a non-exhibition event",
-      "evidence": null
-    },
-    {
-      "venueId": "wallace-collection",
-      "title": "Hands on Ceramics",
-      "sourceUrl": "https://www.wallacecollection.org/whats-on/events/hands-on-ceramics-10/",
-      "reasonCode": "missing-dates",
-      "reason": "Page does not provide both exhibition dates",
       "evidence": null
     },
     {
@@ -7802,6 +7658,14 @@
       "venueId": "wallace-collection",
       "title": "The Founders of the Wallace Collection",
       "sourceUrl": "https://www.wallacecollection.org/whats-on/events/the-founders-of-the-wallace-collection/",
+      "reasonCode": "missing-dates",
+      "reason": "Page does not provide both exhibition dates",
+      "evidence": null
+    },
+    {
+      "venueId": "wallace-collection",
+      "title": "Watteau: Reverie and Realism",
+      "sourceUrl": "https://www.wallacecollection.org/whats-on/exhibitions-displays/watteau-reverie-and-realism/",
       "reasonCode": "missing-dates",
       "reason": "Page does not provide both exhibition dates",
       "evidence": null
@@ -7856,6 +7720,14 @@
     },
     {
       "venueId": "wellcome-collection",
+      "title": "Life and Depth",
+      "sourceUrl": "https://wellcomecollection.org/exhibitions/life-and-depth",
+      "reasonCode": "outside-window",
+      "reason": "Exhibition does not overlap the generated calendar-month window",
+      "evidence": "2027-01-29 to 2027-04-22"
+    },
+    {
+      "venueId": "wellcome-collection",
       "title": "Medicine Man",
       "sourceUrl": "https://wellcomecollection.org/exhibitions/medicine-man",
       "reasonCode": "invalid-date-range",
@@ -7869,14 +7741,6 @@
       "reasonCode": "invalid-date-range",
       "reason": "Dates are reversed or outside the two-year validation boundary",
       "evidence": "2023-03-29 to 2023-09-09"
-    },
-    {
-      "venueId": "wellcome-collection",
-      "title": "Objects in Stereo",
-      "sourceUrl": "https://wellcomecollection.org/exhibitions/objects-in-stereo",
-      "reasonCode": "invalid-date-range",
-      "reason": "Dates are reversed or outside the two-year validation boundary",
-      "evidence": "2022-11-24 to 2023-04-22"
     },
     {
       "venueId": "wellcome-collection",
